@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-02T06:36:35.301Z",
+    "generatedAt": "2026-12-03T10:59:17.071Z",
     "source": "CTrail and Amtrak GTFS with CTrail elevator status",
     "ctrailUrl": "https://portal.ct.gov/CTrail",
     "hartfordGtfsUrl": "https://ctrides.com/hlgtfs.zip",
@@ -12,7 +12,7 @@
     "accessibleStationCount": 21,
     "equipmentStationCount": 12,
     "stationWithoutListedElevatorCount": 9,
-    "activeElevatorOutageCount": 0,
+    "activeElevatorOutageCount": 1,
     "feeds": [
       {
         "name": "Hartford Line",
@@ -22,8 +22,8 @@
       },
       {
         "name": "Shore Line East",
-        "feedVersion": "20261201",
-        "validFrom": "20261202",
+        "feedVersion": "20261202",
+        "validFrom": "20261203",
         "validTo": "20271130"
       }
     ]
@@ -365,9 +365,9 @@
         {
           "unitId": "CTRAIL-NEW-HAVEN-UNION-18",
           "location": "Track 8 & 10",
-          "status": "operational",
+          "status": "outage",
           "lastUpdated": null,
-          "note": null
+          "note": "The elevator on Track 8 &10 at New Haven State Street Station station is currently out of service. A technician has been notified."
         },
         {
           "unitId": "CTRAIL-NEW-HAVEN-UNION-19",
