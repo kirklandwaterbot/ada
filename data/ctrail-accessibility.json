@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-03T10:59:17.071Z",
+    "generatedAt": "2026-12-04T17:43:49.757Z",
     "source": "CTrail and Amtrak GTFS with CTrail elevator status",
     "ctrailUrl": "https://portal.ct.gov/CTrail",
     "hartfordGtfsUrl": "https://ctrides.com/hlgtfs.zip",
@@ -10,9 +10,9 @@
     "elevatorStatusUrl": "https://elevatorstatus.ctrail.com/",
     "stationCount": 21,
     "accessibleStationCount": 21,
-    "equipmentStationCount": 12,
-    "stationWithoutListedElevatorCount": 9,
-    "activeElevatorOutageCount": 1,
+    "equipmentStationCount": 8,
+    "stationWithoutListedElevatorCount": 13,
+    "activeElevatorOutageCount": 0,
     "feeds": [
       {
         "name": "Hartford Line",
@@ -22,8 +22,8 @@
       },
       {
         "name": "Shore Line East",
-        "feedVersion": "20261202",
-        "validFrom": "20261203",
+        "feedVersion": "20261204",
+        "validFrom": "20261205",
         "validTo": "20271130"
       }
     ]
@@ -196,19 +196,11 @@
       "longitude": -72.681774,
       "accessibilityStatus": "Accessible",
       "accessMethods": [
-        "Elevator access"
+        "Step-free access (no CTrail elevator listed)"
       ],
       "wheelchairBoarding": 0,
       "stationDetailUrl": "https://www.hartfordline.com/",
-      "elevators": [
-        {
-          "unitId": "CTRAIL-HARTFORD-UNION-9",
-          "location": "Track 1",
-          "status": "operational",
-          "lastUpdated": null,
-          "note": null
-        }
-      ],
+      "elevators": [],
       "escalators": []
     },
     {
@@ -248,14 +240,14 @@
       "stationDetailUrl": "https://www.hartfordline.com/",
       "elevators": [
         {
-          "unitId": "CTRAIL-MERIDEN-10",
+          "unitId": "CTRAIL-MERIDEN-9",
           "location": "Track 1",
           "status": "operational",
           "lastUpdated": null,
           "note": null
         },
         {
-          "unitId": "CTRAIL-MERIDEN-11",
+          "unitId": "CTRAIL-MERIDEN-10",
           "location": "Track 2",
           "status": "operational",
           "lastUpdated": null,
@@ -295,26 +287,11 @@
       "longitude": -72.921692,
       "accessibilityStatus": "Accessible",
       "accessMethods": [
-        "Elevator access"
+        "Step-free access (no CTrail elevator listed)"
       ],
       "wheelchairBoarding": 1,
       "stationDetailUrl": "https://www.hartfordline.com/",
-      "elevators": [
-        {
-          "unitId": "CTRAIL-NEW-HAVEN-STATE-STREET-12",
-          "location": "Track 1",
-          "status": "operational",
-          "lastUpdated": null,
-          "note": null
-        },
-        {
-          "unitId": "CTRAIL-NEW-HAVEN-STATE-STREET-13",
-          "location": "Track 4 & 6",
-          "status": "operational",
-          "lastUpdated": null,
-          "note": null
-        }
-      ],
+      "elevators": [],
       "escalators": []
     },
     {
@@ -329,54 +306,11 @@
       "longitude": -72.925593,
       "accessibilityStatus": "Accessible",
       "accessMethods": [
-        "Elevator access"
+        "Step-free access (no CTrail elevator listed)"
       ],
       "wheelchairBoarding": 1,
       "stationDetailUrl": "https://www.hartfordline.com/",
-      "elevators": [
-        {
-          "unitId": "CTRAIL-NEW-HAVEN-UNION-14",
-          "location": "East Lobby",
-          "status": "operational",
-          "lastUpdated": null,
-          "note": null
-        },
-        {
-          "unitId": "CTRAIL-NEW-HAVEN-UNION-15",
-          "location": "Track 1 & 3",
-          "status": "operational",
-          "lastUpdated": null,
-          "note": null
-        },
-        {
-          "unitId": "CTRAIL-NEW-HAVEN-UNION-16",
-          "location": "Track 12 & 14",
-          "status": "operational",
-          "lastUpdated": null,
-          "note": null
-        },
-        {
-          "unitId": "CTRAIL-NEW-HAVEN-UNION-17",
-          "location": "Track 2 & 4",
-          "status": "operational",
-          "lastUpdated": null,
-          "note": null
-        },
-        {
-          "unitId": "CTRAIL-NEW-HAVEN-UNION-18",
-          "location": "Track 8 & 10",
-          "status": "outage",
-          "lastUpdated": null,
-          "note": "The elevator on Track 8 &10 at New Haven State Street Station station is currently out of service. A technician has been notified."
-        },
-        {
-          "unitId": "CTRAIL-NEW-HAVEN-UNION-19",
-          "location": "West Lobby",
-          "status": "operational",
-          "lastUpdated": null,
-          "note": null
-        }
-      ],
+      "elevators": [],
       "escalators": []
     },
     {
@@ -416,14 +350,14 @@
       "stationDetailUrl": "https://shorelineeast.com/",
       "elevators": [
         {
-          "unitId": "CTRAIL-OLD-SAYBROOK-20",
+          "unitId": "CTRAIL-OLD-SAYBROOK-11",
           "location": "Track 1 & 3",
           "status": "operational",
           "lastUpdated": null,
           "note": null
         },
         {
-          "unitId": "CTRAIL-OLD-SAYBROOK-21",
+          "unitId": "CTRAIL-OLD-SAYBROOK-12",
           "location": "Track 2",
           "status": "operational",
           "lastUpdated": null,
@@ -444,26 +378,11 @@
       "longitude": -72.593798,
       "accessibilityStatus": "Accessible",
       "accessMethods": [
-        "Elevator access"
+        "Step-free access (no CTrail elevator listed)"
       ],
       "wheelchairBoarding": 0,
       "stationDetailUrl": "https://www.hartfordline.com/",
-      "elevators": [
-        {
-          "unitId": "CTRAIL-SPRINGFIELD-UNION-22",
-          "location": "Platform C - Track 4 & 6",
-          "status": "operational",
-          "lastUpdated": null,
-          "note": null
-        },
-        {
-          "unitId": "CTRAIL-SPRINGFIELD-UNION-23",
-          "location": "Platform D - Track 8",
-          "status": "operational",
-          "lastUpdated": null,
-          "note": null
-        }
-      ],
+      "elevators": [],
       "escalators": []
     },
     {
@@ -522,14 +441,14 @@
       "stationDetailUrl": "https://www.hartfordline.com/",
       "elevators": [
         {
-          "unitId": "CTRAIL-WALLINGFORD-24",
+          "unitId": "CTRAIL-WALLINGFORD-13",
           "location": "Track 1",
           "status": "operational",
           "lastUpdated": null,
           "note": null
         },
         {
-          "unitId": "CTRAIL-WALLINGFORD-25",
+          "unitId": "CTRAIL-WALLINGFORD-14",
           "location": "Track 2",
           "status": "operational",
           "lastUpdated": null,
@@ -575,14 +494,14 @@
       "stationDetailUrl": "https://shorelineeast.com/",
       "elevators": [
         {
-          "unitId": "CTRAIL-WESTBROOK-26",
+          "unitId": "CTRAIL-WESTBROOK-15",
           "location": "Track 1",
           "status": "operational",
           "lastUpdated": null,
           "note": null
         },
         {
-          "unitId": "CTRAIL-WESTBROOK-27",
+          "unitId": "CTRAIL-WESTBROOK-16",
           "location": "Track 2",
           "status": "operational",
           "lastUpdated": null,
