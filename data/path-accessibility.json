@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-05T17:44:46.769Z",
+    "generatedAt": "2026-12-06T17:39:33.154Z",
     "source": "Port Authority PATH elevator/escalator status page configuration and live alerts",
     "configUrl": "https://www.panynj.gov/content/dam/path/trip-planner/trip-planner-config.json",
     "alertsUrl": "https://www.panynj.gov/bin/portauthority/alerts?agency=PATH",
@@ -10,7 +10,7 @@
     "gtfsUrl": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/14843/PATHGTFS.zip",
     "stationCount": 13,
     "accessibleStationCount": 9,
-    "activeVerticalTransitAlertCount": 0,
+    "activeVerticalTransitAlertCount": 2,
     "feedVersion": null,
     "validFrom": "20260720",
     "validTo": "20261114"
@@ -125,9 +125,9 @@
       "elevators": [
         {
           "unitId": "GRV-elevator-service",
-          "location": "Station elevator service",
-          "status": "operational",
-          "lastUpdated": null
+          "location": "05:00 AM: PATH Grove Street vertical lift between mezzanine and platform is temporarily out of service. We regret this inconvenience.",
+          "status": "outage",
+          "lastUpdated": "12/06/2026 10:00:00"
         }
       ],
       "escalators": [
@@ -138,7 +138,7 @@
           "lastUpdated": null
         }
       ],
-      "serviceAlert": ""
+      "serviceAlert": "05:00 AM: PATH Grove Street vertical lift between mezzanine and platform is temporarily out of service. We regret this inconvenience."
     },
     {
       "agency": "PATH",
@@ -156,20 +156,20 @@
       "elevators": [
         {
           "unitId": "EXP-elevator-service",
-          "location": "Station elevator service",
-          "status": "operational",
-          "lastUpdated": null
+          "location": "11:03 AM: At Exchange Place, the elevator from the platform to the mezzanine is temporarily out of service. Use stairs, escalators, or accessible Grove St Station. We're sorry for the inconvenience.",
+          "status": "outage",
+          "lastUpdated": "12/06/2026 16:03:27"
         }
       ],
       "escalators": [
         {
           "unitId": "EXP-escalator-service",
-          "location": "Station escalator service",
-          "status": "operational",
-          "lastUpdated": null
+          "location": "11:03 AM: At Exchange Place, the elevator from the platform to the mezzanine is temporarily out of service. Use stairs, escalators, or accessible Grove St Station. We're sorry for the inconvenience.",
+          "status": "outage",
+          "lastUpdated": "12/06/2026 16:03:27"
         }
       ],
-      "serviceAlert": ""
+      "serviceAlert": "11:03 AM: At Exchange Place, the elevator from the platform to the mezzanine is temporarily out of service. Use stairs, escalators, or accessible Grove St Station. We're sorry for the inconvenience."
     },
     {
       "agency": "PATH",
