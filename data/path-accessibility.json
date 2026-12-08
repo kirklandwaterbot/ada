@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-07T22:29:13.079Z",
+    "generatedAt": "2026-12-08T21:09:07.099Z",
     "source": "Port Authority PATH elevator/escalator status page configuration and live alerts",
     "configUrl": "https://www.panynj.gov/content/dam/path/trip-planner/trip-planner-config.json",
     "alertsUrl": "https://www.panynj.gov/bin/portauthority/alerts?agency=PATH",
@@ -10,7 +10,7 @@
     "gtfsUrl": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/14843/PATHGTFS.zip",
     "stationCount": 13,
     "accessibleStationCount": 9,
-    "activeVerticalTransitAlertCount": 1,
+    "activeVerticalTransitAlertCount": 0,
     "feedVersion": null,
     "validFrom": "20260720",
     "validTo": "20261114"
@@ -156,20 +156,20 @@
       "elevators": [
         {
           "unitId": "EXP-elevator-service",
-          "location": "01:04 PM: At Exchange Place, the elevator from the platform to the mezzanine is temporarily out of service. Use stairs, escalators, or accessible Grove St Station. We're sorry for the inconvenience.",
-          "status": "outage",
-          "lastUpdated": "12/07/2026 18:04:19"
+          "location": "Station elevator service",
+          "status": "operational",
+          "lastUpdated": null
         }
       ],
       "escalators": [
         {
           "unitId": "EXP-escalator-service",
-          "location": "01:04 PM: At Exchange Place, the elevator from the platform to the mezzanine is temporarily out of service. Use stairs, escalators, or accessible Grove St Station. We're sorry for the inconvenience.",
-          "status": "outage",
-          "lastUpdated": "12/07/2026 18:04:19"
+          "location": "Station escalator service",
+          "status": "operational",
+          "lastUpdated": null
         }
       ],
-      "serviceAlert": "01:04 PM: At Exchange Place, the elevator from the platform to the mezzanine is temporarily out of service. Use stairs, escalators, or accessible Grove St Station. We're sorry for the inconvenience."
+      "serviceAlert": ""
     },
     {
       "agency": "PATH",
