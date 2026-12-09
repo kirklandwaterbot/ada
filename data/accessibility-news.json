@@ -1,24 +1,24 @@
 {
   "version": 2,
-  "checkedAt": "2026-12-08T21:08:44.811Z",
+  "checkedAt": "2026-12-09T05:53:25.540Z",
   "methodology": "Openings are applied automatically only when an MTA/NY State/NYC government page or a recognised NYC news outlet reports that a specific station is now accessible. Reddit posts count through the official or news links they cite; photo-only Reddit reports need two independent posts and are otherwise held for review. Ambiguous station names are never guessed.",
   "sources": [
     {
-      "checkedAt": "2026-12-08T21:08:51.119Z",
+      "checkedAt": "2026-12-09T05:53:30.065Z",
       "itemCount": 12,
       "kind": "mta",
       "name": "MTA press releases",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-08T21:08:52.123Z",
-      "itemCount": 81,
+      "checkedAt": "2026-12-09T05:53:31.213Z",
+      "itemCount": 111,
       "kind": "news",
       "name": "News outlets (Google News)",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-08T21:09:05.122Z",
+      "checkedAt": "2026-12-09T05:53:44.447Z",
       "error": "Every subreddit request failed.",
       "itemCount": 0,
       "kind": "reddit",
@@ -250,6 +250,26 @@
       "tier": "unverified",
       "title": "Myrtle Av Subway Bottleneck: MTA Funds Elevators, Not a Junction Fix",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQUpaZF81TlNlTldncWVJV1hfX19zbXFjQnM2RTNUUjJBSWp2QXc1OUptNENOY1M2NUpkc0E2UGFTQ01ocFhSOHpHTFFTT1hQN0htZlBmMjZCM0pZdFpzbmVIMDhCNS1INGhwUFhDUS1TVE1pUnhMQzZEVFVHUExvZEN1aWxmNHBJOWQwRlJNSlRKVHE1UVJVR1B6R25MbDdUcDI5QXJpN2NSWExmTVZCV29nbWlpLTBkTGF1SQ?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "id": "a3eea7bb5b6f",
+      "kind": "news",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNE91R2NfbkNUV2VPZ0k5TFZQdnNfcFpIemowSFhhUUdnYnRZU2hHeE5lNWwxN2RZNF9uLU1ZQWRoUzAtMGV4VGowa0Z3SmdDM2d6WVJMSnFsYVV5ZFQxTmpYdjBkdEV2akJmbFdwRlQtbzE2Y05VcnBQR3NXaFRNeW5qVFNwVEZ6Yi1sOGFYaTFaQTI2aEdkTVVvUEhjUzB6bWc?oc=5"
+      ],
+      "publishedAt": "2026-11-11T08:00:00.000Z",
+      "reason": "not-opening",
+      "source": "Streetsblog Chicago",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "news",
+      "title": "CTA accessibility has improved, but riders still face barriers.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNE91R2NfbkNUV2VPZ0k5TFZQdnNfcFpIemowSFhhUUdnYnRZU2hHeE5lNWwxN2RZNF9uLU1ZQWRoUzAtMGV4VGowa0Z3SmdDM2d6WVJMSnFsYVV5ZFQxTmpYdjBkdEV2akJmbFdwRlQtbzE2Y05VcnBQR3NXaFRNeW5qVFNwVEZ6Yi1sOGFYaTFaQTI2aEdkTVVvUEhjUzB6bWc?oc=5"
     },
     {
       "discussionUrl": null,
@@ -713,6 +733,46 @@
     },
     {
       "discussionUrl": null,
+      "id": "6d6c9126a286",
+      "kind": "news",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcHpZRUVzdEN3XzllQXNObVJMWUMtTFBlNS1jSjEwN01SZ0hySGc5ZENHTXZhQlVGdmFNRlpZRGV2S1QySURqQ19Rbjc5SHVhOWw4dFhwb0VLdE93SHJZNE5wTUxRZFlXX3hOVzJNMnpyYUlQTFp5VWdPMmg5d3Bxbk9md1BJSTBIdTQyMlpTWkpGNFpTa19fUnp5WU5zRGxidHc5VkdlUVVGeTBjNHZvRXUtQ1NLN0twZnRYOERDVlB1dw?oc=5"
+      ],
+      "publishedAt": "2026-09-22T07:00:00.000Z",
+      "reason": "not-opening",
+      "source": "Planetizen",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "unverified",
+      "title": "Boston has spent millions making the Green Line more accessible — and there’s no end in sight",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcHpZRUVzdEN3XzllQXNObVJMWUMtTFBlNS1jSjEwN01SZ0hySGc5ZENHTXZhQlVGdmFNRlpZRGV2S1QySURqQ19Rbjc5SHVhOWw4dFhwb0VLdE93SHJZNE5wTUxRZFlXX3hOVzJNMnpyYUlQTFp5VWdPMmg5d3Bxbk9md1BJSTBIdTQyMlpTWkpGNFpTa19fUnp5WU5zRGxidHc5VkdlUVVGeTBjNHZvRXUtQ1NLN0twZnRYOERDVlB1dw?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "id": "c111147bc463",
+      "kind": "news",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT20weWhvWEg3Q084eGZXSWFkUTdjdEt1M0ZuSnZBaFVyQm9wN3dReks4SXFTZE4xX1RWT0l3M2p6YU1WMm9xVVZ6aXpKd0h1Um5SaEtYMDlCUmhmSnppVXh1Uk5YelpfV3FVb2FHckFvWWVxRjk4d2VTMld0SFgzRmxVN25PR1h1a3U4VW1CVnRrN1JGeDBjSzQtbnNlUWJhdWJtR3RFWGc2akw1RkxkWnc4Njg5MXA4NVk5OTVPaXFBd1V2MnlKcFY3N1RJSWhl?oc=5"
+      ],
+      "publishedAt": "2026-09-21T07:00:00.000Z",
+      "reason": "not-opening",
+      "source": "amNewYork",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "news",
+      "title": "Ask the MTA | What to do with old MetroCards, Belmont Park LIRR and inclined elevators at 34 St-Hudson Yards",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT20weWhvWEg3Q084eGZXSWFkUTdjdEt1M0ZuSnZBaFVyQm9wN3dReks4SXFTZE4xX1RWT0l3M2p6YU1WMm9xVVZ6aXpKd0h1Um5SaEtYMDlCUmhmSnppVXh1Uk5YelpfV3FVb2FHckFvWWVxRjk4d2VTMld0SFgzRmxVN25PR1h1a3U4VW1CVnRrN1JGeDBjSzQtbnNlUWJhdWJtR3RFWGc2akw1RkxkWnc4Njg5MXA4NVk5OTVPaXFBd1V2MnlKcFY3N1RJSWhl?oc=5"
+    },
+    {
+      "discussionUrl": null,
       "id": "afc1b346bfd3",
       "kind": "mta",
       "opening": true,
@@ -753,6 +813,26 @@
     },
     {
       "discussionUrl": null,
+      "id": "0a4a39b4fa57",
+      "kind": "news",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lNUxkdkZ0RGdFTU8zeXUxY2NnTGxWWmE5ekpNYnZGVE40aDd6eHlfSzRBMUpMMkMwb21qMEdoalk5anNLZ0E2NDRQdnZoZlh0alpLdjdWem1KME5SSWlMOGpReFh1cnc4M3NNc09tNXZWUEtIV0E?oc=5"
+      ],
+      "publishedAt": "2026-09-10T07:00:00.000Z",
+      "reason": "not-opening",
+      "source": "LI Press",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "unverified",
+      "title": "Bellerose LIRR station receives $250,000 in federal funding for ADA upgrades",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lNUxkdkZ0RGdFTU8zeXUxY2NnTGxWWmE5ekpNYnZGVE40aDd6eHlfSzRBMUpMMkMwb21qMEdoalk5anNLZ0E2NDRQdnZoZlh0alpLdjdWem1KME5SSWlMOGpReFh1cnc4M3NNc09tNXZWUEtIV0E?oc=5"
+    },
+    {
+      "discussionUrl": null,
       "id": "fa198f52f61c",
       "kind": "news",
       "opening": false,
@@ -790,6 +870,26 @@
       "tier": "unverified",
       "title": "Bellerose station gets $250G to add elevator and ramps, the last Nassau LIRR facility to become accessible",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdExpUkZZN3dqOTZDb25QNV9VZkxSRGQ4ODZNUXJ5akYxS0NJaU95UXpHTWZMVGFKdE5aaWRyX0kwd2VOY0xKelZWdS03R0txeHFJNmtMcnNhNzFoVERsRnlnVzZFWlJLc3J1c1JMSzF0RjlYR0RPS0wyQlVlaVpJTFJGRHFGMnZ5Q1ZkeFZ0SWNaM3NIcEwxUElwclE?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "id": "c0f869dc0476",
+      "kind": "news",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWdPSTJQT3hqQllhd1paUi1XeGpvWmNWc2hxRVR4YWk0WFBkTGFadkpjRndKeV9wd1dGZWpRNE9MNUFfYnBPNHNYTzhmUmJmaExSNWZDd0VkbUxuQ0JxdHF5N1hVT2NhS1JuQktHYTJpMmZtcUh6ZGcxS3ItaFpCVUx4WjZlUldvMGN1RDZLUjFxYXRTV0pDWnBldw?oc=5"
+      ],
+      "publishedAt": "2026-09-08T07:00:00.000Z",
+      "reason": "not-opening",
+      "source": "Patch",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "news",
+      "title": "$250K Accessibility Upgrade Coming To Bellerose LIRR Station",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWdPSTJQT3hqQllhd1paUi1XeGpvWmNWc2hxRVR4YWk0WFBkTGFadkpjRndKeV9wd1dGZWpRNE9MNUFfYnBPNHNYTzhmUmJmaExSNWZDd0VkbUxuQ0JxdHF5N1hVT2NhS1JuQktHYTJpMmZtcUh6ZGcxS3ItaFpCVUx4WjZlUldvMGN1RDZLUjFxYXRTV0pDWnBldw?oc=5"
     },
     {
       "discussionUrl": null,
