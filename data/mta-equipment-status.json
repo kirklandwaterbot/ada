@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-09T23:53:27.584Z",
+    "generatedAt": "2026-12-11T02:18:52.769Z",
     "source": "MTA Elevator & Escalator Status",
     "sourceUrl": "https://www.mta.info/elevator-escalator-status",
     "componentUrl": "https://consist.mta.info/elevators-escalators/index.js",
     "equipmentCount": 707,
-    "currentOutageCount": 23,
-    "futureOutageCount": 189
+    "currentOutageCount": 24,
+    "futureOutageCount": 174
   },
   "equipmentCodes": [
     "EL11X",
@@ -816,7 +816,7 @@
       "ada": false,
       "reason": "Repair",
       "outageStart": "10/07/2026 05:32:00 PM",
-      "estimatedReturnToService": "12/13/2026 08:00:00 PM",
+      "estimatedReturnToService": "12/15/2026 09:00:00 PM",
       "maintenance": false
     },
     {
@@ -905,7 +905,7 @@
       "ada": false,
       "reason": "Repair",
       "outageStart": "11/11/2026 06:28:00 AM",
-      "estimatedReturnToService": "12/13/2026 09:00:00 AM",
+      "estimatedReturnToService": "12/15/2026 10:00:00 AM",
       "maintenance": false
     },
     {
@@ -944,7 +944,7 @@
       "ada": false,
       "reason": "Repair",
       "outageStart": "11/24/2026 04:02:00 PM",
-      "estimatedReturnToService": "12/13/2026 07:00:00 PM",
+      "estimatedReturnToService": "12/15/2026 08:00:00 PM",
       "maintenance": false
     },
     {
@@ -960,166 +960,7 @@
       "ada": true,
       "reason": "Repair",
       "outageStart": "11/25/2026 04:26:00 AM",
-      "estimatedReturnToService": "12/11/2026 08:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "current",
-      "equipmentCode": "EL228",
-      "equipmentType": "Elevator",
-      "station": "34 St-Penn Station",
-      "routes": [
-        "A",
-        "C",
-        "E"
-      ],
-      "serving": "Penn Station concourse to downtown C/E platform",
-      "ada": true,
-      "reason": "Repair",
-      "outageStart": "12/07/2026 05:51:00 PM",
-      "estimatedReturnToService": "12/09/2026 11:00:00 PM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "current",
-      "equipmentCode": "EL441",
-      "equipmentType": "Elevator",
-      "station": "Lexington Av/63 St",
-      "routes": [
-        "F",
-        "M",
-        "Q"
-      ],
-      "serving": "63 St & 3 Av mezzanine to platforms for service in both directions.",
-      "ada": true,
-      "reason": "Planned Work",
-      "outageStart": "12/09/2026 03:30:00 PM",
-      "estimatedReturnToService": "12/10/2026 06:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "current",
-      "equipmentCode": "EL435",
-      "equipmentType": "Elevator",
-      "station": "Kew Gardens-Union Tpke",
-      "routes": [
-        "E",
-        "F"
-      ],
-      "serving": "mezzanine to Jamaica-bound platform",
-      "ada": true,
-      "reason": "Inspection",
-      "outageStart": "12/09/2026 04:05:00 PM",
-      "estimatedReturnToService": "12/10/2026 12:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "current",
-      "equipmentCode": "ES257X",
-      "equipmentType": "Escalator",
-      "station": "14 St-Union Sq",
-      "routes": [
-        "L",
-        "N",
-        "Q",
-        "R",
-        "W",
-        "4",
-        "5",
-        "6"
-      ],
-      "serving": "4/5/6 mezzanine to 14 St & 4th Ave (NE corner)",
-      "ada": false,
-      "reason": "Under Investigation",
-      "outageStart": "12/09/2026 04:35:00 PM",
-      "estimatedReturnToService": "12/09/2026 11:35:00 PM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "current",
-      "equipmentCode": "ES258X",
-      "equipmentType": "Escalator",
-      "station": "14 St-Union Sq",
-      "routes": [
-        "L",
-        "N",
-        "Q",
-        "R",
-        "W",
-        "4",
-        "5",
-        "6"
-      ],
-      "serving": "14 St & 4th Ave (NE corner) to mezzanine for 4/5/6/L service and access to N/Q/R/W",
-      "ada": false,
-      "reason": "Under Investigation",
-      "outageStart": "12/09/2026 04:46:00 PM",
-      "estimatedReturnToService": "12/09/2026 11:46:00 PM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "current",
-      "equipmentCode": "ES335",
-      "equipmentType": "Escalator",
-      "station": "West 8 St-NY Aquarium",
-      "routes": [
-        "F",
-        "Q"
-      ],
-      "serving": "mezzanine (W 5 St & Brighton Ave) to Manhattan-bound Q platform",
-      "ada": false,
-      "reason": "Repair",
-      "outageStart": "12/09/2026 04:51:00 PM",
-      "estimatedReturnToService": "12/10/2026 01:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "current",
-      "equipmentCode": "EL186",
-      "equipmentType": "Elevator",
-      "station": "Fordham Rd",
-      "routes": [
-        "4"
-      ],
-      "serving": "Jerome Ave & Fordham Rd (SE corner) to mezzanine for service in both directions",
-      "ada": true,
-      "reason": "Under Investigation",
-      "outageStart": "12/09/2026 05:15:00 PM",
-      "estimatedReturnToService": "12/10/2026 01:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "current",
-      "equipmentCode": "EL602",
-      "equipmentType": "Elevator",
-      "station": "34 St-Hudson Yards",
-      "routes": [
-        "7"
-      ],
-      "serving": "upper mezzanine to lower mezzanine for Flushing Main St-bound service",
-      "ada": true,
-      "reason": "Under Investigation",
-      "outageStart": "12/09/2026 05:54:00 PM",
-      "estimatedReturnToService": "12/10/2026 02:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "current",
-      "equipmentCode": "EL330",
-      "equipmentType": "Elevator",
-      "station": "Bleecker St",
-      "routes": [
-        "B",
-        "D",
-        "F",
-        "M",
-        "6"
-      ],
-      "serving": "downtown 6 mezzanine to downtown B/D/F/M platform",
-      "ada": true,
-      "reason": "Under Investigation",
-      "outageStart": "12/09/2026 05:57:00 PM",
-      "estimatedReturnToService": "12/10/2026 02:00:00 AM",
+      "estimatedReturnToService": "12/13/2026 09:00:00 AM",
       "maintenance": false
     },
     {
@@ -1139,7 +980,179 @@
       "ada": false,
       "reason": "Repair",
       "outageStart": "12/09/2026 11:08:00 AM",
-      "estimatedReturnToService": "12/09/2026 07:00:00 PM",
+      "estimatedReturnToService": "12/12/2026 07:00:00 PM",
+      "maintenance": false
+    },
+    {
+      "timeframe": "current",
+      "equipmentCode": "ES432X",
+      "equipmentType": "Escalator",
+      "station": "Sutphin Blvd-Archer Av-JFK Airport",
+      "routes": [
+        "E",
+        "J",
+        "Z",
+        "LIRR"
+      ],
+      "serving": "LIRR and AirTrain Terminal (SW corner of Sutphin Blvd & Archer Ave) to mezzanine for E/J/Z service",
+      "ada": false,
+      "reason": "Repair",
+      "outageStart": "12/10/2026 04:19:00 PM",
+      "estimatedReturnToService": "12/12/2026 05:00:00 PM",
+      "maintenance": false
+    },
+    {
+      "timeframe": "current",
+      "equipmentCode": "ES270",
+      "equipmentType": "Escalator",
+      "station": "96 St",
+      "routes": [
+        "Q"
+      ],
+      "serving": "94 St & 2nd Ave (NE corner) to mezzanine",
+      "ada": false,
+      "reason": "Repair",
+      "outageStart": "12/10/2026 05:58:00 PM",
+      "estimatedReturnToService": "12/12/2026 02:00:00 AM",
+      "maintenance": false
+    },
+    {
+      "timeframe": "current",
+      "equipmentCode": "EL700X",
+      "equipmentType": "Elevator",
+      "station": "Atlantic Av-Barclays Ctr",
+      "routes": [
+        "B",
+        "D",
+        "N",
+        "Q",
+        "R",
+        "2",
+        "3",
+        "4",
+        "5",
+        "LIRR"
+      ],
+      "serving": "Plaza entrance in front of Barclays Center to accessible passageway for access to Manhattan-bound 2/3 platform and rest of complex",
+      "ada": true,
+      "reason": "Repair",
+      "outageStart": "12/10/2026 06:50:00 AM",
+      "estimatedReturnToService": "12/12/2026 04:00:00 PM",
+      "maintenance": false
+    },
+    {
+      "timeframe": "current",
+      "equipmentCode": "EL102",
+      "equipmentType": "Elevator",
+      "station": "149 St-Hostos",
+      "routes": [
+        "2",
+        "4",
+        "5"
+      ],
+      "serving": "Transfer mezzanine to Manhattan-bound 4 platform and Manhattan-bound 2/5 platform.",
+      "ada": true,
+      "reason": "Planned Work",
+      "outageStart": "12/10/2026 07:15:00 PM",
+      "estimatedReturnToService": "12/12/2026 03:00:00 AM",
+      "maintenance": false
+    },
+    {
+      "timeframe": "current",
+      "equipmentCode": "EL380",
+      "equipmentType": "Elevator",
+      "station": "Bay Ridge-95 St",
+      "routes": [
+        "R"
+      ],
+      "serving": "Street (NW corner of 95 St & 4 Av) to mezzanine for Manhattan-bound R service.",
+      "ada": true,
+      "reason": "Under Investigation",
+      "outageStart": "12/10/2026 08:08:00 PM",
+      "estimatedReturnToService": "12/11/2026 04:00:00 AM",
+      "maintenance": false
+    },
+    {
+      "timeframe": "current",
+      "equipmentCode": "EL515",
+      "equipmentType": "Elevator",
+      "station": "E 149 St",
+      "routes": [
+        "6"
+      ],
+      "serving": "SW corner of Southern Blvd and E 149 St for Pelham Bay Park-bound service.",
+      "ada": true,
+      "reason": "Under Investigation",
+      "outageStart": "12/10/2026 08:30:00 PM",
+      "estimatedReturnToService": "12/11/2026 05:00:00 AM",
+      "maintenance": false
+    },
+    {
+      "timeframe": "current",
+      "equipmentCode": "ES117",
+      "equipmentType": "Escalator",
+      "station": "181 St",
+      "routes": [
+        "A"
+      ],
+      "serving": "upper mezzanine (181 St & Fort Washington Ave) to lower mezzanine",
+      "ada": false,
+      "reason": "Under Investigation",
+      "outageStart": "12/10/2026 08:37:00 PM",
+      "estimatedReturnToService": "12/11/2026 05:00:00 AM",
+      "maintenance": false
+    },
+    {
+      "timeframe": "current",
+      "equipmentCode": "EL335",
+      "equipmentType": "Elevator",
+      "station": "W 4 St-Wash Sq",
+      "routes": [
+        "A",
+        "C",
+        "E",
+        "B",
+        "D",
+        "F",
+        "M"
+      ],
+      "serving": "uptown A/C/E platform to transfer mezzanine and uptown B/D/F/M platform",
+      "ada": true,
+      "reason": "Under Investigation",
+      "outageStart": "12/10/2026 08:40:00 PM",
+      "estimatedReturnToService": "12/11/2026 05:00:00 AM",
+      "maintenance": false
+    },
+    {
+      "timeframe": "current",
+      "equipmentCode": "EL127",
+      "equipmentType": "Elevator",
+      "station": "Simpson St",
+      "routes": [
+        "2",
+        "5"
+      ],
+      "serving": "Westchester Ave & Simpson St (SW corner) to Bronx-bound platform",
+      "ada": true,
+      "reason": "Under Investigation",
+      "outageStart": "12/10/2026 08:53:00 PM",
+      "estimatedReturnToService": "12/11/2026 05:00:00 AM",
+      "maintenance": false
+    },
+    {
+      "timeframe": "current",
+      "equipmentCode": "ES304",
+      "equipmentType": "Escalator",
+      "station": "President St-Medgar Evers College",
+      "routes": [
+        "2",
+        "5"
+      ],
+      "serving": "platform to mezzanine for President St & Nostrand Ave exit",
+      "ada": false,
+      "reason": "Under Investigation",
+      "outageStart": "12/10/2026 09:06:00 PM",
+      "estimatedReturnToService": "12/11/2026 06:00:00 AM",
       "maintenance": false
     }
   ],
@@ -1580,30 +1593,6 @@
       "reason": "Maintenance",
       "outageStart": "01/11/2027 10:00:00 PM",
       "estimatedReturnToService": "01/12/2027 06:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
-      "equipmentCode": "EL301",
-      "equipmentType": "Elevator",
-      "station": "Atlantic Av-Barclays Ctr",
-      "routes": [
-        "B",
-        "D",
-        "N",
-        "Q",
-        "R",
-        "2",
-        "3",
-        "4",
-        "5",
-        "LIRR"
-      ],
-      "serving": "4th Ave and Pacific St (NE corner) to mezzanine for D/N/R service in both directions and access to rest of complex via Brooklyn-bound 2/3 platform",
-      "ada": true,
-      "reason": "Maintenance",
-      "outageStart": "01/12/2027 10:00:00 PM",
-      "estimatedReturnToService": "01/13/2027 06:00:00 AM",
       "maintenance": false
     },
     {
@@ -2407,332 +2396,6 @@
     },
     {
       "timeframe": "future",
-      "equipmentCode": "EL225",
-      "equipmentType": "Elevator",
-      "station": "34 St-Penn Station",
-      "routes": [
-        "A",
-        "C",
-        "E"
-      ],
-      "serving": "34 St & 8th Ave (SE corner) to uptown C/E platform and access to rest of complex",
-      "ada": true,
-      "reason": "Maintenance",
-      "outageStart": "12/09/2026 10:00:00 PM",
-      "estimatedReturnToService": "12/09/2026 11:30:00 PM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
-      "equipmentCode": "EL301",
-      "equipmentType": "Elevator",
-      "station": "Atlantic Av-Barclays Ctr",
-      "routes": [
-        "B",
-        "D",
-        "N",
-        "Q",
-        "R",
-        "2",
-        "3",
-        "4",
-        "5",
-        "LIRR"
-      ],
-      "serving": "4th Ave and Pacific St (NE corner) to mezzanine for D/N/R service in both directions and access to rest of complex via Brooklyn-bound 2/3 platform",
-      "ada": true,
-      "reason": "Maintenance",
-      "outageStart": "12/09/2026 10:00:00 PM",
-      "estimatedReturnToService": "12/10/2026 06:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
-      "equipmentCode": "EL302",
-      "equipmentType": "Elevator",
-      "station": "Atlantic Av-Barclays Ctr",
-      "routes": [
-        "B",
-        "D",
-        "N",
-        "Q",
-        "R",
-        "2",
-        "3",
-        "4",
-        "5",
-        "LIRR"
-      ],
-      "serving": "mezzanine (4th Ave & Pacific St) to Coney Island and Bay Ridge-bound D/N/R platform",
-      "ada": true,
-      "reason": "Maintenance",
-      "outageStart": "12/09/2026 10:00:00 PM",
-      "estimatedReturnToService": "12/10/2026 06:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
-      "equipmentCode": "EL303",
-      "equipmentType": "Elevator",
-      "station": "Atlantic Av-Barclays Ctr",
-      "routes": [
-        "B",
-        "D",
-        "N",
-        "Q",
-        "R",
-        "2",
-        "3",
-        "4",
-        "5",
-        "LIRR"
-      ],
-      "serving": "mezzanine (4th Ave & Pacific St) to Manhattan-bound D/N/R platform",
-      "ada": true,
-      "reason": "Maintenance",
-      "outageStart": "12/09/2026 10:00:00 PM",
-      "estimatedReturnToService": "12/10/2026 06:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
-      "equipmentCode": "EL325",
-      "equipmentType": "Elevator",
-      "station": "Canal St",
-      "routes": [
-        "J",
-        "N",
-        "Q",
-        "R",
-        "W",
-        "6",
-        "Z"
-      ],
-      "serving": "Canal St & Lafayette St (NE corner) to downtown 6 platform",
-      "ada": true,
-      "reason": "Maintenance",
-      "outageStart": "12/09/2026 10:00:00 PM",
-      "estimatedReturnToService": "12/10/2026 06:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
-      "equipmentCode": "EL391",
-      "equipmentType": "Elevator",
-      "station": "Marcy Av",
-      "routes": [
-        "M",
-        "J",
-        "Z"
-      ],
-      "serving": "Marcy Ave & Broadway (NW corner) to Manhattan-bound platform",
-      "ada": true,
-      "reason": "Maintenance",
-      "outageStart": "12/09/2026 10:00:00 PM",
-      "estimatedReturnToService": "12/10/2026 06:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
-      "equipmentCode": "EL392",
-      "equipmentType": "Elevator",
-      "station": "Marcy Av",
-      "routes": [
-        "M",
-        "J",
-        "Z"
-      ],
-      "serving": "Marcy Ave & Broadway (SW corner) to Jamaica Center bound-platform",
-      "ada": true,
-      "reason": "Maintenance",
-      "outageStart": "12/09/2026 10:00:00 PM",
-      "estimatedReturnToService": "12/10/2026 06:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
-      "equipmentCode": "EL478",
-      "equipmentType": "Elevator",
-      "station": "Queensboro Plaza",
-      "routes": [
-        "N",
-        "W",
-        "7"
-      ],
-      "serving": "Street to mezzanine",
-      "ada": true,
-      "reason": "Inspection",
-      "outageStart": "12/09/2026 10:00:00 PM",
-      "estimatedReturnToService": "12/10/2026 06:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
-      "equipmentCode": "EL479",
-      "equipmentType": "Elevator",
-      "station": "Queensboro Plaza",
-      "routes": [
-        "N",
-        "W",
-        "7"
-      ],
-      "serving": "Mezzanine to lower platform and upper platform.",
-      "ada": true,
-      "reason": "Inspection",
-      "outageStart": "12/09/2026 10:00:00 PM",
-      "estimatedReturnToService": "12/10/2026 06:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
-      "equipmentCode": "EL773",
-      "equipmentType": "Elevator",
-      "station": "Borough Hall",
-      "routes": [
-        "R",
-        "2",
-        "3",
-        "4",
-        "5"
-      ],
-      "serving": "Joralemon Street in front of Borough Hall to 4/5 mezzanine level.",
-      "ada": true,
-      "reason": "Inspection",
-      "outageStart": "12/09/2026 10:00:00 PM",
-      "estimatedReturnToService": "12/10/2026 06:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
-      "equipmentCode": "EL774",
-      "equipmentType": "Elevator",
-      "station": "Borough Hall",
-      "routes": [
-        "R",
-        "2",
-        "3",
-        "4",
-        "5"
-      ],
-      "serving": "Mezzanine to Manhattan-bound 4/5 platform.",
-      "ada": true,
-      "reason": "Inspection",
-      "outageStart": "12/09/2026 10:00:00 PM",
-      "estimatedReturnToService": "12/10/2026 06:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
-      "equipmentCode": "EL775",
-      "equipmentType": "Elevator",
-      "station": "Borough Hall",
-      "routes": [
-        "R",
-        "2",
-        "3",
-        "4",
-        "5"
-      ],
-      "serving": "Mezzanine to Flatbush Av-Brooklyn College-bound 5 and Utica Av-bound 4 platform.",
-      "ada": true,
-      "reason": "Inspection",
-      "outageStart": "12/09/2026 10:00:00 PM",
-      "estimatedReturnToService": "12/10/2026 06:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
-      "equipmentCode": "EL776",
-      "equipmentType": "Elevator",
-      "station": "Lorimer St",
-      "routes": [
-        "G",
-        "L"
-      ],
-      "serving": "NW corner of Lorimer St and Metropolitan Ave providing access to the mezzanine control area.",
-      "ada": true,
-      "reason": "Planned Work",
-      "outageStart": "12/09/2026 10:00:00 PM",
-      "estimatedReturnToService": "12/10/2026 06:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
-      "equipmentCode": "EL777",
-      "equipmentType": "Elevator",
-      "station": "Lorimer St",
-      "routes": [
-        "G",
-        "L"
-      ],
-      "serving": "Mezzanine to Manhattan-bound platform.",
-      "ada": true,
-      "reason": "Planned Work",
-      "outageStart": "12/09/2026 10:00:00 PM",
-      "estimatedReturnToService": "12/10/2026 06:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
-      "equipmentCode": "EL778",
-      "equipmentType": "Elevator",
-      "station": "Lorimer St",
-      "routes": [
-        "G",
-        "L"
-      ],
-      "serving": "Mezzanine to Canarsie-bound platform.",
-      "ada": true,
-      "reason": "Planned Work",
-      "outageStart": "12/09/2026 10:00:00 PM",
-      "estimatedReturnToService": "12/10/2026 06:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
-      "equipmentCode": "EL787",
-      "equipmentType": "Elevator",
-      "station": "New Dorp",
-      "routes": [],
-      "serving": "Near SE corner of New Dorp Ln and New Dorp Plaza for access to Tottenville-bound platform.",
-      "ada": true,
-      "reason": "Maintenance",
-      "outageStart": "12/09/2026 10:00:00 PM",
-      "estimatedReturnToService": "12/10/2026 06:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
-      "equipmentCode": "EL788",
-      "equipmentType": "Elevator",
-      "station": "New Dorp",
-      "routes": [],
-      "serving": "Near SW corner of New Dorp Ln and New Dorp Plaza for access to St. George-bound platform.",
-      "ada": true,
-      "reason": "Maintenance",
-      "outageStart": "12/09/2026 10:00:00 PM",
-      "estimatedReturnToService": "12/10/2026 06:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
-      "equipmentCode": "EL226",
-      "equipmentType": "Elevator",
-      "station": "34 St-Penn Station",
-      "routes": [
-        "A",
-        "C",
-        "E"
-      ],
-      "serving": "uptown C/E platform to lower mezzanine for access to Penn Station concourse and rest of complex",
-      "ada": true,
-      "reason": "Maintenance",
-      "outageStart": "12/09/2026 11:30:00 PM",
-      "estimatedReturnToService": "12/10/2026 01:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
       "equipmentCode": "EL144",
       "equipmentType": "Elevator",
       "station": "125 St",
@@ -2934,22 +2597,6 @@
       "reason": "Maintenance",
       "outageStart": "12/10/2026 10:00:00 PM",
       "estimatedReturnToService": "12/11/2026 12:00:00 AM",
-      "maintenance": false
-    },
-    {
-      "timeframe": "future",
-      "equipmentCode": "EL792",
-      "equipmentType": "Elevator",
-      "station": "Church Av",
-      "routes": [
-        "B",
-        "Q"
-      ],
-      "serving": "Street (18 St between Church Av & Caton Av) to Brighton Beach and Coney Island-bound platform.",
-      "ada": true,
-      "reason": "Maintenance",
-      "outageStart": "12/10/2026 12:00:00 AM",
-      "estimatedReturnToService": "12/10/2026 06:00:00 AM",
       "maintenance": false
     },
     {
@@ -3345,6 +2992,36 @@
     },
     {
       "timeframe": "future",
+      "equipmentCode": "EL523",
+      "equipmentType": "Elevator",
+      "station": "Mosholu Pkwy",
+      "routes": [
+        "4"
+      ],
+      "serving": "Street (SE corner of Jerome Av and E Mosholu Pkwy North) to Transfer Mezzanine & Woodlawn-bound Platform",
+      "ada": true,
+      "reason": "Planned Work",
+      "outageStart": "12/14/2026 07:00:00 PM",
+      "estimatedReturnToService": "12/15/2026 06:00:00 AM",
+      "maintenance": false
+    },
+    {
+      "timeframe": "future",
+      "equipmentCode": "EL524",
+      "equipmentType": "Elevator",
+      "station": "Mosholu Pkwy",
+      "routes": [
+        "4"
+      ],
+      "serving": "Transfer Mezzanine to Manhattan-bound Platform",
+      "ada": true,
+      "reason": "Planned Work",
+      "outageStart": "12/14/2026 07:00:00 PM",
+      "estimatedReturnToService": "12/15/2026 06:00:00 AM",
+      "maintenance": false
+    },
+    {
+      "timeframe": "future",
       "equipmentCode": "EL217",
       "equipmentType": "Elevator",
       "station": "14 St-Union Sq",
@@ -3485,6 +3162,21 @@
     },
     {
       "timeframe": "future",
+      "equipmentCode": "EL524",
+      "equipmentType": "Elevator",
+      "station": "Mosholu Pkwy",
+      "routes": [
+        "4"
+      ],
+      "serving": "Transfer Mezzanine to Manhattan-bound Platform",
+      "ada": true,
+      "reason": "Planned Work",
+      "outageStart": "12/15/2026 07:00:00 PM",
+      "estimatedReturnToService": "12/16/2026 06:00:00 AM",
+      "maintenance": false
+    },
+    {
+      "timeframe": "future",
       "equipmentCode": "EL220",
       "equipmentType": "Elevator",
       "station": "14 St-Union Sq",
@@ -3590,6 +3282,36 @@
       "reason": "Planned Work",
       "outageStart": "12/15/2026 10:00:00 PM",
       "estimatedReturnToService": "12/16/2026 06:00:00 AM",
+      "maintenance": false
+    },
+    {
+      "timeframe": "future",
+      "equipmentCode": "EL523",
+      "equipmentType": "Elevator",
+      "station": "Mosholu Pkwy",
+      "routes": [
+        "4"
+      ],
+      "serving": "Street (SE corner of Jerome Av and E Mosholu Pkwy North) to Transfer Mezzanine & Woodlawn-bound Platform",
+      "ada": true,
+      "reason": "Planned Work",
+      "outageStart": "12/16/2026 07:00:00 PM",
+      "estimatedReturnToService": "12/17/2026 06:00:00 AM",
+      "maintenance": false
+    },
+    {
+      "timeframe": "future",
+      "equipmentCode": "EL524",
+      "equipmentType": "Elevator",
+      "station": "Mosholu Pkwy",
+      "routes": [
+        "4"
+      ],
+      "serving": "Transfer Mezzanine to Manhattan-bound Platform",
+      "ada": true,
+      "reason": "Planned Work",
+      "outageStart": "12/16/2026 07:00:00 PM",
+      "estimatedReturnToService": "12/17/2026 06:00:00 AM",
       "maintenance": false
     },
     {

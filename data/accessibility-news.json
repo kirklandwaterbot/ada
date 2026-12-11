@@ -1,24 +1,24 @@
 {
   "version": 2,
-  "checkedAt": "2026-12-10T09:48:10.690Z",
+  "checkedAt": "2026-12-11T02:19:08.004Z",
   "methodology": "Openings are applied automatically only when an MTA/NY State/NYC government page or a recognised NYC news outlet reports that a specific station is now accessible. Reddit posts count through the official or news links they cite; photo-only Reddit reports need two independent posts and are otherwise held for review. Ambiguous station names are never guessed.",
   "sources": [
     {
-      "checkedAt": "2026-12-10T09:48:15.052Z",
-      "itemCount": 12,
+      "checkedAt": "2026-12-11T02:19:15.449Z",
+      "itemCount": 11,
       "kind": "mta",
       "name": "MTA press releases",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-10T09:48:16.277Z",
-      "itemCount": 112,
+      "checkedAt": "2026-12-11T02:19:16.616Z",
+      "itemCount": 107,
       "kind": "news",
       "name": "News outlets (Google News)",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-10T09:48:29.575Z",
+      "checkedAt": "2026-12-11T02:19:30.347Z",
       "error": "Every subreddit request failed.",
       "itemCount": 0,
       "kind": "reddit",
@@ -310,6 +310,26 @@
       "tier": "news",
       "title": "MTA Opens Modernized Elevator at Coney Island Station",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVV9OQW9Qajg0OGxBYWE1UW1SdVlFZFItT2IwT0c0eXZJYWhVMWhvM2NfbGxoZTAtOWdMRzMwT2Q2c243YjhiaUdCYlE5V0xPbkJDSkdSanVsRUpObEpPVDNSaGJHelZ1cEFFRTMybll3NXgyeGlqclNFOFpkWG5KM0VvcXRUVWtkcHhCTE10MEdHSUxla3o3U3dKZE42Q0ZPNDhZYzRhR2E?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "id": "f4d56f076259",
+      "kind": "news",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU2REdllfSVhLaGQxSmw1WnZvME1GSkhOM2Z4UE5rMjNoZDJ5ZFJ6N3BBejR6SXRXck1EV1dYVXBILUtPbXcwSThlQ2Y5dHlmbFdBSXR0Z2xKd1B3b1g5bWNzNnlRQklvRWpYM0NMXzBaSXNuRW5xUnpldDM4Z21ISWMtS0lETkM2T2ZPYXIwZmZEMExNWW9GOUpqZm1BWlJpYU1nZkp5blo5aGU3Si1UOW1n?oc=5"
+      ],
+      "publishedAt": "2026-10-28T07:00:00.000Z",
+      "reason": "not-opening",
+      "source": "Hoodline",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "unverified",
+      "title": "California Blue Line Station Gets $40M Accessibility Upgrade",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU2REdllfSVhLaGQxSmw1WnZvME1GSkhOM2Z4UE5rMjNoZDJ5ZFJ6N3BBejR6SXRXck1EV1dYVXBILUtPbXcwSThlQ2Y5dHlmbFdBSXR0Z2xKd1B3b1g5bWNzNnlRQklvRWpYM0NMXzBaSXNuRW5xUnpldDM4Z21ISWMtS0lETkM2T2ZPYXIwZmZEMExNWW9GOUpqZm1BWlJpYU1nZkp5blo5aGU3Si1UOW1n?oc=5"
     },
     {
       "discussionUrl": null,
@@ -1033,6 +1053,26 @@
     },
     {
       "discussionUrl": null,
+      "id": "d50fbf9a80b2",
+      "kind": "news",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUXhucl9tNEdjRVhxRGtwbkZ3VEZpNEFXUFhwWlFDMHdVQzJwdldmWk50bFh4b0pDdUpSRVpHb0dRQUVyZ2hHejVUaU5iaTJYdHJaTXN4OWFGUG16S0FwZWV6YTdLSi1Va0lteW9wOFV4bTlJQk1KX21LRjNzeGc1NEpLbUIwQVRtMlBJbVFDQ2NmWjE5dDBGTlF1UmZraTZDdUtkcGV3YlA1TzZ4Y0dyd19nMEFkSjQ3bHd3a1pZTXAzQdIBxwFBVV95cUxNNDRBaFNLMFdkQ2ZZNm4xSkY1V0Q1TzdrZTFZeDNlc1ZvaDdkNm1aR0ZxUEFtRnZXM0llbVFVLURfeE1nVEdldDRodFR3eWp6ZDRlcGl0U3BZRWxTcDVsa3ZpcGhTajdoWDRxeC1tX2ZaX2RlbV81OFg0Wk0tRmRQOTRQVnQ1eEMwRDhJZ0RlZElGUjRUQzJkdE9qcHhNeldPWVpfWkppckFyWHNXdmlYNnJaWGlJaHpSalItZWlJUkptejkxNGww?oc=5"
+      ],
+      "publishedAt": "2026-08-07T07:00:00.000Z",
+      "reason": "not-opening",
+      "source": "ABC7 Chicago",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "unverified",
+      "title": "CTA Green Line Chicago news: Austin community marks reopening of fully accessible station",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUXhucl9tNEdjRVhxRGtwbkZ3VEZpNEFXUFhwWlFDMHdVQzJwdldmWk50bFh4b0pDdUpSRVpHb0dRQUVyZ2hHejVUaU5iaTJYdHJaTXN4OWFGUG16S0FwZWV6YTdLSi1Va0lteW9wOFV4bTlJQk1KX21LRjNzeGc1NEpLbUIwQVRtMlBJbVFDQ2NmWjE5dDBGTlF1UmZraTZDdUtkcGV3YlA1TzZ4Y0dyd19nMEFkSjQ3bHd3a1pZTXAzQdIBxwFBVV95cUxNNDRBaFNLMFdkQ2ZZNm4xSkY1V0Q1TzdrZTFZeDNlc1ZvaDdkNm1aR0ZxUEFtRnZXM0llbVFVLURfeE1nVEdldDRodFR3eWp6ZDRlcGl0U3BZRWxTcDVsa3ZpcGhTajdoWDRxeC1tX2ZaX2RlbV81OFg0Wk0tRmRQOTRQVnQ1eEMwRDhJZ0RlZElGUjRUQzJkdE9qcHhNeldPWVpfWkppckFyWHNXdmlYNnJaWGlJaHpSalItZWlJUkptejkxNGww?oc=5"
+    },
+    {
+      "discussionUrl": null,
       "id": "235f9755ab32",
       "kind": "news",
       "opening": false,
@@ -1050,6 +1090,26 @@
       "tier": "news",
       "title": "Will the MTA ever be able to master elevators?",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdTJaREhHMmZaVFZhNTlPYU51RmhCZHBBUUR0TDZObzZYVTRvYWk4Sjd2bkpjcFEza0RrX1h4YmdHdWhKU05vcDExLThWaVBDblRUV1k4bkR6OW1udGtaZVNVT3ZyN09FeXFnVHFPOFZxT1FtTUdkUWJJNjBYa2ZsVHZSeG55MGgwOFk1Tmdn?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "id": "09286bc3f4bb",
+      "kind": "news",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YNHNDdDQ3bU5OVTFleHNUS3NsR1NpVmFZWlVPNTBQWm5vZFByMlVGVHRmelYzbFRfRXdBaVZEX0wyQU9SMTBlRHpNNEROVG93aHJLMG95aU5GMDZzaWRORzBpS1UzT1RfU0hmQQ?oc=5"
+      ],
+      "publishedAt": "2026-08-03T07:00:00.000Z",
+      "reason": "not-opening",
+      "source": "LI Press",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "unverified",
+      "title": "Floral Park, Bellerose LIRR stations to receive accessibility upgrades",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YNHNDdDQ3bU5OVTFleHNUS3NsR1NpVmFZWlVPNTBQWm5vZFByMlVGVHRmelYzbFRfRXdBaVZEX0wyQU9SMTBlRHpNNEROVG93aHJLMG95aU5GMDZzaWRORzBpS1UzT1RfU0hmQQ?oc=5"
     },
     {
       "discussionUrl": null,

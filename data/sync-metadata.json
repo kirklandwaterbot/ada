@@ -5,14 +5,14 @@
   "json_api_url": "https://data.ny.gov/resource/94fv-bak7.json?$limit=5000&$order=equipment_code",
   "count_api_url": "https://data.ny.gov/resource/94fv-bak7.json?$select=count(*)",
   "upstream_source": "live_api",
-  "synced_at": "2026-12-09T23:53:27.036Z",
-  "local_snapshot_written_at": "2026-12-09T23:53:27.036Z",
+  "synced_at": "2026-12-11T02:18:51.850Z",
+  "local_snapshot_written_at": "2026-12-11T02:18:51.850Z",
   "csv_bytes": 469039,
   "row_count_loaded": 759,
   "row_count_expected": 759,
   "row_count_matches": true,
   "equipment_status_source_url": "https://www.mta.info/elevator-escalator-status",
-  "equipment_status_checked_at": "2026-12-09T23:53:27.584Z",
-  "current_outage_count": 23,
-  "future_outage_count": 189
+  "equipment_status_checked_at": "2026-12-11T02:18:52.769Z",
+  "current_outage_count": 24,
+  "future_outage_count": 174
 }
