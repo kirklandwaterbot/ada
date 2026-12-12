@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "checkedAt": "2026-12-11T02:19:07.125Z",
+    "checkedAt": "2026-12-12T02:08:13.129Z",
     "legacyProjectCount": 80,
-    "modernProjectCount": 18,
+    "modernProjectCount": 16,
     "pageSourceMode": "local_snapshot",
-    "projectCount": 98,
+    "projectCount": 96,
     "sourceCounts": {
-      "modernDetails": 156,
-      "modernBudgets": 5131,
-      "modernSchedules": 416,
+      "modernDetails": 138,
+      "modernBudgets": 5745,
+      "modernSchedules": 608,
       "legacySummaryHistory": 1540,
       "legacyBudgetDetails": 5839
     }
@@ -3388,7 +3388,7 @@
               "title": "Schedule Adjustment"
             },
             {
-              "date": "2025-02-01",
+              "date": "2025-02-04",
               "description": "Work at Laurelton mentioned in our weekly newsletter.",
               "flagged": false,
               "title": "Progress Update"
@@ -3401,7 +3401,19 @@
             },
             {
               "date": "2025-11-18",
-              "description": "Work at St Albans mentioned in our weekly newsletter.",
+              "description": "Opened the accessible St Albans station and returned the Auburndale elevator to service.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2025-12-23",
+              "description": "Reported completion of Valley Stream station improvements.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-01-27",
+              "description": "Opened the newly accessible Laurelton station.",
               "flagged": false,
               "title": "Progress Update"
             }
@@ -3425,7 +3437,7 @@
       "services": [],
       "slug": "modern-12648",
       "source": "modern",
-      "sourceRecordAsOf": "2026-07-01",
+      "sourceRecordAsOf": "2026-09-01",
       "sourceUrl": "https://data.ny.gov/d/9hy6-8j6t",
       "stage": "Complete",
       "startDate": "2022-12-01",
@@ -3439,8 +3451,74 @@
         "Stations"
       ],
       "baselineCompletionDate": "2027-05-23",
-      "budgetDeltaPercent": 0.5057200661272864,
+      "budgetDeltaPercent": 0.7253972143498939,
       "budgetHistory": [
+        {
+          "baselineBudget": 159675689,
+          "currentBudget": 160833972,
+          "date": "2026-09-01",
+          "expenditures": 95507379,
+          "lines": [
+            {
+              "acep": "M8020202",
+              "annotations": null,
+              "baselineBudget": 738382,
+              "currentBudget": 1038382,
+              "expenditures": 688200
+            },
+            {
+              "acep": "M8020209",
+              "annotations": null,
+              "baselineBudget": 158937307,
+              "currentBudget": 159795590,
+              "expenditures": 94819179
+            }
+          ]
+        },
+        {
+          "baselineBudget": 159675689,
+          "currentBudget": 160783201,
+          "date": "2026-08-01",
+          "expenditures": 89907422,
+          "lines": [
+            {
+              "acep": "M8020202",
+              "annotations": null,
+              "baselineBudget": 738382,
+              "currentBudget": 1038382,
+              "expenditures": 653960
+            },
+            {
+              "acep": "M8020209",
+              "annotations": null,
+              "baselineBudget": 158937307,
+              "currentBudget": 159744819,
+              "expenditures": 89253462
+            }
+          ]
+        },
+        {
+          "baselineBudget": 159675689,
+          "currentBudget": 160483201,
+          "date": "2026-07-01",
+          "expenditures": 84647351,
+          "lines": [
+            {
+              "acep": "M8020202",
+              "annotations": null,
+              "baselineBudget": 738382,
+              "currentBudget": 738382,
+              "expenditures": 653960
+            },
+            {
+              "acep": "M8020209",
+              "annotations": null,
+              "baselineBudget": 158937307,
+              "currentBudget": 159744819,
+              "expenditures": 83993391
+            }
+          ]
+        },
         {
           "baselineBudget": 159675689,
           "currentBudget": 160483201,
@@ -3910,11 +3988,11 @@
         "8"
       ],
       "contractNumber": "MN1000189246",
-      "contractType": "Design Build",
-      "currentBudget": 160483201,
+      "contractType": "Design-Build",
+      "currentBudget": 160833972,
       "description": "As part of the MTA’s commitment to systemwide accessibility, we are making the Botanical Gardens, Williams Bridge, and Woodlawn Metro-North stations accessible and improving the station environment. We will completely rebuild the Williams Bridge and Woodlawn stations and make them accessible with new elevators at each platform. The Botanical Garden station will receive new elevators, structural repairs, new platform features, and a rehabilitation of the historic station canopy, among other improvements.",
       "estimatedCompletionDate": "2027-05-23",
-      "expenditures": 79723795,
+      "expenditures": 95507379,
       "externalId": "12040",
       "initiatives": [
         "Accessibility"
@@ -3970,14 +4048,32 @@
               "title": "Baselines Set"
             },
             {
-              "date": "2025-05-01",
-              "description": "Work at project stations mentioned in our weekly newsletter.",
+              "date": "2025-05-13",
+              "description": "Reported utility relocation ahead of Harlem Line accessibility work.",
               "flagged": false,
               "title": "Progress Update"
             },
             {
-              "date": "2025-07-01",
-              "description": "Work at project stations mentioned in our weekly newsletter.",
+              "date": "2025-06-24",
+              "description": "Highlighted accessibility upgrades at Woodlawn, Williams Bridge and Botanical Garden.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2025-07-22",
+              "description": "Reported progress at the three Harlem Line stations after utility relocation.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-04-07",
+              "description": "Reported accessibility and platform construction at Woodlawn, Williams Bridge and Botanical Garden.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-09-08",
+              "description": "Advanced Harlem Line platforms and accessibility upgrades.",
               "flagged": false,
               "title": "Progress Update"
             }
@@ -4004,7 +4100,7 @@
       ],
       "slug": "modern-12040",
       "source": "modern",
-      "sourceRecordAsOf": "2026-07-01",
+      "sourceRecordAsOf": "2026-09-01",
       "sourceUrl": "https://data.ny.gov/d/9hy6-8j6t",
       "stage": "Construction",
       "startDate": "2024-10-01",
@@ -4015,11 +4111,77 @@
         "New York City Transit"
       ],
       "assetCategories": [
-        "Passenger Stations"
+        "Stations"
       ],
       "baselineCompletionDate": "2025-04-28",
       "budgetDeltaPercent": -3.0506486041081504,
       "budgetHistory": [
+        {
+          "baselineBudget": 167216178,
+          "currentBudget": 162115000,
+          "date": "2026-09-01",
+          "expenditures": 134918524,
+          "lines": [
+            {
+              "acep": "T8041224",
+              "annotations": null,
+              "baselineBudget": 124671624,
+              "currentBudget": 122134430,
+              "expenditures": 103410854
+            },
+            {
+              "acep": "T8041311",
+              "annotations": null,
+              "baselineBudget": 42544554,
+              "currentBudget": 39980570,
+              "expenditures": 31507670
+            }
+          ]
+        },
+        {
+          "baselineBudget": 167216178,
+          "currentBudget": 162115000,
+          "date": "2026-08-01",
+          "expenditures": 133901320,
+          "lines": [
+            {
+              "acep": "T8041224",
+              "annotations": null,
+              "baselineBudget": 124671624,
+              "currentBudget": 122134430,
+              "expenditures": 102526234
+            },
+            {
+              "acep": "T8041311",
+              "annotations": null,
+              "baselineBudget": 42544554,
+              "currentBudget": 39980570,
+              "expenditures": 31375086
+            }
+          ]
+        },
+        {
+          "baselineBudget": 167216178,
+          "currentBudget": 162115000,
+          "date": "2026-07-01",
+          "expenditures": 132959416,
+          "lines": [
+            {
+              "acep": "T8041224",
+              "annotations": null,
+              "baselineBudget": 124671624,
+              "currentBudget": 122134430,
+              "expenditures": 101839440
+            },
+            {
+              "acep": "T8041311",
+              "annotations": null,
+              "baselineBudget": 42544554,
+              "currentBudget": 39980570,
+              "expenditures": 31119976
+            }
+          ]
+        },
         {
           "baselineBudget": 167216178,
           "currentBudget": 162115000,
@@ -4974,11 +5136,11 @@
         "9"
       ],
       "contractNumber": "A37145",
-      "contractType": "Design Build",
+      "contractType": "Design-Build",
       "currentBudget": 162115000,
       "description": "As part of the MTA’s commitment to systemwide accessibility, we are making this station accessible and improving the station environment. This project will fully renew the Borough Hall 4/5 station and make it fully accessible. We will add 3 new elevators, widen and upgrade staircases, and reconfigure parts of the station to accommodate the new accessible features. As part of the renewal work, we will replace platform edges and wall tiles, repair steel beams and girders that keep the station safe and waterproof the station roof.",
-      "estimatedCompletionDate": "2026-08-06",
-      "expenditures": 132276651,
+      "estimatedCompletionDate": "2026-10-30",
+      "expenditures": 134918524,
       "externalId": "11097",
       "initiatives": [
         "Accessibility"
@@ -5025,7 +5187,7 @@
           "state": "Complete"
         },
         {
-          "endDate": "2026-08-06",
+          "endDate": "2026-10-30",
           "milestones": [
             {
               "date": "2023-03-01",
@@ -5034,19 +5196,19 @@
               "title": "Baselines Set"
             },
             {
-              "date": "2025-01-01",
+              "date": "2025-01-14",
               "description": "Work at Borough Hall mentioned in our weekly newsletter.",
               "flagged": false,
               "title": "Progress Update"
             },
             {
-              "date": "2025-02-01",
+              "date": "2025-02-18",
               "description": "Work at Borough Hall mentioned in our weekly newsletter.",
               "flagged": false,
               "title": "Progress Update"
             },
             {
-              "date": "2025-04-01",
+              "date": "2025-04-15",
               "description": "Work at Borough Hall mentioned in our weekly newsletter.",
               "flagged": false,
               "title": "Progress Update"
@@ -5056,6 +5218,18 @@
               "description": "Completion delay due to field issues related to the elevator work.",
               "flagged": true,
               "title": "Schedule Adjustment"
+            },
+            {
+              "date": "2026-01-20",
+              "description": "Reported on Borough Hall renewal and new elevators.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-07-28",
+              "description": "Celebrated completion of Borough Hall accessibility and station renewal.",
+              "flagged": false,
+              "title": "Progress Update"
             }
           ],
           "name": "Construction",
@@ -5080,7 +5254,7 @@
       ],
       "slug": "modern-11097",
       "source": "modern",
-      "sourceRecordAsOf": "2026-07-01",
+      "sourceRecordAsOf": "2026-09-01",
       "sourceUrl": "https://data.ny.gov/d/9hy6-8j6t",
       "stage": "Construction",
       "startDate": "2022-12-01",
@@ -5091,11 +5265,77 @@
         "New York City Transit"
       ],
       "assetCategories": [
-        "Passenger Stations"
+        "Stations"
       ],
       "baselineCompletionDate": "2028-11-30",
       "budgetDeltaPercent": 0,
       "budgetHistory": [
+        {
+          "baselineBudget": 134356238,
+          "currentBudget": 134356238,
+          "date": "2026-09-01",
+          "expenditures": 16773455,
+          "lines": [
+            {
+              "acep": "T80412A3",
+              "annotations": null,
+              "baselineBudget": 6974816,
+              "currentBudget": 6974816,
+              "expenditures": 64414
+            },
+            {
+              "acep": "T8041301",
+              "annotations": null,
+              "baselineBudget": 127381422,
+              "currentBudget": 127381422,
+              "expenditures": 16709041
+            }
+          ]
+        },
+        {
+          "baselineBudget": 134356238,
+          "currentBudget": 134356238,
+          "date": "2026-08-01",
+          "expenditures": 16328111,
+          "lines": [
+            {
+              "acep": "T80412A3",
+              "annotations": null,
+              "baselineBudget": 6974816,
+              "currentBudget": 6974816,
+              "expenditures": 58790
+            },
+            {
+              "acep": "T8041301",
+              "annotations": null,
+              "baselineBudget": 127381422,
+              "currentBudget": 127381422,
+              "expenditures": 16269321
+            }
+          ]
+        },
+        {
+          "baselineBudget": 134356238,
+          "currentBudget": 134356238,
+          "date": "2026-07-01",
+          "expenditures": 10280671,
+          "lines": [
+            {
+              "acep": "T80412A3",
+              "annotations": null,
+              "baselineBudget": 6974816,
+              "currentBudget": 6974816,
+              "expenditures": 57843
+            },
+            {
+              "acep": "T8041301",
+              "annotations": null,
+              "baselineBudget": 127381422,
+              "currentBudget": 127381422,
+              "expenditures": 10222828
+            }
+          ]
+        },
         {
           "baselineBudget": 134356238,
           "currentBudget": 134356238,
@@ -5258,11 +5498,11 @@
         "9"
       ],
       "contractNumber": "A37149",
-      "contractType": "Design Build",
+      "contractType": "Design-Build",
       "currentBudget": 134356238,
       "description": "As part of the MTA’s commitment to systemwide accessibility, we are making the Bryant Park-5 Av subway station complex accessible and improving the station environment. This project will make both the Bryant Park-42 St B/D/F/M and 5 Av 7 stations newly accessible with new elevators, wider staircases, and new ADA-compliant boarding areas, in addition to making critical state of good repair improvements.",
       "estimatedCompletionDate": "2028-11-30",
-      "expenditures": 8277972,
+      "expenditures": 16773455,
       "externalId": "13479",
       "initiatives": [
         "Accessibility",
@@ -5307,6 +5547,12 @@
           "endDate": "2028-11-30",
           "milestones": [
             {
+              "date": "2025-12-23",
+              "description": "Awarded the accessibility contract for the Bryant Park and 5 Av complex.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
               "date": "2026-03-01",
               "description": "Budget: $134,356,237; Goal Completion Date: 11/30/2028",
               "flagged": false,
@@ -5338,7 +5584,7 @@
       ],
       "slug": "modern-13479",
       "source": "modern",
-      "sourceRecordAsOf": "2026-07-01",
+      "sourceRecordAsOf": "2026-09-01",
       "sourceUrl": "https://data.ny.gov/d/9hy6-8j6t",
       "stage": "Construction",
       "startDate": "2025-12-01",
@@ -5349,11 +5595,77 @@
         "New York City Transit"
       ],
       "assetCategories": [
-        "Passenger Stations"
+        "Stations"
       ],
       "baselineCompletionDate": "2023-07-04",
       "budgetDeltaPercent": 5.249207780674543,
       "budgetHistory": [
+        {
+          "baselineBudget": 160409177,
+          "currentBudget": 168829388,
+          "date": "2026-09-01",
+          "expenditures": 153376794,
+          "lines": [
+            {
+              "acep": "T7041315",
+              "annotations": null,
+              "baselineBudget": 109737282,
+              "currentBudget": 117956441,
+              "expenditures": 110365603
+            },
+            {
+              "acep": "T7041338",
+              "annotations": null,
+              "baselineBudget": 50671895,
+              "currentBudget": 50872947,
+              "expenditures": 43011191
+            }
+          ]
+        },
+        {
+          "baselineBudget": 160409177,
+          "currentBudget": 168829388,
+          "date": "2026-08-01",
+          "expenditures": 151969365,
+          "lines": [
+            {
+              "acep": "T7041315",
+              "annotations": null,
+              "baselineBudget": 109737282,
+              "currentBudget": 117956441,
+              "expenditures": 109200390
+            },
+            {
+              "acep": "T7041338",
+              "annotations": null,
+              "baselineBudget": 50671895,
+              "currentBudget": 50872947,
+              "expenditures": 42768975
+            }
+          ]
+        },
+        {
+          "baselineBudget": 160409177,
+          "currentBudget": 168829388,
+          "date": "2026-07-01",
+          "expenditures": 151066649,
+          "lines": [
+            {
+              "acep": "T7041315",
+              "annotations": null,
+              "baselineBudget": 109737282,
+              "currentBudget": 117956441,
+              "expenditures": 108479122
+            },
+            {
+              "acep": "T7041338",
+              "annotations": null,
+              "baselineBudget": 50671895,
+              "currentBudget": 50872947,
+              "expenditures": 42587527
+            }
+          ]
+        },
         {
           "baselineBudget": 160409177,
           "currentBudget": 168829388,
@@ -6924,11 +7236,11 @@
         "7"
       ],
       "contractNumber": "A37150E",
-      "contractType": "Design Build",
+      "contractType": "Design-Build",
       "currentBudget": 168829388,
       "description": "As part of the MTA’s commitment to systemwide accessibility, we are making the 149 St Grand Concourse complex and Tremont Av BD stations accessible and improving the station environments. At 149 St Grand Concourse, we will construct new customer circulation areas, make critical state of good repair upgrades, and add new elevators and digital customer information screens. At Tremont Av, we will install new elevators, reconstruct staircases, and renew platform edges. Together, these projects will make these stations fully accessible.",
-      "estimatedCompletionDate": "2026-07-31",
-      "expenditures": 149490752,
+      "estimatedCompletionDate": "2026-11-30",
+      "expenditures": 153376794,
       "externalId": "8356",
       "initiatives": [
         "Accessibility"
@@ -6975,7 +7287,7 @@
           "state": "Complete"
         },
         {
-          "endDate": "2026-07-31",
+          "endDate": "2026-11-30",
           "milestones": [
             {
               "date": "2020-11-01",
@@ -7008,6 +7320,12 @@
               "title": "Schedule Adjustment"
             },
             {
+              "date": "2025-02-25",
+              "description": "Exposed and repaired structural steel at 149 St–Grand Concourse.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
               "date": "2025-09-01",
               "description": "Completion delay due to additional work orders, including steel repairs and refuge area.",
               "flagged": false,
@@ -7018,6 +7336,12 @@
               "description": "Budget was adjusted based on the costs of construction and support requirements at the time of award. Subsequent budget increase was for additional support costs required during construction. Schedule updated to reflect current work plan; completion delay due to additional work orders, including steel repairs and refuge area.",
               "flagged": true,
               "title": "Schedule Adjustment"
+            },
+            {
+              "date": "2026-09-22",
+              "description": "Opened the newly accessible 149 St–Grand Concourse station and renamed it for Hostos.",
+              "flagged": false,
+              "title": "Progress Update"
             }
           ],
           "name": "Construction",
@@ -7046,7 +7370,7 @@
       ],
       "slug": "modern-8356",
       "source": "modern",
-      "sourceRecordAsOf": "2026-07-01",
+      "sourceRecordAsOf": "2026-09-01",
       "sourceUrl": "https://data.ny.gov/d/9hy6-8j6t",
       "stage": "Construction",
       "startDate": "2020-08-01",
@@ -7057,12 +7381,120 @@
         "New York City Transit"
       ],
       "assetCategories": [
-        "Track",
-        "Passenger Stations"
+        "Stations",
+        "Track"
       ],
       "baselineCompletionDate": "2027-09-07",
-      "budgetDeltaPercent": 1.747016807891083,
+      "budgetDeltaPercent": 1.8535236219068396,
       "budgetHistory": [
+        {
+          "baselineBudget": 380648885,
+          "currentBudget": 387704302,
+          "date": "2026-09-01",
+          "expenditures": 182040996,
+          "lines": [
+            {
+              "acep": "T8040714",
+              "annotations": null,
+              "baselineBudget": 22657149,
+              "currentBudget": 22657149,
+              "expenditures": 2009873
+            },
+            {
+              "acep": "T8041234",
+              "annotations": null,
+              "baselineBudget": 9400135,
+              "currentBudget": 12000135,
+              "expenditures": 5163765
+            },
+            {
+              "acep": "T8041346",
+              "annotations": null,
+              "baselineBudget": 347180495,
+              "currentBudget": 351230495,
+              "expenditures": 174072197
+            },
+            {
+              "acep": "T8050288",
+              "annotations": null,
+              "baselineBudget": 1411106,
+              "currentBudget": 1816523,
+              "expenditures": 795161
+            }
+          ]
+        },
+        {
+          "baselineBudget": 380648885,
+          "currentBudget": 387704302,
+          "date": "2026-08-01",
+          "expenditures": 168847076,
+          "lines": [
+            {
+              "acep": "T8040714",
+              "annotations": null,
+              "baselineBudget": 22657149,
+              "currentBudget": 22657149,
+              "expenditures": 1979061
+            },
+            {
+              "acep": "T8041234",
+              "annotations": null,
+              "baselineBudget": 9400135,
+              "currentBudget": 12000135,
+              "expenditures": 4302357
+            },
+            {
+              "acep": "T8041346",
+              "annotations": null,
+              "baselineBudget": 347180495,
+              "currentBudget": 351230495,
+              "expenditures": 161825900
+            },
+            {
+              "acep": "T8050288",
+              "annotations": null,
+              "baselineBudget": 1411106,
+              "currentBudget": 1816523,
+              "expenditures": 739758
+            }
+          ]
+        },
+        {
+          "baselineBudget": 380648885,
+          "currentBudget": 387704302,
+          "date": "2026-07-01",
+          "expenditures": 155507326,
+          "lines": [
+            {
+              "acep": "T8040714",
+              "annotations": null,
+              "baselineBudget": 22657149,
+              "currentBudget": 22657149,
+              "expenditures": 1342268
+            },
+            {
+              "acep": "T8041234",
+              "annotations": null,
+              "baselineBudget": 9400135,
+              "currentBudget": 12000135,
+              "expenditures": 3748635
+            },
+            {
+              "acep": "T8041346",
+              "annotations": null,
+              "baselineBudget": 347180495,
+              "currentBudget": 351230495,
+              "expenditures": 149678078
+            },
+            {
+              "acep": "T8050288",
+              "annotations": null,
+              "baselineBudget": 1411106,
+              "currentBudget": 1816523,
+              "expenditures": 738345
+            }
+          ]
+        },
         {
           "baselineBudget": 380648885,
           "currentBudget": 387298885,
@@ -8187,11 +8619,11 @@
         "9"
       ],
       "contractNumber": "A37130A",
-      "contractType": "Design Build",
-      "currentBudget": 387298885,
+      "contractType": "Design-Build",
+      "currentBudget": 387704302,
       "description": "We are making crucial investments to improve accessibility, circulation, and design at Broadway Junction, Brooklyn's third largest subway station. We’re adding 7 new elevators, a new entrance on Van Sinderen Avenue, refinishing platforms, and improving the passageways that connect the station.  ADA accessibility at Broadway Junction will be transformative for the public realm around the station. ADA accessibility at Broadway Junction will be transformative for the public realm around the station. Read more about this project at mta.info/project/investing-Broadway-junction",
       "estimatedCompletionDate": "2027-09-07",
-      "expenditures": 148730428,
+      "expenditures": 182040996,
       "externalId": "11134",
       "initiatives": [
         "Accessibility"
@@ -8215,7 +8647,7 @@
           "milestones": [
             {
               "date": "2022-01-01",
-              "description": "Bid opening for contract: Rehabilitation of Passenger Stations – Various Locations",
+              "description": "Bid opening for contract: Rehabilitation of Passenger Stations � Various Locations",
               "flagged": false,
               "title": "Bid Opening Date"
             },
@@ -8247,14 +8679,44 @@
               "title": "Baselines Set"
             },
             {
-              "date": "2025-04-01",
+              "date": "2025-04-29",
               "description": "Work at Broadway Junction mentioned in our weekly newsletter.",
               "flagged": false,
               "title": "Progress Update"
             },
             {
-              "date": "2025-07-01",
-              "description": "Work at Broadway Junction mentioned in our weekly newsletter.",
+              "date": "2025-07-15",
+              "description": "Advanced accessibility work at Broadway Junction during the Canarsie Line outage.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2025-10-14",
+              "description": "Reported accessibility construction at Broadway Junction.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2025-12-16",
+              "description": "Highlighted Broadway Junction accessibility in coverage of ADA construction.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-02-24",
+              "description": "Reported progress on the new Broadway Junction station entrance and accessibility improvements.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-06-23",
+              "description": "Reported progress on Broadway Junction accessibility.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-08-18",
+              "description": "Reported accessibility construction at Broadway Junction.",
               "flagged": false,
               "title": "Progress Update"
             }
@@ -8284,7 +8746,7 @@
       ],
       "slug": "modern-11134",
       "source": "modern",
-      "sourceRecordAsOf": "2026-07-01",
+      "sourceRecordAsOf": "2026-09-01",
       "sourceUrl": "https://data.ny.gov/d/9hy6-8j6t",
       "stage": "Construction",
       "startDate": "2023-12-01",
@@ -8295,11 +8757,245 @@
         "New York City Transit"
       ],
       "assetCategories": [
-        "Passenger Stations"
+        "Stations"
       ],
       "baselineCompletionDate": "2026-06-30",
       "budgetDeltaPercent": 1.5049570229272466e-7,
       "budgetHistory": [
+        {
+          "baselineBudget": 664470802,
+          "currentBudget": 664470803,
+          "date": "2026-09-01",
+          "expenditures": 256891252,
+          "lines": [
+            {
+              "acep": "T8040715",
+              "annotations": null,
+              "baselineBudget": 74874726,
+              "currentBudget": 74797894,
+              "expenditures": 32459265
+            },
+            {
+              "acep": "T8041209",
+              "annotations": null,
+              "baselineBudget": 28127154,
+              "currentBudget": 28203986,
+              "expenditures": 9634215
+            },
+            {
+              "acep": "T8041312",
+              "annotations": null,
+              "baselineBudget": 89251681,
+              "currentBudget": 89611073,
+              "expenditures": 29160051
+            },
+            {
+              "acep": "T8041314",
+              "annotations": null,
+              "baselineBudget": 49238743,
+              "currentBudget": 49287496,
+              "expenditures": 21320398
+            },
+            {
+              "acep": "T8041321",
+              "annotations": null,
+              "baselineBudget": 63847491,
+              "currentBudget": 63866423,
+              "expenditures": 26742718
+            },
+            {
+              "acep": "T8041333",
+              "annotations": null,
+              "baselineBudget": 53210562,
+              "currentBudget": 53210562,
+              "expenditures": 23681333
+            },
+            {
+              "acep": "T8041336",
+              "annotations": null,
+              "baselineBudget": 60185049,
+              "currentBudget": 60185049,
+              "expenditures": 21582225
+            },
+            {
+              "acep": "T8041338",
+              "annotations": null,
+              "baselineBudget": 73241565,
+              "currentBudget": 73241565,
+              "expenditures": 27810174
+            },
+            {
+              "acep": "T8041339",
+              "annotations": null,
+              "baselineBudget": 119385816,
+              "currentBudget": 119318132,
+              "expenditures": 41418190
+            },
+            {
+              "acep": "T8041348",
+              "annotations": null,
+              "baselineBudget": 53108015,
+              "currentBudget": 52748623,
+              "expenditures": 23082683
+            }
+          ]
+        },
+        {
+          "baselineBudget": 664470802,
+          "currentBudget": 664470803,
+          "date": "2026-08-01",
+          "expenditures": 255572478,
+          "lines": [
+            {
+              "acep": "T8040715",
+              "annotations": null,
+              "baselineBudget": 74874726,
+              "currentBudget": 74797894,
+              "expenditures": 32199400
+            },
+            {
+              "acep": "T8041209",
+              "annotations": null,
+              "baselineBudget": 28127154,
+              "currentBudget": 28203986,
+              "expenditures": 9597763
+            },
+            {
+              "acep": "T8041312",
+              "annotations": null,
+              "baselineBudget": 89251681,
+              "currentBudget": 89611073,
+              "expenditures": 29036741
+            },
+            {
+              "acep": "T8041314",
+              "annotations": null,
+              "baselineBudget": 49238743,
+              "currentBudget": 49287496,
+              "expenditures": 21255293
+            },
+            {
+              "acep": "T8041321",
+              "annotations": null,
+              "baselineBudget": 63847491,
+              "currentBudget": 63866423,
+              "expenditures": 26663131
+            },
+            {
+              "acep": "T8041333",
+              "annotations": null,
+              "baselineBudget": 53210562,
+              "currentBudget": 53210562,
+              "expenditures": 23617068
+            },
+            {
+              "acep": "T8041336",
+              "annotations": null,
+              "baselineBudget": 60185049,
+              "currentBudget": 60185049,
+              "expenditures": 21506640
+            },
+            {
+              "acep": "T8041338",
+              "annotations": null,
+              "baselineBudget": 73241565,
+              "currentBudget": 73241565,
+              "expenditures": 27503986
+            },
+            {
+              "acep": "T8041339",
+              "annotations": null,
+              "baselineBudget": 119385816,
+              "currentBudget": 119318132,
+              "expenditures": 41179143
+            },
+            {
+              "acep": "T8041348",
+              "annotations": null,
+              "baselineBudget": 53108015,
+              "currentBudget": 52748623,
+              "expenditures": 23013313
+            }
+          ]
+        },
+        {
+          "baselineBudget": 664470802,
+          "currentBudget": 664470803,
+          "date": "2026-07-01",
+          "expenditures": 254549479,
+          "lines": [
+            {
+              "acep": "T8040715",
+              "annotations": null,
+              "baselineBudget": 74874726,
+              "currentBudget": 74797894,
+              "expenditures": 31874643
+            },
+            {
+              "acep": "T8041209",
+              "annotations": null,
+              "baselineBudget": 28127154,
+              "currentBudget": 28203986,
+              "expenditures": 9574957
+            },
+            {
+              "acep": "T8041312",
+              "annotations": null,
+              "baselineBudget": 89251681,
+              "currentBudget": 89611073,
+              "expenditures": 28945710
+            },
+            {
+              "acep": "T8041314",
+              "annotations": null,
+              "baselineBudget": 49238743,
+              "currentBudget": 49287496,
+              "expenditures": 21234549
+            },
+            {
+              "acep": "T8041321",
+              "annotations": null,
+              "baselineBudget": 63847491,
+              "currentBudget": 63866423,
+              "expenditures": 26652314
+            },
+            {
+              "acep": "T8041333",
+              "annotations": null,
+              "baselineBudget": 53210562,
+              "currentBudget": 53210562,
+              "expenditures": 23613765
+            },
+            {
+              "acep": "T8041336",
+              "annotations": null,
+              "baselineBudget": 60185049,
+              "currentBudget": 60185049,
+              "expenditures": 21377278
+            },
+            {
+              "acep": "T8041338",
+              "annotations": null,
+              "baselineBudget": 73241565,
+              "currentBudget": 73241565,
+              "expenditures": 27243731
+            },
+            {
+              "acep": "T8041339",
+              "annotations": null,
+              "baselineBudget": 119385816,
+              "currentBudget": 119318132,
+              "expenditures": 41034735
+            },
+            {
+              "acep": "T8041348",
+              "annotations": null,
+              "baselineBudget": 53108015,
+              "currentBudget": 52748623,
+              "expenditures": 22997797
+            }
+          ]
+        },
         {
           "baselineBudget": 664470802,
           "currentBudget": 664470803,
@@ -11900,11 +12596,11 @@
         "9"
       ],
       "contractNumber": "A37140",
-      "contractType": "Design Build",
+      "contractType": "Design-Build",
       "currentBudget": 664470803,
       "description": "As part of the MTA’s commitment to systemwide accessibility, we are making accessibility improvements at 13 stations. This project includes eight stations being made newly accessible and five stations receiving elevator replacements with more modern, reliable units. We are also making structural, architectural, and electrical improvements that make way for these new elements and allow them to function safely and reliably.",
-      "estimatedCompletionDate": "2026-12-31",
-      "expenditures": 252226930,
+      "estimatedCompletionDate": "2027-01-26",
+      "expenditures": 256891252,
       "externalId": "12420",
       "initiatives": [
         "Accessibility"
@@ -11951,41 +12647,65 @@
           "state": "Complete"
         },
         {
-          "endDate": "2026-12-31",
+          "endDate": "2027-01-26",
           "milestones": [
             {
               "date": "2023-03-01",
-              "description": "Budget: $664,470,802; Goal Completion Date: 09/30/2026",
+              "description": "Budget: $664,470,802; Goal Completion Date: 06/30/2026",
               "flagged": false,
               "title": "Baselines Set"
             },
             {
-              "date": "2025-02-01",
+              "date": "2023-05-01",
+              "description": "Schedule updated to reflect current work plan.",
+              "flagged": false,
+              "title": "Schedule Adjustment"
+            },
+            {
+              "date": "2025-02-04",
               "description": "Work at Church Av mentioned in our weekly newsletter.",
               "flagged": false,
               "title": "Progress Update"
             },
             {
-              "date": "2025-03-01",
+              "date": "2025-03-04",
               "description": "Work at Church Av mentioned in our weekly newsletter.",
               "flagged": false,
               "title": "Progress Update"
             },
             {
-              "date": "2025-03-01",
+              "date": "2025-03-25",
               "description": "Work at Sheepshead Bay mentioned in our weekly newsletter.",
               "flagged": false,
               "title": "Progress Update"
             },
             {
-              "date": "2025-05-01",
-              "description": "Work at Kings Hwy mentioned in our weekly newsletter.",
+              "date": "2025-05-13",
+              "description": "Installed the elevator frame at Kings Hwy on the F line.",
               "flagged": false,
               "title": "Progress Update"
             },
             {
-              "date": "2025-09-01",
-              "description": "Work at Rockaway Blvd mentioned in our weekly newsletter.",
+              "date": "2025-08-12",
+              "description": "Reported accessibility work and platform-edge upgrades at Rockaway Blvd.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2025-09-09",
+              "description": "Opened two elevators at Mosholu Pkwy.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2025-10-07",
+              "description": "Reported accessibility work and new canopies at Kings Hwy.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2025-10-28",
+              "description": "Reported that Church Av accessibility work was nearing completion.",
               "flagged": false,
               "title": "Progress Update"
             },
@@ -11996,10 +12716,58 @@
               "title": "Progress Update"
             },
             {
+              "date": "2025-12-02",
+              "description": "Celebrated the opening of new Church Av elevators.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2025-12-09",
+              "description": "Recalled the opening of new Church Av elevators.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2025-12-30",
+              "description": "Recapped opening the newly accessible Mosholu Pkwy station.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-02-24",
+              "description": "Reported accessibility construction at Sheepshead Bay.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
               "date": "2026-03-01",
               "description": "This project is part of a bundle contract; completion delay due to phasing of activities related to the connector bridge",
               "flagged": true,
               "title": "Schedule Adjustment"
+            },
+            {
+              "date": "2026-03-10",
+              "description": "Advanced accessibility work at Kings Hwy.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-03-17",
+              "description": "Highlighted Kings Hwy accessibility construction.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-06-16",
+              "description": "Opened the newly accessible Rockaway Blvd station.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-08-25",
+              "description": "Opened the newly accessible Kings Hwy station on the F line.",
+              "flagged": false,
+              "title": "Progress Update"
             }
           ],
           "name": "Construction",
@@ -12031,7 +12799,7 @@
       ],
       "slug": "modern-12420",
       "source": "modern",
-      "sourceRecordAsOf": "2026-07-01",
+      "sourceRecordAsOf": "2026-09-01",
       "sourceUrl": "https://data.ny.gov/d/9hy6-8j6t",
       "stage": "Construction",
       "startDate": "2022-12-01",
@@ -12042,11 +12810,182 @@
         "New York City Transit"
       ],
       "assetCategories": [
-        "Passenger Stations"
+        "Stations"
       ],
       "baselineCompletionDate": "2025-06-16",
       "budgetDeltaPercent": -5.0656720270917415,
       "budgetHistory": [
+        {
+          "baselineBudget": 229059322,
+          "currentBudget": 217455928,
+          "date": "2026-09-01",
+          "expenditures": 194472386,
+          "lines": [
+            {
+              "acep": "T7041322",
+              "annotations": null,
+              "baselineBudget": 30401707,
+              "currentBudget": 30401707,
+              "expenditures": 29319811
+            },
+            {
+              "acep": "T8040718",
+              "annotations": null,
+              "baselineBudget": 13840841,
+              "currentBudget": 14413944,
+              "expenditures": 12436377
+            },
+            {
+              "acep": "T8041227",
+              "annotations": null,
+              "baselineBudget": 8188332,
+              "currentBudget": 8069376,
+              "expenditures": 6007733
+            },
+            {
+              "acep": "T8041331",
+              "annotations": null,
+              "baselineBudget": 80500264,
+              "currentBudget": 76571907,
+              "expenditures": 70150257
+            },
+            {
+              "acep": "T8041347",
+              "annotations": null,
+              "baselineBudget": 41217545,
+              "currentBudget": 37005683,
+              "expenditures": 34047133
+            },
+            {
+              "acep": "T8041371",
+              "annotations": null,
+              "baselineBudget": 39222993,
+              "currentBudget": 38479878,
+              "expenditures": 32252930
+            },
+            {
+              "acep": "T8041375",
+              "annotations": null,
+              "baselineBudget": 15687640,
+              "currentBudget": 12513433,
+              "expenditures": 10258145
+            }
+          ]
+        },
+        {
+          "baselineBudget": 229059322,
+          "currentBudget": 217455928,
+          "date": "2026-08-01",
+          "expenditures": 190402214,
+          "lines": [
+            {
+              "acep": "T7041322",
+              "annotations": null,
+              "baselineBudget": 30401707,
+              "currentBudget": 30401707,
+              "expenditures": 29319811
+            },
+            {
+              "acep": "T8040718",
+              "annotations": null,
+              "baselineBudget": 13840841,
+              "currentBudget": 14413944,
+              "expenditures": 11608583
+            },
+            {
+              "acep": "T8041227",
+              "annotations": null,
+              "baselineBudget": 8188332,
+              "currentBudget": 8069376,
+              "expenditures": 5806007
+            },
+            {
+              "acep": "T8041331",
+              "annotations": null,
+              "baselineBudget": 80500264,
+              "currentBudget": 76571907,
+              "expenditures": 68976545
+            },
+            {
+              "acep": "T8041347",
+              "annotations": null,
+              "baselineBudget": 41217545,
+              "currentBudget": 37005683,
+              "expenditures": 33920513
+            },
+            {
+              "acep": "T8041371",
+              "annotations": null,
+              "baselineBudget": 39222993,
+              "currentBudget": 38479878,
+              "expenditures": 30681475
+            },
+            {
+              "acep": "T8041375",
+              "annotations": null,
+              "baselineBudget": 15687640,
+              "currentBudget": 12513433,
+              "expenditures": 10089280
+            }
+          ]
+        },
+        {
+          "baselineBudget": 229059322,
+          "currentBudget": 217455928,
+          "date": "2026-07-01",
+          "expenditures": 183932474,
+          "lines": [
+            {
+              "acep": "T7041322",
+              "annotations": null,
+              "baselineBudget": 30401707,
+              "currentBudget": 30401707,
+              "expenditures": 29272582
+            },
+            {
+              "acep": "T8040718",
+              "annotations": null,
+              "baselineBudget": 13840841,
+              "currentBudget": 13840841,
+              "expenditures": 11594225
+            },
+            {
+              "acep": "T8041227",
+              "annotations": null,
+              "baselineBudget": 8188332,
+              "currentBudget": 8188332,
+              "expenditures": 5704424
+            },
+            {
+              "acep": "T8041331",
+              "annotations": null,
+              "baselineBudget": 80500264,
+              "currentBudget": 76576054,
+              "expenditures": 64370007
+            },
+            {
+              "acep": "T8041347",
+              "annotations": null,
+              "baselineBudget": 41217545,
+              "currentBudget": 37005683,
+              "expenditures": 33864590
+            },
+            {
+              "acep": "T8041371",
+              "annotations": null,
+              "baselineBudget": 39222993,
+              "currentBudget": 38929878,
+              "expenditures": 29221388
+            },
+            {
+              "acep": "T8041375",
+              "annotations": null,
+              "baselineBudget": 15687640,
+              "currentBudget": 12513433,
+              "expenditures": 9905258
+            }
+          ]
+        },
         {
           "baselineBudget": 229059322,
           "currentBudget": 217455928,
@@ -14619,11 +15558,11 @@
         "9"
       ],
       "contractNumber": "A37139",
-      "contractType": "Design Build",
+      "contractType": "Design-Build",
       "currentBudget": 217455928,
       "description": "As part of the MTA’s commitment to systemwide accessibility, we are making the Bay Ridge-95 St R, 137 St City College 1, Northern Blvd MR, and Parkchester 6 subway stations accessible and improving the station environment. This project will make all four stations newly accessible with new elevators, wider staircases, and new ADA-compliant boarding areas, in addition to making critical state of good repair improvements.",
-      "estimatedCompletionDate": "2026-09-30",
-      "expenditures": 183958538,
+      "estimatedCompletionDate": "2026-10-08",
+      "expenditures": 194472386,
       "externalId": "12411",
       "initiatives": [
         "Accessibility"
@@ -14670,7 +15609,7 @@
           "state": "Complete"
         },
         {
-          "endDate": "2026-09-30",
+          "endDate": "2026-10-08",
           "milestones": [
             {
               "date": "2023-03-01",
@@ -14685,7 +15624,7 @@
               "title": "Schedule Adjustment"
             },
             {
-              "date": "2025-03-01",
+              "date": "2025-03-18",
               "description": "Work at Parkchester mentioned in our weekly newsletter.",
               "flagged": false,
               "title": "Progress Update"
@@ -14697,14 +15636,14 @@
               "title": "Progress Update"
             },
             {
-              "date": "2025-07-01",
-              "description": "Work at Bay Ridge-95 St mentioned in our weekly newsletter.",
+              "date": "2025-07-08",
+              "description": "Opened Bay Ridge–95 St with two elevators and accessible boarding areas.",
               "flagged": false,
               "title": "Progress Update"
             },
             {
-              "date": "2025-09-01",
-              "description": "Work at Northern Blvd mentioned in our weekly newsletter.",
+              "date": "2025-08-19",
+              "description": "Reported accessibility construction at Northern Blvd.",
               "flagged": false,
               "title": "Progress Update"
             },
@@ -14713,6 +15652,18 @@
               "description": "Schedule updated to reflect current work plan; completion delay due to utility relocation work.",
               "flagged": false,
               "title": "Schedule Adjustment"
+            },
+            {
+              "date": "2025-12-30",
+              "description": "Recapped the opening of accessible facilities at Northern Blvd.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-01-13",
+              "description": "Reported Parkchester accessibility progress.",
+              "flagged": false,
+              "title": "Progress Update"
             },
             {
               "date": "2026-06-01",
@@ -14745,7 +15696,7 @@
       ],
       "slug": "modern-12411",
       "source": "modern",
-      "sourceRecordAsOf": "2026-07-01",
+      "sourceRecordAsOf": "2026-09-01",
       "sourceUrl": "https://data.ny.gov/d/9hy6-8j6t",
       "stage": "Construction",
       "startDate": "2022-12-01",
@@ -14757,13 +15708,394 @@
         "New York City Transit"
       ],
       "assetCategories": [
-        "Staten Island Railway",
-        "Track",
-        "Passenger Stations"
+        "Miscellaneous",
+        "Stations",
+        "Track"
       ],
       "baselineCompletionDate": "2026-12-23",
       "budgetDeltaPercent": 0,
       "budgetHistory": [
+        {
+          "baselineBudget": 854310538,
+          "currentBudget": 854310538,
+          "date": "2026-09-01",
+          "expenditures": 463003660,
+          "lines": [
+            {
+              "acep": "S8070107",
+              "annotations": null,
+              "baselineBudget": 32324823,
+              "currentBudget": 32324823,
+              "expenditures": 20802234
+            },
+            {
+              "acep": "T8041256",
+              "annotations": null,
+              "baselineBudget": 14664774,
+              "currentBudget": 14664774,
+              "expenditures": 6947762
+            },
+            {
+              "acep": "T8041257",
+              "annotations": null,
+              "baselineBudget": 31402844,
+              "currentBudget": 31402844,
+              "expenditures": 5909906
+            },
+            {
+              "acep": "T8041259",
+              "annotations": null,
+              "baselineBudget": 3078795,
+              "currentBudget": 3078795,
+              "expenditures": 300022
+            },
+            {
+              "acep": "T8041302",
+              "annotations": null,
+              "baselineBudget": 47553062,
+              "currentBudget": 47553062,
+              "expenditures": 27384963
+            },
+            {
+              "acep": "T8041306",
+              "annotations": null,
+              "baselineBudget": 68238737,
+              "currentBudget": 68238737,
+              "expenditures": 38517696
+            },
+            {
+              "acep": "T8041309",
+              "annotations": null,
+              "baselineBudget": 59475745,
+              "currentBudget": 59475745,
+              "expenditures": 35933659
+            },
+            {
+              "acep": "T8041322",
+              "annotations": null,
+              "baselineBudget": 57104721,
+              "currentBudget": 56984721,
+              "expenditures": 37381402
+            },
+            {
+              "acep": "T8041323",
+              "annotations": null,
+              "baselineBudget": 50224812,
+              "currentBudget": 50103132,
+              "expenditures": 38369886
+            },
+            {
+              "acep": "T8041326",
+              "annotations": null,
+              "baselineBudget": 101927628,
+              "currentBudget": 102047628,
+              "expenditures": 28361659
+            },
+            {
+              "acep": "T8041334",
+              "annotations": null,
+              "baselineBudget": 45676098,
+              "currentBudget": 45797778,
+              "expenditures": 34475325
+            },
+            {
+              "acep": "T8041341",
+              "annotations": null,
+              "baselineBudget": 55423813,
+              "currentBudget": 55423813,
+              "expenditures": 38712893
+            },
+            {
+              "acep": "T8041349",
+              "annotations": null,
+              "baselineBudget": 85294057,
+              "currentBudget": 85294057,
+              "expenditures": 44601559
+            },
+            {
+              "acep": "T8041352",
+              "annotations": null,
+              "baselineBudget": 74576814,
+              "currentBudget": 74576814,
+              "expenditures": 35302669
+            },
+            {
+              "acep": "T8041372",
+              "annotations": null,
+              "baselineBudget": 27151723,
+              "currentBudget": 27151723,
+              "expenditures": 21823423
+            },
+            {
+              "acep": "T8041373",
+              "annotations": null,
+              "baselineBudget": 56257284,
+              "currentBudget": 56257284,
+              "expenditures": 30106015
+            },
+            {
+              "acep": "T8050287",
+              "annotations": null,
+              "baselineBudget": 43934808,
+              "currentBudget": 43934808,
+              "expenditures": 18072587
+            }
+          ]
+        },
+        {
+          "baselineBudget": 854310538,
+          "currentBudget": 854310538,
+          "date": "2026-08-01",
+          "expenditures": 445106470,
+          "lines": [
+            {
+              "acep": "S8070107",
+              "annotations": null,
+              "baselineBudget": 32324823,
+              "currentBudget": 32324823,
+              "expenditures": 18995139
+            },
+            {
+              "acep": "T8041256",
+              "annotations": null,
+              "baselineBudget": 14664774,
+              "currentBudget": 14664774,
+              "expenditures": 6380762
+            },
+            {
+              "acep": "T8041257",
+              "annotations": null,
+              "baselineBudget": 31402844,
+              "currentBudget": 31402844,
+              "expenditures": 5639211
+            },
+            {
+              "acep": "T8041259",
+              "annotations": null,
+              "baselineBudget": 3078795,
+              "currentBudget": 3078795,
+              "expenditures": 300022
+            },
+            {
+              "acep": "T8041302",
+              "annotations": null,
+              "baselineBudget": 47553062,
+              "currentBudget": 47553062,
+              "expenditures": 26294688
+            },
+            {
+              "acep": "T8041306",
+              "annotations": null,
+              "baselineBudget": 68238737,
+              "currentBudget": 68238737,
+              "expenditures": 37722959
+            },
+            {
+              "acep": "T8041309",
+              "annotations": null,
+              "baselineBudget": 59475745,
+              "currentBudget": 59475745,
+              "expenditures": 35564029
+            },
+            {
+              "acep": "T8041322",
+              "annotations": null,
+              "baselineBudget": 57104721,
+              "currentBudget": 56984721,
+              "expenditures": 35245233
+            },
+            {
+              "acep": "T8041323",
+              "annotations": null,
+              "baselineBudget": 50224812,
+              "currentBudget": 50103132,
+              "expenditures": 36882137
+            },
+            {
+              "acep": "T8041326",
+              "annotations": null,
+              "baselineBudget": 101927628,
+              "currentBudget": 102047628,
+              "expenditures": 27834289
+            },
+            {
+              "acep": "T8041334",
+              "annotations": null,
+              "baselineBudget": 45676098,
+              "currentBudget": 45797778,
+              "expenditures": 34025229
+            },
+            {
+              "acep": "T8041341",
+              "annotations": null,
+              "baselineBudget": 55423813,
+              "currentBudget": 55423813,
+              "expenditures": 36349678
+            },
+            {
+              "acep": "T8041349",
+              "annotations": null,
+              "baselineBudget": 85294057,
+              "currentBudget": 85294057,
+              "expenditures": 43117759
+            },
+            {
+              "acep": "T8041352",
+              "annotations": null,
+              "baselineBudget": 74576814,
+              "currentBudget": 74576814,
+              "expenditures": 34001470
+            },
+            {
+              "acep": "T8041372",
+              "annotations": null,
+              "baselineBudget": 27151723,
+              "currentBudget": 27151723,
+              "expenditures": 21800512
+            },
+            {
+              "acep": "T8041373",
+              "annotations": null,
+              "baselineBudget": 56257284,
+              "currentBudget": 56257284,
+              "expenditures": 28986002
+            },
+            {
+              "acep": "T8050287",
+              "annotations": null,
+              "baselineBudget": 43934808,
+              "currentBudget": 43934808,
+              "expenditures": 15967351
+            }
+          ]
+        },
+        {
+          "baselineBudget": 854310538,
+          "currentBudget": 854310538,
+          "date": "2026-07-01",
+          "expenditures": 418165174,
+          "lines": [
+            {
+              "acep": "S8070107",
+              "annotations": null,
+              "baselineBudget": 32324823,
+              "currentBudget": 32324823,
+              "expenditures": 18100460
+            },
+            {
+              "acep": "T8041256",
+              "annotations": null,
+              "baselineBudget": 14664774,
+              "currentBudget": 14664774,
+              "expenditures": 5151537
+            },
+            {
+              "acep": "T8041257",
+              "annotations": null,
+              "baselineBudget": 31402844,
+              "currentBudget": 31402844,
+              "expenditures": 4990161
+            },
+            {
+              "acep": "T8041259",
+              "annotations": null,
+              "baselineBudget": 3078795,
+              "currentBudget": 3078795,
+              "expenditures": 291405
+            },
+            {
+              "acep": "T8041302",
+              "annotations": null,
+              "baselineBudget": 47553062,
+              "currentBudget": 47553062,
+              "expenditures": 25293338
+            },
+            {
+              "acep": "T8041306",
+              "annotations": null,
+              "baselineBudget": 68238737,
+              "currentBudget": 68238737,
+              "expenditures": 36047182
+            },
+            {
+              "acep": "T8041309",
+              "annotations": null,
+              "baselineBudget": 59475745,
+              "currentBudget": 59475745,
+              "expenditures": 33267506
+            },
+            {
+              "acep": "T8041322",
+              "annotations": null,
+              "baselineBudget": 57104721,
+              "currentBudget": 56984721,
+              "expenditures": 33988292
+            },
+            {
+              "acep": "T8041323",
+              "annotations": null,
+              "baselineBudget": 50224812,
+              "currentBudget": 50103132,
+              "expenditures": 35117356
+            },
+            {
+              "acep": "T8041326",
+              "annotations": null,
+              "baselineBudget": 101927628,
+              "currentBudget": 102047628,
+              "expenditures": 26813119
+            },
+            {
+              "acep": "T8041334",
+              "annotations": null,
+              "baselineBudget": 45676098,
+              "currentBudget": 45797778,
+              "expenditures": 30647436
+            },
+            {
+              "acep": "T8041341",
+              "annotations": null,
+              "baselineBudget": 55423813,
+              "currentBudget": 55423813,
+              "expenditures": 34180912
+            },
+            {
+              "acep": "T8041349",
+              "annotations": null,
+              "baselineBudget": 85294057,
+              "currentBudget": 85294057,
+              "expenditures": 40116299
+            },
+            {
+              "acep": "T8041352",
+              "annotations": null,
+              "baselineBudget": 74576814,
+              "currentBudget": 74576814,
+              "expenditures": 31903638
+            },
+            {
+              "acep": "T8041372",
+              "annotations": null,
+              "baselineBudget": 27151723,
+              "currentBudget": 27151723,
+              "expenditures": 21645950
+            },
+            {
+              "acep": "T8041373",
+              "annotations": null,
+              "baselineBudget": 56257284,
+              "currentBudget": 56257284,
+              "expenditures": 27591984
+            },
+            {
+              "acep": "T8050287",
+              "annotations": null,
+              "baselineBudget": 43934808,
+              "currentBudget": 43934808,
+              "expenditures": 13018599
+            }
+          ]
+        },
         {
           "baselineBudget": 854310538,
           "currentBudget": 854310538,
@@ -18709,11 +20041,11 @@
         "9"
       ],
       "contractNumber": "A37758",
-      "contractType": "Design Build",
+      "contractType": "Design-Build",
       "currentBudget": 854310538,
       "description": "As part of the MTA’s commitment to systemwide accessibility, we are making 13 stations accessible. This project will add new elevators or ADA accessible ramps to stations across New York City. In addition, we are making structural improvements to the stations, improving electrical and communications equipment, and restoring adjacent streets and sidewalks.",
       "estimatedCompletionDate": "2027-12-31",
-      "expenditures": 393397182,
+      "expenditures": 463003660,
       "externalId": "12630",
       "initiatives": [
         "Accessibility"
@@ -18743,7 +20075,7 @@
             },
             {
               "date": "2023-06-01",
-              "description": "Bid opening for contract: Signal System Modernization – Various Lines",
+              "description": "Bid opening for contract: Signal System Modernization � Various Lines",
               "flagged": false,
               "title": "Bid Opening Date"
             },
@@ -18769,32 +20101,44 @@
               "title": "Baselines Set"
             },
             {
-              "date": "2025-04-01",
+              "date": "2025-04-08",
               "description": "Work at New Lots Av mentioned in our weekly newsletter.",
               "flagged": false,
               "title": "Progress Update"
             },
             {
-              "date": "2025-04-01",
+              "date": "2025-04-22",
               "description": "Work at 81 St Museum of Natural History mentioned in our weekly newsletter.",
               "flagged": false,
               "title": "Progress Update"
             },
             {
-              "date": "2025-06-01",
+              "date": "2025-06-03",
               "description": "Work at Harlem-148 St mentioned in our weekly newsletter.",
               "flagged": false,
               "title": "Progress Update"
             },
             {
-              "date": "2025-06-01",
-              "description": "Work at 33 St-Rawson St and 46 St-Bliss St mentioned in our weekly newsletter.",
+              "date": "2025-09-02",
+              "description": "Reported accessible ramp construction at Harlem–148 St and named planned ramps at Huguenot and Court Sq.",
               "flagged": false,
               "title": "Progress Update"
             },
             {
-              "date": "2025-09-01",
-              "description": "Work at 86 St mentioned in our weekly newsletter.",
+              "date": "2025-09-09",
+              "description": "Reported the installation of an elevator at New Lots Av.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2025-09-23",
+              "description": "Reported accessibility construction at Van Cortlandt Park–242 St.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2025-10-21",
+              "description": "Relocated utilities to prepare for an elevator at 33 St–Rawson St.",
               "flagged": false,
               "title": "Progress Update"
             },
@@ -18803,6 +20147,108 @@
               "description": "Schedule updated to reflect current work plan; completion delay due to track access and external coordination.",
               "flagged": true,
               "title": "Schedule Adjustment"
+            },
+            {
+              "date": "2025-12-02",
+              "description": "Reported accessibility construction at 81 St–Museum of Natural History.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-01-13",
+              "description": "Advanced new canopy work at Broadway on the N and W lines.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-02-17",
+              "description": "Reported excavation for new elevators at 86 St on the Lexington Av Line.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-03-03",
+              "description": "Advanced the accessible ramp and stairway at Harlem–148 St.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-04-14",
+              "description": "Reported accessibility construction at 81 St–Museum of Natural History.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-04-21",
+              "description": "Advanced accessibility work at New Lots Av.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-04-28",
+              "description": "Reported accessibility work at Van Cortlandt Park–242 St.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-05-05",
+              "description": "Reported accessibility progress at Harlem–148 St.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-05-12",
+              "description": "Removed temporary platforms and advanced accessibility at 33 St–Rawson St and 46 St–Bliss St.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-05-19",
+              "description": "Advanced Manhattan-bound platforms at 33 St–Rawson St and 46 St–Bliss St. Advanced construction of an accessible path at Court Sq–23 St.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-05-26",
+              "description": "Shifted temporary platforms at 33 St–Rawson St and 46 St–Bliss St.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-06-30",
+              "description": "Reported accessibility construction at 86 St.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-08-04",
+              "description": "Advanced accessibility work at Classon Av.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-08-18",
+              "description": "Advanced steel removal and elevator construction at 86 St on the Lexington Av Line.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-09-01",
+              "description": "Reported track-bed repairs during accessibility construction at 81 St–Museum of Natural History.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-09-08",
+              "description": "Reported track and station work supporting the 81 St–Museum of Natural History accessibility project.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-09-22",
+              "description": "Advanced canopy construction at Broadway on the N and W lines.",
+              "flagged": false,
+              "title": "Progress Update"
             }
           ],
           "name": "Construction",
@@ -18841,7 +20287,7 @@
       ],
       "slug": "modern-12630",
       "source": "modern",
-      "sourceRecordAsOf": "2026-07-01",
+      "sourceRecordAsOf": "2026-09-01",
       "sourceUrl": "https://data.ny.gov/d/9hy6-8j6t",
       "stage": "Construction",
       "startDate": "2023-12-01",
@@ -18852,12 +20298,183 @@
         "New York City Transit"
       ],
       "assetCategories": [
-        "Track",
-        "Passenger Stations"
+        "Stations",
+        "Track"
       ],
       "baselineCompletionDate": "2028-11-11",
-      "budgetDeltaPercent": -0.010634640876800272,
+      "budgetDeltaPercent": 1.8231223535552468,
       "budgetHistory": [
+        {
+          "baselineBudget": 426201510,
+          "currentBudget": 433971685,
+          "date": "2026-09-01",
+          "expenditures": 134120788,
+          "lines": [
+            {
+              "acep": "T8041265",
+              "annotations": null,
+              "baselineBudget": 16373929,
+              "currentBudget": 19273929,
+              "expenditures": 4249086
+            },
+            {
+              "acep": "T8041310",
+              "annotations": null,
+              "baselineBudget": 82605443,
+              "currentBudget": 82605443,
+              "expenditures": 28908828
+            },
+            {
+              "acep": "T8041320",
+              "annotations": null,
+              "baselineBudget": 74011512,
+              "currentBudget": 74011512,
+              "expenditures": 22776167
+            },
+            {
+              "acep": "T8041376",
+              "annotations": null,
+              "baselineBudget": 100484528,
+              "currentBudget": 100484528,
+              "expenditures": 27739746
+            },
+            {
+              "acep": "T8041379",
+              "annotations": null,
+              "baselineBudget": 68553711,
+              "currentBudget": 73469211,
+              "expenditures": 21388882
+            },
+            {
+              "acep": "T8041380",
+              "annotations": null,
+              "baselineBudget": 59321123,
+              "currentBudget": 59321123,
+              "expenditures": 20065881
+            },
+            {
+              "acep": "T80502A7",
+              "annotations": null,
+              "baselineBudget": 24851264,
+              "currentBudget": 24805939,
+              "expenditures": 8992198
+            }
+          ]
+        },
+        {
+          "baselineBudget": 426201510,
+          "currentBudget": 426156185,
+          "date": "2026-08-01",
+          "expenditures": 125328586,
+          "lines": [
+            {
+              "acep": "T8041265",
+              "annotations": null,
+              "baselineBudget": 16373929,
+              "currentBudget": 16373929,
+              "expenditures": 3354021
+            },
+            {
+              "acep": "T8041310",
+              "annotations": null,
+              "baselineBudget": 82605443,
+              "currentBudget": 82605443,
+              "expenditures": 27600633
+            },
+            {
+              "acep": "T8041320",
+              "annotations": null,
+              "baselineBudget": 74011512,
+              "currentBudget": 74011512,
+              "expenditures": 21368071
+            },
+            {
+              "acep": "T8041376",
+              "annotations": null,
+              "baselineBudget": 100484528,
+              "currentBudget": 100484528,
+              "expenditures": 26206094
+            },
+            {
+              "acep": "T8041379",
+              "annotations": null,
+              "baselineBudget": 68553711,
+              "currentBudget": 68553711,
+              "expenditures": 20404730
+            },
+            {
+              "acep": "T8041380",
+              "annotations": null,
+              "baselineBudget": 59321123,
+              "currentBudget": 59321123,
+              "expenditures": 19468281
+            },
+            {
+              "acep": "T80502A7",
+              "annotations": null,
+              "baselineBudget": 24851264,
+              "currentBudget": 24805939,
+              "expenditures": 6926756
+            }
+          ]
+        },
+        {
+          "baselineBudget": 426201510,
+          "currentBudget": 426156185,
+          "date": "2026-07-01",
+          "expenditures": 112305537,
+          "lines": [
+            {
+              "acep": "T8041265",
+              "annotations": null,
+              "baselineBudget": 16373929,
+              "currentBudget": 16373929,
+              "expenditures": 2875273
+            },
+            {
+              "acep": "T8041310",
+              "annotations": null,
+              "baselineBudget": 82605443,
+              "currentBudget": 82605443,
+              "expenditures": 24942323
+            },
+            {
+              "acep": "T8041320",
+              "annotations": null,
+              "baselineBudget": 74011512,
+              "currentBudget": 74011512,
+              "expenditures": 18635447
+            },
+            {
+              "acep": "T8041376",
+              "annotations": null,
+              "baselineBudget": 100484528,
+              "currentBudget": 100484528,
+              "expenditures": 24471284
+            },
+            {
+              "acep": "T8041379",
+              "annotations": null,
+              "baselineBudget": 68553711,
+              "currentBudget": 68553711,
+              "expenditures": 18016229
+            },
+            {
+              "acep": "T8041380",
+              "annotations": null,
+              "baselineBudget": 59321123,
+              "currentBudget": 59321123,
+              "expenditures": 17523809
+            },
+            {
+              "acep": "T80502A7",
+              "annotations": null,
+              "baselineBudget": 24851264,
+              "currentBudget": 24805939,
+              "expenditures": 5841172
+            }
+          ]
+        },
         {
           "baselineBudget": 426201510,
           "currentBudget": 426156185,
@@ -19977,11 +21594,11 @@
         "9"
       ],
       "contractNumber": "A37806",
-      "contractType": "Design Build",
-      "currentBudget": 426156185,
+      "contractType": "Design-Build",
+      "currentBudget": 433971685,
       "description": "As part of the MTA’s commitment to systemwide accessibility, we are making five stations accessible—Norwood Av (J/Z), Myrtle Av (J/M/Z), Avenue I (F), Burnside Av (4), and Middletown Rd (6)—and improving the station environment. This package adds new elevators and accessible paths, upgrades stairs and fare payment areas, and delivers state of good repair work like platform and structural fixes so these stations are safer, more reliable, and easier to use for everyone.",
       "estimatedCompletionDate": "2028-10-11",
-      "expenditures": 96752957,
+      "expenditures": 134120788,
       "externalId": "12750",
       "initiatives": [
         "Accessibility"
@@ -20037,8 +21654,50 @@
               "title": "Baselines Set"
             },
             {
-              "date": "2025-05-01",
-              "description": "Work at Avenue I mentioned in our weekly newsletter.",
+              "date": "2025-05-13",
+              "description": "Surveyed Avenue I ahead of accessibility construction.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2025-10-07",
+              "description": "Broke ground on ADA Package 6 at Burnside Av and identified its other stations.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-03-17",
+              "description": "Reported accessibility work at Myrtle Av.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-03-31",
+              "description": "Reported platform and accessibility work at Burnside Av.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-06-23",
+              "description": "Advanced accessibility construction at Middletown Rd.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-07-21",
+              "description": "Advanced accessibility construction at Myrtle Av.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-09-01",
+              "description": "Advanced accessibility work at Avenue I.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
+              "date": "2026-09-15",
+              "description": "Reported accessibility work at Norwood Av.",
               "flagged": false,
               "title": "Progress Update"
             }
@@ -20069,7 +21728,7 @@
       ],
       "slug": "modern-12750",
       "source": "modern",
-      "sourceRecordAsOf": "2026-07-01",
+      "sourceRecordAsOf": "2026-09-01",
       "sourceUrl": "https://data.ny.gov/d/9hy6-8j6t",
       "stage": "Construction",
       "startDate": "2024-12-01",
@@ -20080,11 +21739,140 @@
         "New York City Transit"
       ],
       "assetCategories": [
-        "Passenger Stations"
+        "Stations"
       ],
       "baselineCompletionDate": "2028-12-30",
       "budgetDeltaPercent": 0,
       "budgetHistory": [
+        {
+          "baselineBudget": 273547648,
+          "currentBudget": 273547648,
+          "date": "2026-09-01",
+          "expenditures": 19454933,
+          "lines": [
+            {
+              "acep": "T8041294",
+              "annotations": null,
+              "baselineBudget": 17784695,
+              "currentBudget": 17784695,
+              "expenditures": 562732
+            },
+            {
+              "acep": "T8041299",
+              "annotations": null,
+              "baselineBudget": 7451940,
+              "currentBudget": 7451940,
+              "expenditures": 181170
+            },
+            {
+              "acep": "T8041340",
+              "annotations": null,
+              "baselineBudget": 77805410,
+              "currentBudget": 77805410,
+              "expenditures": 6032450
+            },
+            {
+              "acep": "T8041383",
+              "annotations": null,
+              "baselineBudget": 84426627,
+              "currentBudget": 84426627,
+              "expenditures": 6434949
+            },
+            {
+              "acep": "T8041384",
+              "annotations": null,
+              "baselineBudget": 86078976,
+              "currentBudget": 86078976,
+              "expenditures": 6243632
+            }
+          ]
+        },
+        {
+          "baselineBudget": 273547648,
+          "currentBudget": 273547648,
+          "date": "2026-08-01",
+          "expenditures": 18811107,
+          "lines": [
+            {
+              "acep": "T8041294",
+              "annotations": null,
+              "baselineBudget": 17784695,
+              "currentBudget": 17784695,
+              "expenditures": 538047
+            },
+            {
+              "acep": "T8041299",
+              "annotations": null,
+              "baselineBudget": 7451940,
+              "currentBudget": 7451940,
+              "expenditures": 166359
+            },
+            {
+              "acep": "T8041340",
+              "annotations": null,
+              "baselineBudget": 77805410,
+              "currentBudget": 77805410,
+              "expenditures": 5877525
+            },
+            {
+              "acep": "T8041383",
+              "annotations": null,
+              "baselineBudget": 84426627,
+              "currentBudget": 84426627,
+              "expenditures": 6261964
+            },
+            {
+              "acep": "T8041384",
+              "annotations": null,
+              "baselineBudget": 86078976,
+              "currentBudget": 86078976,
+              "expenditures": 5967212
+            }
+          ]
+        },
+        {
+          "baselineBudget": 273547648,
+          "currentBudget": 273547648,
+          "date": "2026-07-01",
+          "expenditures": 15466281,
+          "lines": [
+            {
+              "acep": "T8041294",
+              "annotations": null,
+              "baselineBudget": 17784695,
+              "currentBudget": 17784695,
+              "expenditures": 379958
+            },
+            {
+              "acep": "T8041299",
+              "annotations": null,
+              "baselineBudget": 7451940,
+              "currentBudget": 7451940,
+              "expenditures": 92914
+            },
+            {
+              "acep": "T8041340",
+              "annotations": null,
+              "baselineBudget": 77805410,
+              "currentBudget": 77805410,
+              "expenditures": 4903470
+            },
+            {
+              "acep": "T8041383",
+              "annotations": null,
+              "baselineBudget": 84426627,
+              "currentBudget": 84426627,
+              "expenditures": 5072784
+            },
+            {
+              "acep": "T8041384",
+              "annotations": null,
+              "baselineBudget": 86078976,
+              "currentBudget": 86078976,
+              "expenditures": 5017155
+            }
+          ]
+        },
         {
           "baselineBudget": 273547648,
           "currentBudget": 273547648,
@@ -20408,11 +22196,11 @@
         "9"
       ],
       "contractNumber": "A37824",
-      "contractType": "Design Build",
+      "contractType": "Design-Build",
       "currentBudget": 273547648,
       "description": "As part of the MTA’s commitment to systemwide accessibility, we are making the Parsons Blvd F, Briarwood E/F, and Gates Av J/Z subway stations accessible and improving the station environment. This project will make all three stations newly accessible with new elevators, wider staircases, and new ADA-compliant boarding areas, in addition to making critical state of good repair improvements.",
       "estimatedCompletionDate": "2028-12-30",
-      "expenditures": 11654831,
+      "expenditures": 19454933,
       "externalId": "12753",
       "initiatives": [
         "Accessibility",
@@ -20457,6 +22245,12 @@
           "endDate": "2028-12-30",
           "milestones": [
             {
+              "date": "2025-12-23",
+              "description": "Awarded the accessibility contract for Parsons Blvd, Briarwood and Gates Av.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
               "date": "2026-03-01",
               "description": "Budget: $273,547,648; Goal Completion Date: 12/30/2028",
               "flagged": false,
@@ -20487,7 +22281,7 @@
       ],
       "slug": "modern-12753",
       "source": "modern",
-      "sourceRecordAsOf": "2026-07-01",
+      "sourceRecordAsOf": "2026-09-01",
       "sourceUrl": "https://data.ny.gov/d/9hy6-8j6t",
       "stage": "Construction",
       "startDate": "2025-12-01",
@@ -20499,8 +22293,8 @@
         "New York City Transit"
       ],
       "assetCategories": [
-        "Staten Island Railway",
-        "Passenger Stations"
+        "Miscellaneous",
+        "Stations"
       ],
       "baselineCompletionDate": "2023-08-31",
       "budgetDeltaPercent": -46.41301531054325,
@@ -28245,7 +30039,7 @@
       ],
       "slug": "modern-12197",
       "source": "modern",
-      "sourceRecordAsOf": "2026-07-01",
+      "sourceRecordAsOf": "2026-09-01",
       "sourceUrl": "https://data.ny.gov/d/9hy6-8j6t",
       "stage": "Complete",
       "startDate": "2020-12-01",
@@ -28256,8 +30050,8 @@
         "New York City Transit"
       ],
       "assetCategories": [
-        "Track",
-        "Passenger Stations"
+        "Stations",
+        "Track"
       ],
       "baselineCompletionDate": "2024-01-31",
       "budgetDeltaPercent": -0.9778100902068676,
@@ -34259,13 +36053,13 @@
               "title": "Schedule Adjustment"
             },
             {
-              "date": "2025-01-01",
+              "date": "2025-01-21",
               "description": "Work at Westchester Sq-E Tremont Av mentioned in our weekly newsletter.",
               "flagged": false,
               "title": "Progress Update"
             },
             {
-              "date": "2025-01-01",
+              "date": "2025-01-28",
               "description": "Work at Woodhaven Blvd mentioned in our weekly newsletter.",
               "flagged": false,
               "title": "Progress Update"
@@ -34299,7 +36093,7 @@
       ],
       "slug": "modern-12338",
       "source": "modern",
-      "sourceRecordAsOf": "2026-07-01",
+      "sourceRecordAsOf": "2026-09-01",
       "sourceUrl": "https://data.ny.gov/d/9hy6-8j6t",
       "stage": "Complete",
       "startDate": "2021-12-01",
@@ -34310,12 +36104,120 @@
         "New York City Transit"
       ],
       "assetCategories": [
-        "Track",
-        "Passenger Stations"
+        "Stations",
+        "Track"
       ],
       "baselineCompletionDate": "2028-08-03",
       "budgetDeltaPercent": 0,
       "budgetHistory": [
+        {
+          "baselineBudget": 179622991,
+          "currentBudget": 179622991,
+          "date": "2026-09-01",
+          "expenditures": 21454155,
+          "lines": [
+            {
+              "acep": "T80412B1",
+              "annotations": null,
+              "baselineBudget": 2267601,
+              "currentBudget": 2267601,
+              "expenditures": 19695
+            },
+            {
+              "acep": "T8041381",
+              "annotations": null,
+              "baselineBudget": 83628488,
+              "currentBudget": 83628488,
+              "expenditures": 12692065
+            },
+            {
+              "acep": "T8041382",
+              "annotations": null,
+              "baselineBudget": 90955801,
+              "currentBudget": 90955801,
+              "expenditures": 8689335
+            },
+            {
+              "acep": "T80502B1",
+              "annotations": null,
+              "baselineBudget": 2771101,
+              "currentBudget": 2771101,
+              "expenditures": 53060
+            }
+          ]
+        },
+        {
+          "baselineBudget": 179622991,
+          "currentBudget": 179622991,
+          "date": "2026-08-01",
+          "expenditures": 17913303,
+          "lines": [
+            {
+              "acep": "T80412B1",
+              "annotations": null,
+              "baselineBudget": 2267601,
+              "currentBudget": 2267601,
+              "expenditures": 19695
+            },
+            {
+              "acep": "T8041381",
+              "annotations": null,
+              "baselineBudget": 83628488,
+              "currentBudget": 83628488,
+              "expenditures": 10131152
+            },
+            {
+              "acep": "T8041382",
+              "annotations": null,
+              "baselineBudget": 90955801,
+              "currentBudget": 90955801,
+              "expenditures": 7719396
+            },
+            {
+              "acep": "T80502B1",
+              "annotations": null,
+              "baselineBudget": 2771101,
+              "currentBudget": 2771101,
+              "expenditures": 43060
+            }
+          ]
+        },
+        {
+          "baselineBudget": 179622991,
+          "currentBudget": 179622991,
+          "date": "2026-07-01",
+          "expenditures": 15283123,
+          "lines": [
+            {
+              "acep": "T80412B1",
+              "annotations": null,
+              "baselineBudget": 2267601,
+              "currentBudget": 2267601,
+              "expenditures": 19695
+            },
+            {
+              "acep": "T8041381",
+              "annotations": null,
+              "baselineBudget": 83628488,
+              "currentBudget": 83628488,
+              "expenditures": 8633764
+            },
+            {
+              "acep": "T8041382",
+              "annotations": null,
+              "baselineBudget": 90955801,
+              "currentBudget": 90955801,
+              "expenditures": 6588877
+            },
+            {
+              "acep": "T80502B1",
+              "annotations": null,
+              "baselineBudget": 2771101,
+              "currentBudget": 2771101,
+              "expenditures": 40787
+            }
+          ]
+        },
         {
           "baselineBudget": 179622991,
           "currentBudget": 179622991,
@@ -34612,11 +36514,11 @@
         "9"
       ],
       "contractNumber": "A37811",
-      "contractType": "Design Build",
+      "contractType": "Design-Build",
       "currentBudget": 179622991,
       "description": "As part of the MTA’s commitment to systemwide accessibility, we are making the 167 St B/D and Kingsbridge Rd 4 stations accessible. This project will add new elevators, relocate staircases, and create new ADA-compliant boarding areas. In addition, we are making structural improvements to the stations, improving electrical and communications equipment, and restoring adjacent streets and sidewalks.",
       "estimatedCompletionDate": "2028-08-03",
-      "expenditures": 13624696,
+      "expenditures": 21454155,
       "externalId": "12751",
       "initiatives": [
         "Accessibility",
@@ -34655,6 +36557,12 @@
           "endDate": "2028-08-03",
           "milestones": [
             {
+              "date": "2025-12-23",
+              "description": "Reported accessibility construction at 167 St and Kingsbridge Rd.",
+              "flagged": false,
+              "title": "Progress Update"
+            },
+            {
               "date": "2026-02-01",
               "description": "Budget: $179,622,991; Goal Completion Date: 08/03/2028",
               "flagged": false,
@@ -34684,7 +36592,7 @@
       ],
       "slug": "modern-12751",
       "source": "modern",
-      "sourceRecordAsOf": "2026-07-01",
+      "sourceRecordAsOf": "2026-09-01",
       "sourceUrl": "https://data.ny.gov/d/9hy6-8j6t",
       "stage": "Construction",
       "startDate": "2025-11-01",
@@ -52304,165 +54212,6 @@
     },
     {
       "agencies": [
-        "Long Island Rail Road"
-      ],
-      "assetCategories": [
-        "Stations"
-      ],
-      "baselineCompletionDate": null,
-      "budgetDeltaPercent": null,
-      "budgetHistory": [],
-      "budgetRevisions": [],
-      "budgetStatus": null,
-      "capitalPlans": [
-        "9"
-      ],
-      "contractNumber": null,
-      "contractType": null,
-      "currentBudget": null,
-      "description": "The MTA is committed to ensuring customers feel comfortable and safe as they wait for their train. The 2025-2029 Capital Plan will keep stations open, safe, and accessible by replacing deteriorated platforms and canopies, making targeted structural component upgrades, replacing older elevators and escalators, and expanding accessibility with the installation of new ramps and elevators. This page represents candidate locations identified in the 2025-2029 Capital Plan and is not a comprehensive list of locations within this element. As projects are developed and awarded, locations may change and additional locations may be identified.",
-      "estimatedCompletionDate": null,
-      "expenditures": null,
-      "externalId": "9999910",
-      "initiatives": [],
-      "key": "modern:9999910",
-      "needsCode": null,
-      "originalBudget": null,
-      "percentComplete": null,
-      "phase": "Planned",
-      "phases": [],
-      "primeContractor": null,
-      "scheduleStatus": null,
-      "services": [
-        "LIRR-10",
-        "LIRR-2",
-        "LIRR-9",
-        "LIRR-1",
-        "LIRR-3",
-        "LIRR-4",
-        "LIRR-5",
-        "LIRR-6",
-        "LIRR-7",
-        "LIRR-8",
-        "LIRR-11",
-        "LIRR-14",
-        "LIRR-12"
-      ],
-      "slug": "modern-9999910",
-      "source": "modern",
-      "sourceRecordAsOf": null,
-      "sourceUrl": "https://data.ny.gov/d/9hy6-8j6t",
-      "stage": "Planning",
-      "startDate": null,
-      "title": "25-29 LIRR Station Projects"
-    },
-    {
-      "agencies": [
-        "Metro-North Railroad"
-      ],
-      "assetCategories": [
-        "Stations"
-      ],
-      "baselineCompletionDate": null,
-      "budgetDeltaPercent": null,
-      "budgetHistory": [],
-      "budgetRevisions": [],
-      "budgetStatus": null,
-      "capitalPlans": [
-        "9"
-      ],
-      "contractNumber": null,
-      "contractType": null,
-      "currentBudget": null,
-      "description": "The MTA is committed to improving transit access for everyone, including customers with disabilities, people traveling with children in strollers, seniors, and more. With the 2025-2029 Capital Plan, Metro-North will continue to add elevators, ramps, and create accessible routes between platforms to make full-service stations in Metro-North-operated territory fully accessible, where feasible. This page represents candidate locations identified in the 2025-2029 Capital Plan and is not a comprehensive list of locations within this element. As projects are developed and awarded, locations may change and additional locations may be identified.",
-      "estimatedCompletionDate": null,
-      "expenditures": null,
-      "externalId": "9999915",
-      "initiatives": [
-        "Accessibility"
-      ],
-      "key": "modern:9999915",
-      "needsCode": null,
-      "originalBudget": null,
-      "percentComplete": null,
-      "phase": "Planned",
-      "phases": [],
-      "primeContractor": null,
-      "scheduleStatus": null,
-      "services": [
-        "MNR-2",
-        "MNR-1"
-      ],
-      "slug": "modern-9999915",
-      "source": "modern",
-      "sourceRecordAsOf": null,
-      "sourceUrl": "https://data.ny.gov/d/9hy6-8j6t",
-      "stage": "Planning",
-      "startDate": null,
-      "title": "25-29 MNR ADA"
-    },
-    {
-      "agencies": [
-        "New York City Transit"
-      ],
-      "assetCategories": [
-        "Passenger Stations"
-      ],
-      "baselineCompletionDate": null,
-      "budgetDeltaPercent": null,
-      "budgetHistory": [],
-      "budgetRevisions": [],
-      "budgetStatus": null,
-      "capitalPlans": [
-        "9"
-      ],
-      "contractNumber": null,
-      "contractType": null,
-      "currentBudget": null,
-      "description": "The MTA is committed to improving transit access for everyone, including customers with disabilities, people traveling with children in strollers, seniors, and more. The 2025-2029 Capital Plan will replace at least 45 elevators and 43 escalators across the subway system to make them more reliable for riders. This page represents candidate locations identified in the 2025-2029 Capital Plan and is not a comprehensive list of locations within this element. As projects are developed and awarded, locations may change and additional locations may be identified.",
-      "estimatedCompletionDate": null,
-      "expenditures": null,
-      "externalId": "9999903",
-      "initiatives": [],
-      "key": "modern:9999903",
-      "needsCode": null,
-      "originalBudget": null,
-      "percentComplete": null,
-      "phase": "Planned",
-      "phases": [],
-      "primeContractor": null,
-      "scheduleStatus": null,
-      "services": [
-        "NYCT-N",
-        "NYCT-Q",
-        "NYCT-R",
-        "NYCT-W",
-        "NYCT-M",
-        "NYCT-L",
-        "NYCT-A",
-        "NYCT-C",
-        "NYCT-B",
-        "NYCT-D",
-        "NYCT-F",
-        "NYCT-G",
-        "NYCT-E",
-        "NYCT-1",
-        "NYCT-2",
-        "NYCT-3",
-        "NYCT-4",
-        "NYCT-5",
-        "NYCT-7"
-      ],
-      "slug": "modern-9999903",
-      "source": "modern",
-      "sourceRecordAsOf": null,
-      "sourceUrl": "https://data.ny.gov/d/9hy6-8j6t",
-      "stage": "Planning",
-      "startDate": null,
-      "title": "25-29 NYCT Station Elevator & Escalator Replacements"
-    },
-    {
-      "agencies": [
         "New York City Transit"
       ],
       "assetCategories": [
@@ -52500,6 +54249,46 @@
       "stage": "Procurement",
       "startDate": null,
       "title": "Elevator Replacement at the Kingsbridge and Michael J. Quill Bus Depots"
+    },
+    {
+      "agencies": [
+        "New York City Transit"
+      ],
+      "assetCategories": [
+        "Stations"
+      ],
+      "baselineCompletionDate": null,
+      "budgetDeltaPercent": null,
+      "budgetHistory": [],
+      "budgetRevisions": [],
+      "budgetStatus": null,
+      "capitalPlans": [
+        "9"
+      ],
+      "contractNumber": null,
+      "contractType": null,
+      "currentBudget": null,
+      "description": "Regular elevator replacements are crucial to keep our system running effectively and efficiently. Replacing elevators now means less repair—and fewer disruptions to your travel—needed later. This project covers escalator replacements in our 2025-2029 Capital Plan.",
+      "estimatedCompletionDate": null,
+      "expenditures": null,
+      "externalId": "13597",
+      "initiatives": [],
+      "key": "modern:13597",
+      "needsCode": null,
+      "originalBudget": null,
+      "percentComplete": null,
+      "phase": "Upcoming Procurement",
+      "phases": [],
+      "primeContractor": null,
+      "scheduleStatus": null,
+      "services": [],
+      "slug": "modern-13597",
+      "source": "modern",
+      "sourceRecordAsOf": null,
+      "sourceUrl": "https://data.ny.gov/d/9hy6-8j6t",
+      "stage": "Procurement",
+      "startDate": null,
+      "title": "Escalator Replacements: Various Locations"
     }
   ]
 }
