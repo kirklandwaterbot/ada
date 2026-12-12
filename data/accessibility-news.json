@@ -1,24 +1,24 @@
 {
   "version": 2,
-  "checkedAt": "2026-12-11T02:19:08.004Z",
+  "checkedAt": "2026-12-12T14:53:34.320Z",
   "methodology": "Openings are applied automatically only when an MTA/NY State/NYC government page or a recognised NYC news outlet reports that a specific station is now accessible. Reddit posts count through the official or news links they cite; photo-only Reddit reports need two independent posts and are otherwise held for review. Ambiguous station names are never guessed.",
   "sources": [
     {
-      "checkedAt": "2026-12-11T02:19:15.449Z",
+      "checkedAt": "2026-12-12T14:53:39.990Z",
       "itemCount": 11,
       "kind": "mta",
       "name": "MTA press releases",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-11T02:19:16.616Z",
-      "itemCount": 107,
+      "checkedAt": "2026-12-12T14:53:40.944Z",
+      "itemCount": 103,
       "kind": "news",
       "name": "News outlets (Google News)",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-11T02:19:30.347Z",
+      "checkedAt": "2026-12-12T14:53:54.843Z",
       "error": "Every subreddit request failed.",
       "itemCount": 0,
       "kind": "reddit",
@@ -873,6 +873,26 @@
     },
     {
       "discussionUrl": null,
+      "id": "2a7af3de196f",
+      "kind": "news",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://news.google.com/rss/articles/CBMikwJBVV95cUxQMDFnR19xUDhNeWlvUFNCczFlTG9lNXZmSGJYOEpLdExveFZralU1ZktmV0J2MmxzWnhiLWhSRlE5ZHE0VFBzX3ZjWTZIN2R0ZDVWblNqNHBqTm9DQ0xRaUN5WWlGUWEwSUxnc295TGhBS1BJZlB4a0M4REpoSGFZZGM0Vmo1VXJhZFgzT2hrMlgxbkd6UVFQNEFRQm5ZT2FSODI2VW1wOUNsYjhkRmxyWlFfc3F0SkpoNUFUUDlVNjBfdWR3cm9LTlBQWGVxNVRqVW0xZk03clhHSVRQU1BlZ3l3ekM4TTl6NFlYLThLZUtwNDN1UV9iQ0pDTDlvXzFjaHBwc21XZk8tSWRCbHVwLWpQSQ?oc=5"
+      ],
+      "publishedAt": "2026-09-09T07:00:00.000Z",
+      "reason": "not-opening",
+      "source": "WKYC",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "unverified",
+      "title": "$20 million federal grant will make GCRTA rail system ADA compliant, officials say",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQMDFnR19xUDhNeWlvUFNCczFlTG9lNXZmSGJYOEpLdExveFZralU1ZktmV0J2MmxzWnhiLWhSRlE5ZHE0VFBzX3ZjWTZIN2R0ZDVWblNqNHBqTm9DQ0xRaUN5WWlGUWEwSUxnc295TGhBS1BJZlB4a0M4REpoSGFZZGM0Vmo1VXJhZFgzT2hrMlgxbkd6UVFQNEFRQm5ZT2FSODI2VW1wOUNsYjhkRmxyWlFfc3F0SkpoNUFUUDlVNjBfdWR3cm9LTlBQWGVxNVRqVW0xZk03clhHSVRQU1BlZ3l3ekM4TTl6NFlYLThLZUtwNDN1UV9iQ0pDTDlvXzFjaHBwc21XZk8tSWRCbHVwLWpQSQ?oc=5"
+    },
+    {
+      "discussionUrl": null,
       "id": "8600ed57f4ef",
       "kind": "news",
       "opening": true,
@@ -1210,6 +1230,26 @@
       "tier": "unverified",
       "title": "Plans Revealed for 100 Essex Street: 99 Apartments, Elevators for Delancey Street Train Station",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMDQzcTZDRzIzYV9VWGFxX0lyZFFUQzRSTFUyd2FXbExVX05QOHBpYVpZT3hLRnZCMlRFbUYyYUl2cnJERkh2bHpqaXBnRklHSDhFVUZoSG9xXy10Mk42cEUyOWI0Z3N3R1p1NFFoVVBhTEE1WXJGRmJFQWMwalRtRUZvNTBlNGVsd0FqUlEtN3NSbFZwYktsMnVZTzZlQ2dnM2toY1dSRk9sbXdtZFVuTHN0SXphUG5hWFVVWUZZSkVhVmhUY0RiYnh6VUZGNzhEU0NJaDByMWY?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "id": "2526a8f0e79a",
+      "kind": "news",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2VULWhkTHk0R2todVIybzFVQU1kcjhUMFc1NzdwMjYwZk1qYl81NzBVcEwtc1EybU5oeWZUQ2tzU0laV3BESU1TdDF2M3Y3blRKNldfZlhzU0tDajI1MmVVOXhacDY5U3dZRWpGOE5pelJaMmhpZldudkJXeG9HRWkxaEg4OWJvNDI4MVUtWEhZUQ?oc=5"
+      ],
+      "publishedAt": "2026-07-29T07:00:00.000Z",
+      "reason": "not-opening",
+      "source": "Newsday",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "unverified",
+      "title": "Renovations planned to make 2 LIRR stations in Nassau fully accessible",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2VULWhkTHk0R2todVIybzFVQU1kcjhUMFc1NzdwMjYwZk1qYl81NzBVcEwtc1EybU5oeWZUQ2tzU0laV3BESU1TdDF2M3Y3blRKNldfZlhzU0tDajI1MmVVOXhacDY5U3dZRWpGOE5pelJaMmhpZldudkJXeG9HRWkxaEg4OWJvNDI4MVUtWEhZUQ?oc=5"
     },
     {
       "discussionUrl": null,
