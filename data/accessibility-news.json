@@ -1,24 +1,24 @@
 {
   "version": 2,
-  "checkedAt": "2026-12-17T06:11:05.706Z",
+  "checkedAt": "2026-12-17T19:46:47.209Z",
   "methodology": "Openings are applied automatically only when an MTA/NY State/NYC government page or a recognised NYC news outlet reports that a specific station is now accessible. Reddit posts count through the official or news links they cite; photo-only Reddit reports need two independent posts and are otherwise held for review. Ambiguous station names are never guessed.",
   "sources": [
     {
-      "checkedAt": "2026-12-17T06:11:10.680Z",
+      "checkedAt": "2026-12-17T19:46:53.063Z",
       "itemCount": 14,
       "kind": "mta",
       "name": "MTA press releases",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-17T06:11:11.588Z",
-      "itemCount": 82,
+      "checkedAt": "2026-12-17T19:46:54.245Z",
+      "itemCount": 90,
       "kind": "news",
       "name": "News outlets (Google News)",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-17T06:11:25.588Z",
+      "checkedAt": "2026-12-17T19:47:07.316Z",
       "error": "Every subreddit request failed.",
       "itemCount": 0,
       "kind": "reddit",
@@ -153,6 +153,26 @@
   "feed": [
     {
       "discussionUrl": null,
+      "id": "7cf84629231e",
+      "kind": "news",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWU9lTEtrTWdkT1RHOTZnYzBvT1BHUEUwZmJPZFdTQjVjZXFvd3RSdFlVRzFuN2pYVkltRzUwTTI4LVlTMmJuY0pDQ01nS0dOdFAwbi1wa2ladlpiU3N6YTZpOEVJUnI3dnN2M1ROVDV3TU9VTVVubWxhaU5QbjVyWWRSWUNPbXFQMEp5Z0h0NC1hVkhQaTUyQjMxZ0Q2Y09nRnJSSl9IOUcwNVRIdXFZN3VpYzZtcDRfbjhpMEx2dW1JWnB0Q1J2d1htT1ZIeXYzT2h2TzBB?oc=5"
+      ],
+      "publishedAt": "2026-12-17T19:26:49.000Z",
+      "reason": "not-opening",
+      "source": "Harlem World Magazine",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "unverified",
+      "title": "MTA Board Approves Accessibility Upgrades To Eight Subway Stations In The Bronx, Brooklyn And Manhattan",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWU9lTEtrTWdkT1RHOTZnYzBvT1BHUEUwZmJPZFdTQjVjZXFvd3RSdFlVRzFuN2pYVkltRzUwTTI4LVlTMmJuY0pDQ01nS0dOdFAwbi1wa2ladlpiU3N6YTZpOEVJUnI3dnN2M1ROVDV3TU9VTVVubWxhaU5QbjVyWWRSWUNPbXFQMEp5Z0h0NC1hVkhQaTUyQjMxZ0Q2Y09nRnJSSl9IOUcwNVRIdXFZN3VpYzZtcDRfbjhpMEx2dW1JWnB0Q1J2d1htT1ZIeXYzT2h2TzBB?oc=5"
+    },
+    {
+      "discussionUrl": null,
       "id": "357b95fe20ed",
       "kind": "news",
       "opening": false,
@@ -170,6 +190,26 @@
       "tier": "news",
       "title": "Congestion pricing brings new elevators to NYC subway stations: List",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdTZKTjJEM1BqNWhaUEswVmdGQnJoMWM2OGNKclNKaVg2ZkNDT0tuX3l3VW9vVG5YenNNcWNLMUhXVG8wVkpJakQyNGJjZFhJaXN5emhMR3VFQTE5b2tYR0xlbGJ3ZmRXMGZpTlpjbXNOTGN1TWhtR3U2akE4SHJsZ1RTQjRWRmh3VFo2UFBsY05qOWdWYkxWSkkwWkQ4U0Nx0gGmAUFVX3lxTE5LSGliSXQzbEczXzBkQnNyNG9SMEtIWjVfUnF4aDU2Z3I1Y2V2UGpZOEhNMEZnalYtUU9zc3g1SGh3RnhyRjg4UFJVRDFhRTlxTVlmbzAtZGEyZXlzS3hxSDJMRDAwZXdBckhCcmhFZWdBR0NOcWFESS01UzA2eFpxcGdOSXFDdjM5WmNOWDg2ejl6QmdmaFRzMzJSZzQxQlY2UGNzR3c?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "id": "34c8300a0289",
+      "kind": "news",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVXdvTWpFODAxNjRJaE1NRnNoazNvRE44bERJMkVyaXFscndsTDBleFk3a0JrTVhocWZuOXQzU2xBWmszcS00UXVtaU9CNFdQZi1PNUl2VXFZUWxOZy1ubWtlYXU2XzNMbVh6RVdldGdjZVI0dHVjMTdkNUpMa2pSMlJYZm1lNmV2RFNxWG9NQ1JwaXJPME5jdQ?oc=5"
+      ],
+      "publishedAt": "2026-12-17T01:56:00.000Z",
+      "reason": "not-opening",
+      "source": "Yahoo",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "unverified",
+      "title": "Congestion pricing brings new elevators to NYC subway stations: List",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVXdvTWpFODAxNjRJaE1NRnNoazNvRE44bERJMkVyaXFscndsTDBleFk3a0JrTVhocWZuOXQzU2xBWmszcS00UXVtaU9CNFdQZi1PNUl2VXFZUWxOZy1ubWtlYXU2XzNMbVh6RVdldGdjZVI0dHVjMTdkNUpMa2pSMlJYZm1lNmV2RFNxWG9NQ1JwaXJPME5jdQ?oc=5"
     },
     {
       "discussionUrl": null,
@@ -1710,26 +1750,6 @@
       "tier": "news",
       "title": "Elevator Entrapment In Brooklyn Renews Focus On Subway Accessibility",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSnF2dDhNbWI5a0c3N19idTdMNTBueF9RNkdlVzFERlNHdFhBS0R1cjIxYUpGWi04dzZuNTM3S2daUHNUZDR6SWhwZnNTdFEzdTdfbkV3STFIcFU4V3hVSEU3R2N6bjI4WVRmOUpOUTBKSWNnR2p4cFZsUXd1VUdvNzQ2eld0d0w4SFFORnN0MHFvMkVNTk1yb2FtbEUydEE?oc=5"
-    },
-    {
-      "discussionUrl": null,
-      "id": "b1d10b62a1a1",
-      "kind": "news",
-      "opening": false,
-      "tentative": false,
-      "partial": false,
-      "proofUrls": [
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWE5MYjRmekpVSjgwbXVMU2F2ZUhEUFBQbFpiazZCMUZJaTNudDMzOVNwTDM4U1I3MlhwTVFxWlFGdENab0N3Uzc4SlRkZ05ZRjFnRVdoZ0w2ejBsOE9yU19GSmxrRGFfZ1FCd0M1d1Z6OFhJeHR6Y1FpZWhnYUxqcUdxaEdNVzNZcWc2S2tnS1E?oc=5"
-      ],
-      "publishedAt": "2026-06-30T07:00:00.000Z",
-      "reason": "not-opening",
-      "source": "The City Reporter",
-      "stations": [],
-      "status": "news",
-      "subject": true,
-      "tier": "unverified",
-      "title": "First Subway Elevators Fully Funded by Developer to Open in Midtown",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWE5MYjRmekpVSjgwbXVMU2F2ZUhEUFBQbFpiazZCMUZJaTNudDMzOVNwTDM4U1I3MlhwTVFxWlFGdENab0N3Uzc4SlRkZ05ZRjFnRVdoZ0w2ejBsOE9yU19GSmxrRGFfZ1FCd0M1d1Z6OFhJeHR6Y1FpZWhnYUxqcUdxaEdNVzNZcWc2S2tnS1E?oc=5"
     }
   ]
 }
