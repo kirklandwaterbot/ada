@@ -1,24 +1,24 @@
 {
   "version": 2,
-  "checkedAt": "2026-12-16T19:16:59.169Z",
+  "checkedAt": "2026-12-17T00:16:35.280Z",
   "methodology": "Openings are applied automatically only when an MTA/NY State/NYC government page or a recognised NYC news outlet reports that a specific station is now accessible. Reddit posts count through the official or news links they cite; photo-only Reddit reports need two independent posts and are otherwise held for review. Ambiguous station names are never guessed.",
   "sources": [
     {
-      "checkedAt": "2026-12-16T19:17:05.212Z",
-      "itemCount": 12,
+      "checkedAt": "2026-12-17T00:16:42.684Z",
+      "itemCount": 14,
       "kind": "mta",
       "name": "MTA press releases",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-16T19:17:06.441Z",
-      "itemCount": 81,
+      "checkedAt": "2026-12-17T00:16:43.647Z",
+      "itemCount": 80,
       "kind": "news",
       "name": "News outlets (Google News)",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-16T19:17:19.840Z",
+      "checkedAt": "2026-12-17T00:16:57.532Z",
       "error": "Every subreddit request failed.",
       "itemCount": 0,
       "kind": "reddit",
@@ -151,6 +151,46 @@
     }
   ],
   "feed": [
+    {
+      "discussionUrl": null,
+      "id": "71390cc7fe19",
+      "kind": "mta",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/press-release/mta-board-approves-accessibility-upgrades-eight-subway-stations-bronx-brooklyn-and"
+      ],
+      "publishedAt": "2026-12-16T21:15:00.000Z",
+      "reason": "not-opening",
+      "source": "MTA",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "MTA Board Approves Accessibility Upgrades to Eight Subway Stations in The Bronx, Brooklyn, and Manhattan",
+      "url": "https://www.mta.info/press-release/mta-board-approves-accessibility-upgrades-eight-subway-stations-bronx-brooklyn-and"
+    },
+    {
+      "discussionUrl": null,
+      "id": "59c247b320d8",
+      "kind": "mta",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/press-release/mta-board-approves-agreement-advance-accessibility-delancey-st-essex-st-station-part"
+      ],
+      "publishedAt": "2026-12-16T21:00:00.000Z",
+      "reason": "not-opening",
+      "source": "MTA",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "MTA Board Approves Agreement to Advance Accessibility at Delancey St-Essex St station as Part of Essex Crossing Housing Development",
+      "url": "https://www.mta.info/press-release/mta-board-approves-agreement-advance-accessibility-delancey-st-essex-st-station-part"
+    },
     {
       "discussionUrl": null,
       "id": "9f4fe8109ffa",
