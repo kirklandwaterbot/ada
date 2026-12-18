@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-17T15:37:36.126Z",
+    "generatedAt": "2026-12-18T15:36:34.251Z",
     "source": "NJ Transit rail GTFS, official accessibility guidance, and verified station rules",
     "gtfsUrl": "https://www.njtransit.com/rail_data.zip",
     "accessibilityApiUrl": "https://www.njtransit.com/api/graphql/graphql",
@@ -11,10 +11,10 @@
     "accessibleStationCount": 132,
     "elevatorCount": 105,
     "elevatorStationCount": 48,
-    "elevatorOutageCount": 7,
+    "elevatorOutageCount": 9,
     "lightRailElevatorCount": 23,
     "lightRailElevatorStationCount": 14,
-    "lightRailElevatorOutageCount": 2,
+    "lightRailElevatorOutageCount": 3,
     "feedVersion": null,
     "validFrom": null,
     "validTo": null
@@ -4486,7 +4486,7 @@
           "unitId": "NJT-RAIL-SOUTH-AMBOY-2",
           "system": "rail",
           "location": "Eastbound Elevator No. 2 (Overhead Walkway/Mason Street)",
-          "status": "operational",
+          "status": "outage",
           "lastUpdated": null
         },
         {
@@ -4936,7 +4936,7 @@
           "unitId": "NJT-LR-WASHINGTON-STREET-2",
           "system": "light_rail",
           "location": "Outbound Elevator",
-          "status": "operational",
+          "status": "outage",
           "lastUpdated": null
         }
       ],
