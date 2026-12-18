@@ -1,24 +1,24 @@
 {
   "version": 2,
-  "checkedAt": "2026-12-18T00:43:57.720Z",
+  "checkedAt": "2026-12-18T09:47:28.870Z",
   "methodology": "Openings are applied automatically only when an MTA/NY State/NYC government page or a recognised NYC news outlet reports that a specific station is now accessible. Reddit posts count through the official or news links they cite; photo-only Reddit reports need two independent posts and are otherwise held for review. Ambiguous station names are never guessed.",
   "sources": [
     {
-      "checkedAt": "2026-12-18T00:44:03.417Z",
+      "checkedAt": "2026-12-18T09:47:32.776Z",
       "itemCount": 14,
       "kind": "mta",
       "name": "MTA press releases",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-18T00:44:04.600Z",
-      "itemCount": 91,
+      "checkedAt": "2026-12-18T09:47:33.843Z",
+      "itemCount": 89,
       "kind": "news",
       "name": "News outlets (Google News)",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-18T00:44:18.609Z",
+      "checkedAt": "2026-12-18T09:47:47.128Z",
       "error": "Every subreddit request failed.",
       "itemCount": 0,
       "kind": "reddit",
@@ -870,6 +870,26 @@
       "tier": "unverified",
       "title": "Beacon Accessible Day Trip New York State | Travel Guide",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLXgyVHhYVnlQd3hlMDlMc2FLM2tHWnBDMkx1TVhCTm9SeUN3N2xKTHVjZmNMUXBkSm5YUFdwUlF3V0pkM3NzVEJrb0tSNkFJZlZZYlJTSV9Yd0trZ1BKTEhhSGViak5aNHF0ZFFfY3ItVzB0U0tRaFd5azZ0eF9iZDZqNjg?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "id": "4f51353a0d30",
+      "kind": "news",
+      "opening": true,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZTZlQjZTX3c4Z3JmM2dYZ1lZUFVEOVd4bU13bkpqQ3lsVmVlV00zRTMwX1lrM0x3SXJtdm5EVHZwOF9IQTQ5VkFmMlNkNGYzYlJERmRja3FLRm5wOXJiNldPSEQ0RmUzczlGUTNkbFVILVZwRENFSWM2Y29OemdfbkpGMERacUdWT19KLVJxVVh2b3NxVzJrMTdDVXNuc2ds?oc=5"
+      ],
+      "publishedAt": "2026-10-09T07:00:00.000Z",
+      "reason": "ambiguous",
+      "source": "East Side Feed",
+      "stations": [],
+      "status": "needs-review",
+      "subject": true,
+      "tier": "unverified",
+      "title": "MTA Pushes Back Completion of 86th Street Station Elevators",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZTZlQjZTX3c4Z3JmM2dYZ1lZUFVEOVd4bU13bkpqQ3lsVmVlV00zRTMwX1lrM0x3SXJtdm5EVHZwOF9IQTQ5VkFmMlNkNGYzYlJERmRja3FLRm5wOXJiNldPSEQ0RmUzczlGUTNkbFVILVZwRENFSWM2Y29OemdfbkpGMERacUdWT19KLVJxVVh2b3NxVzJrMTdDVXNuc2ds?oc=5"
     },
     {
       "discussionUrl": null,
@@ -1730,26 +1750,6 @@
       "tier": "unverified",
       "title": "MTA makes 57th Street M train station fully accessible",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZHNfWFZRSF9CM2Y0dDJZZkFYMndDMElURlN5WHdrS3k0dlR3anR1c1hubjA0VlNBOTZpX18zRXlkSUl2dHh0a0RjS2hiYXZwUlZVSTFjTEdfTDY2SWd2TmpVeEFaR192TnUwbTFiNXRKOTJpTGMzOGp6ZXhsQ3pTbmZTSWVhV1ppMVhlMTRncHJtQlpxcEkwZXgxbzlmSTVjeFlwX1Jsc0VrbTA5bEpZdjM5RmhxbEhwSWc?oc=5"
-    },
-    {
-      "discussionUrl": null,
-      "id": "6eb8b0561afe",
-      "kind": "news",
-      "opening": false,
-      "tentative": false,
-      "partial": false,
-      "proofUrls": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdnJycEE0eW8wQ1BxeGpxRE52aUxsa3BrckdqOUhtRjRZTnhsVVBhTVRVc2ZnZUM1cWFTVmFYT2ZYU0xPTU9yeTJqUmNWMXo1THZabDRrdXB5SlZSOUVJbmI2Q0JxcFoxTVF0YTJvcGViYWl6Z0h5SVJMZXN2MUlTaXBEamNXVmRDbUhHV3pFVmpoRkhxMnZfNlZoXy12YUdiU0NrbDdB?oc=5"
-      ],
-      "publishedAt": "2026-07-02T07:00:00.000Z",
-      "reason": "not-opening",
-      "source": "Spectrum News NY1",
-      "stations": [],
-      "status": "news",
-      "subject": true,
-      "tier": "news",
-      "title": "MTA makes 57th Street M train station fully accessible",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdnJycEE0eW8wQ1BxeGpxRE52aUxsa3BrckdqOUhtRjRZTnhsVVBhTVRVc2ZnZUM1cWFTVmFYT2ZYU0xPTU9yeTJqUmNWMXo1THZabDRrdXB5SlZSOUVJbmI2Q0JxcFoxTVF0YTJvcGViYWl6Z0h5SVJMZXN2MUlTaXBEamNXVmRDbUhHV3pFVmpoRkhxMnZfNlZoXy12YUdiU0NrbDdB?oc=5"
     }
   ]
 }
