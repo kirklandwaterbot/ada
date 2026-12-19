@@ -9,7 +9,7 @@
       "evidence": "Parent stops 222 and 415 publish wheelchair_boarding=1."
     },
     {
-      "effectiveDate": "October 14, 2026",
+      "effectiveDate": "October 8, 2026",
       "evidence": "2 sources report this station is now fully accessible: MTA — “MTA Adds 137 St-City College 1 to Growing List of Accessible Subway Stations”; amNewYork — “West Harlem’s 137 St-City College 1 train station is now ADA accessible with installation of two new elevators”.",
       "line": "Broadway-7 Av Line",
       "services": [
@@ -33,7 +33,7 @@
       "evidence": "EL521 and EL522 are in-service ADA elevators serving both directions."
     },
     {
-      "effectiveDate": "August 19, 2026",
+      "effectiveDate": "August 14, 2026",
       "evidence": "2 sources report this station is now fully accessible: MTA — “MTA Adds Kings Highway F to Growing List of Accessible Subway Stations”; amNewYork — “MTA unveils new elevators at now ADA accessible Kings Highway Brooklyn F train station”.",
       "line": "Culver Line",
       "services": [
@@ -3455,7 +3455,7 @@
       "accessibilityRaw": "♿",
       "plannedAda": false,
       "plannedAdaNote": "",
-      "dateMadeAccessible": "October 14, 2026",
+      "dateMadeAccessible": "October 8, 2026",
       "borough": "Manhattan",
       "neighborhood": "Hamilton Heights",
       "ridership2024": 2561284,
@@ -7691,7 +7691,7 @@
       "accessibilityRaw": "♿",
       "plannedAda": false,
       "plannedAdaNote": "",
-      "dateMadeAccessible": "August 19, 2026",
+      "dateMadeAccessible": "August 14, 2026",
       "borough": "Brooklyn",
       "neighborhood": "Gravesend",
       "ridership2024": 764764,

@@ -1,30 +1,54 @@
 {
   "version": 2,
-  "checkedAt": "2026-12-19T19:09:03.614Z",
+  "checkedAt": "2026-12-19T22:22:47.718Z",
   "methodology": "Openings are applied automatically only when an MTA/NY State/NYC government page or a recognised NYC news outlet reports that a specific station is now accessible. Reddit posts count through the official or news links they cite; photo-only Reddit reports need two independent posts and are otherwise held for review. Ambiguous station names are never guessed.",
   "sources": [
     {
-      "checkedAt": "2026-12-19T19:09:09.336Z",
-      "itemCount": 14,
+      "checkedAt": "2026-12-19T22:22:54.374Z",
+      "itemCount": 15,
       "kind": "mta",
       "name": "MTA press releases",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-19T19:09:10.383Z",
-      "itemCount": 82,
+      "checkedAt": "2026-12-19T22:22:55.314Z",
+      "itemCount": 83,
       "kind": "news",
       "name": "News outlets (Google News)",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-19T19:09:24.338Z",
+      "checkedAt": "2026-12-19T22:23:08.361Z",
       "error": "Every subreddit request failed.",
       "itemCount": 0,
       "kind": "reddit",
       "lastSuccessAt": null,
       "name": "Reddit",
       "status": "failed"
+    },
+    {
+      "checkedAt": "2026-12-19T22:23:09.573Z",
+      "itemCount": 18,
+      "kind": "equipment",
+      "mode": "daily snapshot",
+      "name": "MTA elevator & escalator data",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-19T22:23:09.604Z",
+      "itemCount": 55,
+      "kind": "capital",
+      "mode": "snapshot 2026-12-19",
+      "name": "MTA Capital Program Dashboard",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-19T22:23:22.865Z",
+      "itemCount": 34,
+      "kind": "newsletter",
+      "mode": "21 new issue(s) of 47",
+      "name": "This Week in MTA Construction",
+      "status": "ok"
     }
   ],
   "openings": [
@@ -52,6 +76,7 @@
       "key": "Atlantic Av|Canarsie Line|L",
       "openedAt": "2026-11-24T15:38:02.000Z",
       "primarySource": {
+        "kind": "news",
         "source": "BKReader",
         "title": "MTA Opens Two Modernized Elevators at Atlantic Avenue-Barclays",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM0ZjbDVSbWtBOWl6bFpTRHNUaW1zRFBYb19vbnpIUjdNVlF1ZWppaUV4eGhPT1RaSGlBSjdzWHlNQWZqTnZrQVFLSEhYZ3lxc21DNWxwbFRSRU5SWk9qVnMxVXJRSmJ3MnNJdm9hX1dtdDJkaXhBRklERUMxbVpVenlISklvWjZVZGVoUklJZE02S2JLdGNiNnRESzRsLWVPQjgwQ09XMUxpMjNCNGdnbHQ5T0k?oc=5"
@@ -83,6 +108,39 @@
         },
         {
           "discussionUrl": null,
+          "id": "fb6b4cf0418d",
+          "kind": "equipment",
+          "partial": false,
+          "publishedAt": "2026-10-08T12:00:00.000Z",
+          "source": "MTA elevator & escalator data",
+          "tier": "official",
+          "title": "1 elevator entered service at 137 St-City College (1)",
+          "url": "https://www.mta.info/elevator-escalator-status#137ST-CITYCOLLEGE-BWY7-1%3A2026-10-08%3AEL520"
+        },
+        {
+          "discussionUrl": null,
+          "id": "3d3e9c4ce700",
+          "kind": "newsletter",
+          "partial": false,
+          "publishedAt": "2026-10-20T15:00:00.000Z",
+          "source": "This Week in MTA Construction, Show Your Work",
+          "tier": "official",
+          "title": "137 St-City College ADA",
+          "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwMzUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAAA6LlX6eGloL4n9qy9N4bKQXdOJT3NOPhc5T8mxTU_1fGJT4ctMAau5qgvGkJMJekFRxE2B9WeRbPfDdwzrDJQG5neTiLC59kumfF_mnJPIJh#section-4"
+        },
+        {
+          "discussionUrl": null,
+          "id": "ee5a526e4d8b",
+          "kind": "newsletter",
+          "partial": false,
+          "publishedAt": "2026-10-27T15:00:00.000Z",
+          "source": "This Week in MTA Construction, Older + Wiser",
+          "tier": "official",
+          "title": "125 St platform rehabilitation",
+          "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNDIsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAAA8VKkksm9-VQ2rz5aWArtMhiO8o_sNc-3ezVjM7ATYLg05mQzuFtaZHkKPRO2DmB4lqNDLxCpeVoNPaifcY6U1kJAXpIDEhuevVowFo7#section-4"
+        },
+        {
+          "discussionUrl": null,
           "id": "889d9272c955",
           "kind": "news",
           "partial": false,
@@ -94,8 +152,9 @@
         }
       ],
       "key": "137 St-City College|Broadway-7 Av Line|1",
-      "openedAt": "2026-10-14T07:00:00.000Z",
+      "openedAt": "2026-10-08T12:00:00.000Z",
       "primarySource": {
+        "kind": "mta",
         "source": "MTA",
         "title": "MTA Adds 137 St-City College 1 to Growing List of Accessible Subway Stations",
         "url": "https://www.mta.info/press-release/mta-adds-137-st-city-college-1-growing-list-of-accessible-subway-stations"
@@ -127,6 +186,39 @@
         },
         {
           "discussionUrl": null,
+          "id": "6d8abab91b6f",
+          "kind": "equipment",
+          "partial": false,
+          "publishedAt": "2026-08-14T12:00:00.000Z",
+          "source": "MTA elevator & escalator data",
+          "tier": "official",
+          "title": "3 elevators entered service at Kings Hwy (F)",
+          "url": "https://www.mta.info/elevator-escalator-status#KINGSHWY-6AV-F%3A2026-08-14%3AEL795%2CEL796%2CEL797"
+        },
+        {
+          "discussionUrl": null,
+          "id": "c77d3b8883b3",
+          "kind": "capital",
+          "partial": false,
+          "publishedAt": "2026-08-25T12:00:00.000Z",
+          "source": "MTA Capital Program Dashboard",
+          "tier": "official",
+          "title": "NYCT ADA Station Improvements: Package 3: Progress Update",
+          "url": "https://capitaldashboard.mta.info/?projectId=12420#Construction%3A2026-08-25%3A19"
+        },
+        {
+          "discussionUrl": null,
+          "id": "39a8bcccfb26",
+          "kind": "newsletter",
+          "partial": false,
+          "publishedAt": "2026-08-25T15:00:00.000Z",
+          "source": "This Week in MTA Construction, Dark, Damp, and Essential",
+          "tier": "official",
+          "title": "Kings Hwy ADA",
+          "url": "https://view.info.mta.org/?vawpToken=JGZI2BJVFMWEZCRXCIGRG7K6IA.120052#section-3"
+        },
+        {
+          "discussionUrl": null,
           "id": "17d5e787e924",
           "kind": "news",
           "partial": false,
@@ -135,11 +227,23 @@
           "tier": "news",
           "title": "MTA unveils new elevators at now ADA accessible Kings Highway Brooklyn F train station",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ09fZF9ianFJNldYUTllazF2eVlobmxWS05UTVozU2lybzh1STlLRHVJaENNcjlzd1NWbWtWQnhDZTZwRGR2STNOQ0haLWt0aDBsLXo3bWQ2TXdZN3dzUjVIRElCNm5zNWk4cjh2WnlBY0tfVEVldjdFZ1dOb0JSTVhzZE53WktINDBoOTU4ZEU4MDE5OGlZNVRsT3VUbUpz?oc=5"
+        },
+        {
+          "discussionUrl": null,
+          "id": "29b9bb2b8a3c",
+          "kind": "news",
+          "partial": false,
+          "publishedAt": "2026-08-24T07:00:00.000Z",
+          "source": "Progressive Railroading",
+          "tier": "news",
+          "title": "Rail News - New York MTA completes Kings Highway station accessibility upgrades. For Railroad Career Professionals",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbmlYaVdmOTNQLXcxTzNlbEVMSVhuZlFJQ0w2bXo4N2ZyOWFMckhweXhkN1dDZU81eE91MkVNUjN4Qnd3MGJLVk9QUHVINnJpdThmcUhXT2F3OFFUcEZXdmRuMUxrTU5paXpwOHhuWF95dzUwbVU2ZUdHYzAySTlfNzU1REs0T1lOTVdDUkctelFYeVpLUnF0cnJaaGg0ZVlkVmFjMWZmOFVENENCcTBLYkV6MG0wcnBHTnA3XzJDSUthYnpsWEtYaTJ5S1dSZw?oc=5"
         }
       ],
       "key": "Kings Hwy|Culver Line|F",
-      "openedAt": "2026-08-19T07:00:00.000Z",
+      "openedAt": "2026-08-14T12:00:00.000Z",
       "primarySource": {
+        "kind": "mta",
         "source": "MTA",
         "title": "MTA Adds Kings Highway F to Growing List of Accessible Subway Stations",
         "url": "https://www.mta.info/press-release/mta-adds-kings-highway-f-growing-list-of-accessible-subway-stations"
@@ -183,6 +287,7 @@
       ],
       "publishedAt": "2026-12-17T19:26:49.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "Harlem World Magazine",
       "stations": [],
       "status": "news",
@@ -203,6 +308,7 @@
       ],
       "publishedAt": "2026-12-17T01:56:38.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "PIX11",
       "stations": [],
       "status": "news",
@@ -243,6 +349,7 @@
       ],
       "publishedAt": "2026-12-16T21:15:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "MTA",
       "stations": [],
       "status": "news",
@@ -263,6 +370,7 @@
       ],
       "publishedAt": "2026-12-16T21:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "MTA",
       "stations": [],
       "status": "news",
@@ -283,6 +391,7 @@
       ],
       "publishedAt": "2026-12-15T18:15:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "MTA",
       "stations": [],
       "status": "news",
@@ -290,6 +399,342 @@
       "tier": "official",
       "title": "ICYMI: Safer, More Accessible Subways: Governor Hochul Announces 50 Additional Stations to Receive Modern Fare Gates in MTA Capital Plan; 200 Stations Will Be Outfitted By 2029",
       "url": "https://www.mta.info/press-release/icymi-safer-more-accessible-subways-governor-hochul-announces-50-additional-stations"
+    },
+    {
+      "discussionUrl": null,
+      "id": "96a57cd67565",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUwOTEsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABMVMXL-Bo2BJy37C8nscpJY69gBF2xbXZRPoZKKzxkgGSe51_35aywTXhmIpSyRYPnOY_5JoMnepa2rhtMff7J94vbdYpR0-BwgqSwy4aA#section-2"
+      ],
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "reason": "no-station",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, A Breath of Dry Air",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Modern Fare Gates",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwOTEsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABMVMXL-Bo2BJy37C8nscpJY69gBF2xbXZRPoZKKzxkgGSe51_35aywTXhmIpSyRYPnOY_5JoMnepa2rhtMff7J94vbdYpR0-BwgqSwy4aA#section-2"
+    },
+    {
+      "discussionUrl": null,
+      "id": "c03993086873",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUwOTEsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABMVMXL-Bo2BJy37C8nscpJY69gBF2xbXZRPoZKKzxkgGSe51_35aywTXhmIpSyRYPnOY_5JoMnepa2rhtMff7J94vbdYpR0-BwgqSwy4aA#section-4"
+      ],
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, A Breath of Dry Air",
+      "stations": [
+        {
+          "line": "Jerome Av Line",
+          "services": [
+            "4"
+          ],
+          "slug": "woodlawn-jerome-av-line-4",
+          "station": "Woodlawn"
+        },
+        {
+          "line": "Lenox Av Line",
+          "services": [
+            "3"
+          ],
+          "slug": "harlem-148-st-lenox-av-line-3",
+          "station": "Harlem-148 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Harlem Line ADA",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwOTEsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABMVMXL-Bo2BJy37C8nscpJY69gBF2xbXZRPoZKKzxkgGSe51_35aywTXhmIpSyRYPnOY_5JoMnepa2rhtMff7J94vbdYpR0-BwgqSwy4aA#section-4"
+    },
+    {
+      "discussionUrl": null,
+      "id": "640da0b0bedd",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUwODQsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABJ8YY67vsrsfXGqG7krp0XrhozNhmu4jwsi3iuBZHy9mszPN8WH-8Nk12ok9BPqECC1ilt0Mgd7wEdlNJ6RKSNlDmXi-Yc1rvj1pgSa-InqX4g#section-2"
+      ],
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "reason": "already-accessible",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, 100 Weeks, Wrapped",
+      "stations": [
+        {
+          "line": "8 Av Line",
+          "services": [
+            "A",
+            "C",
+            "E"
+          ],
+          "slug": "34-st-penn-station-8-av-line-a-c-e",
+          "station": "34 St-Penn Station"
+        },
+        {
+          "line": "Lenox Av Line",
+          "services": [
+            "3"
+          ],
+          "slug": "harlem-148-st-lenox-av-line-3",
+          "station": "Harlem-148 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Your wrapped",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwODQsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABJ8YY67vsrsfXGqG7krp0XrhozNhmu4jwsi3iuBZHy9mszPN8WH-8Nk12ok9BPqECC1ilt0Mgd7wEdlNJ6RKSNlDmXi-Yc1rvj1pgSa-InqX4g#section-2"
+    },
+    {
+      "discussionUrl": null,
+      "id": "4498e2afb1df",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUwODQsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABJ8YY67vsrsfXGqG7krp0XrhozNhmu4jwsi3iuBZHy9mszPN8WH-8Nk12ok9BPqECC1ilt0Mgd7wEdlNJ6RKSNlDmXi-Yc1rvj1pgSa-InqX4g#section-4"
+      ],
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "reason": "already-accessible",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, 100 Weeks, Wrapped",
+      "stations": [
+        {
+          "line": "Concourse Line",
+          "services": [
+            "B",
+            "D"
+          ],
+          "slug": "kingsbridge-rd-concourse-line-b-d",
+          "station": "Kingsbridge Rd"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "The work: Kingsbridge Rd ADA",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwODQsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABJ8YY67vsrsfXGqG7krp0XrhozNhmu4jwsi3iuBZHy9mszPN8WH-8Nk12ok9BPqECC1ilt0Mgd7wEdlNJ6RKSNlDmXi-Yc1rvj1pgSa-InqX4g#section-4"
+    },
+    {
+      "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": false,
+          "code": "ES401",
+          "kind": "Escalator",
+          "notes": "Lexington Ave & 63 St (NW corner) to upper mezzanine"
+        }
+      ],
+      "id": "b25e104624fe",
+      "kind": "equipment",
+      "opening": false,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#LEXINGTONAV%2F63ST-63S-F%2FQ%3A2026-12-07%3AES401"
+      ],
+      "publishedAt": "2026-12-07T12:00:00.000Z",
+      "reason": "already-accessible",
+      "source": "MTA elevator & escalator data",
+      "stations": [
+        {
+          "line": "63rd St Line",
+          "services": [
+            "M",
+            "Q"
+          ],
+          "slug": "lexington-av-63-st-63rd-st-line-m-q",
+          "station": "Lexington Av-63 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "1 escalator entered service at Lexington Av-63 St (M/Q)",
+      "url": "https://www.mta.info/elevator-escalator-status#LEXINGTONAV%2F63ST-63S-F%2FQ%3A2026-12-07%3AES401"
+    },
+    {
+      "discussionUrl": null,
+      "id": "af625b82da0c",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNzcsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABHxm6qpJUXDgm-Z0p4FGOo3kowws7ti9USb_K7PLcGxAUtC98r5wcoVdazwMmfar8xYkeNv0xSL44cKbiPLtcb3xHgKp4yD56uoGYiallnft9w#section-2"
+      ],
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, A Spectacular Platformance",
+      "stations": [
+        {
+          "line": "Jerome Av Line",
+          "services": [
+            "4"
+          ],
+          "slug": "woodlawn-jerome-av-line-4",
+          "station": "Woodlawn"
+        },
+        {
+          "line": "Lenox Av Line",
+          "services": [
+            "3"
+          ],
+          "slug": "harlem-148-st-lenox-av-line-3",
+          "station": "Harlem-148 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Harlem Line ADA",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNzcsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABHxm6qpJUXDgm-Z0p4FGOo3kowws7ti9USb_K7PLcGxAUtC98r5wcoVdazwMmfar8xYkeNv0xSL44cKbiPLtcb3xHgKp4yD56uoGYiallnft9w#section-2"
+    },
+    {
+      "discussionUrl": null,
+      "id": "eddcfb500444",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNzcsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABHxm6qpJUXDgm-Z0p4FGOo3kowws7ti9USb_K7PLcGxAUtC98r5wcoVdazwMmfar8xYkeNv0xSL44cKbiPLtcb3xHgKp4yD56uoGYiallnft9w#section-3"
+      ],
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, A Spectacular Platformance",
+      "stations": [
+        {
+          "line": "Jerome Av Line",
+          "services": [
+            "4"
+          ],
+          "slug": "burnside-av-jerome-av-line-4",
+          "station": "Burnside Av"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Burnside Av ADA",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNzcsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABHxm6qpJUXDgm-Z0p4FGOo3kowws7ti9USb_K7PLcGxAUtC98r5wcoVdazwMmfar8xYkeNv0xSL44cKbiPLtcb3xHgKp4yD56uoGYiallnft9w#section-3"
+    },
+    {
+      "discussionUrl": null,
+      "id": "32ab3a14b25c",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNzcsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABHxm6qpJUXDgm-Z0p4FGOo3kowws7ti9USb_K7PLcGxAUtC98r5wcoVdazwMmfar8xYkeNv0xSL44cKbiPLtcb3xHgKp4yD56uoGYiallnft9w#section-4"
+      ],
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "reason": "already-accessible",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, A Spectacular Platformance",
+      "stations": [
+        {
+          "line": "Queens Blvd Line",
+          "services": [
+            "E",
+            "F",
+            "M",
+            "R"
+          ],
+          "slug": "forest-hills-71-av-queens-blvd-line-e-f-m-r",
+          "station": "Forest Hills-71 Av"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Forest Hills and Hollis LIRR ADA",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNzcsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABHxm6qpJUXDgm-Z0p4FGOo3kowws7ti9USb_K7PLcGxAUtC98r5wcoVdazwMmfar8xYkeNv0xSL44cKbiPLtcb3xHgKp4yD56uoGYiallnft9w#section-4"
+    },
+    {
+      "discussionUrl": null,
+      "id": "abc216cabe2b",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=T8040715#Construction%3A2026-12-01%3A1"
+      ],
+      "publishedAt": "2026-12-01T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "White Plains Rd Line",
+          "services": [
+            "2",
+            "5"
+          ],
+          "slug": "3-av-149-st-white-plains-rd-line-2-5",
+          "station": "3 Av-149 St"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "A",
+            "C",
+            "E"
+          ],
+          "slug": "34-st-penn-station-8-av-line-a-c-e",
+          "station": "34 St-Penn Station"
+        },
+        {
+          "line": "Concourse Line",
+          "services": [
+            "B",
+            "D"
+          ],
+          "slug": "161-st-yankee-stadium-concourse-line-b-d",
+          "station": "161 St-Yankee Stadium"
+        },
+        {
+          "line": "Jerome Av Line",
+          "services": [
+            "4"
+          ],
+          "slug": "161-st-yankee-stadium-jerome-av-line-4",
+          "station": "161 St-Yankee Stadium"
+        },
+        {
+          "line": "Fulton St Line",
+          "services": [
+            "A",
+            "C"
+          ],
+          "slug": "euclid-av-fulton-st-line-a-c",
+          "station": "Euclid Av"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "Replace 14 Elevators At 5 Locations",
+      "tier": "official",
+      "title": "Replace 14 Elevators At 5 Locations: Construction complete",
+      "url": "https://capitaldashboard.mta.info/?projectId=T8040715#Construction%3A2026-12-01%3A1"
     },
     {
       "discussionUrl": null,
@@ -303,13 +748,77 @@
       ],
       "publishedAt": "2026-11-24T08:00:00.000Z",
       "reason": "already-accessible",
+      "stationsFromArticle": false,
       "source": "BKReader",
-      "stations": [],
+      "stations": [
+        {
+          "line": "Canarsie Line",
+          "services": [
+            "L"
+          ],
+          "slug": "atlantic-av-canarsie-line-l",
+          "station": "Atlantic Av"
+        }
+      ],
       "status": "already-accessible",
       "subject": true,
       "tier": "news",
       "title": "MTA Opens Two Modernized Elevators at Atlantic Avenue-Barclays",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM0ZjbDVSbWtBOWl6bFpTRHNUaW1zRFBYb19vbnpIUjdNVlF1ZWppaUV4eGhPT1RaSGlBSjdzWHlNQWZqTnZrQVFLSEhYZ3lxc21DNWxwbFRSRU5SWk9qVnMxVXJRSmJ3MnNJdm9hX1dtdDJkaXhBRklERUMxbVpVenlISklvWjZVZGVoUklJZE02S2JLdGNiNnRESzRsLWVPQjgwQ09XMUxpMjNCNGdnbHQ5T0k?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": false,
+          "code": "ES421",
+          "kind": "Escalator",
+          "notes": "21 St & 41 Ave (NE corner) to mezzanine"
+        },
+        {
+          "ada": false,
+          "code": "ES422",
+          "kind": "Escalator",
+          "notes": "mezzanine to 21 St & 41 Ave (NE corner)"
+        }
+      ],
+      "id": "f458c6d79f38",
+      "kind": "equipment",
+      "opening": false,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#21ST-QUEENSBRIDGE-63S-F%3A2026-11-23%3AES421%2CES422"
+      ],
+      "publishedAt": "2026-11-23T12:00:00.000Z",
+      "reason": "no-station",
+      "source": "MTA elevator & escalator data",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "2 escalators entered service at 21 St-Queensbridge (F)",
+      "url": "https://www.mta.info/elevator-escalator-status#21ST-QUEENSBRIDGE-63S-F%3A2026-11-23%3AES421%2CES422"
+    },
+    {
+      "discussionUrl": null,
+      "id": "e9100d314a41",
+      "kind": "mta",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/press-release/mta-announces-completion-of-escalator-replacement-project-subway-systems-tallest"
+      ],
+      "publishedAt": "2026-11-19T19:15:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "MTA Announces Completion of Escalator Replacement Project at Subway System’s Tallest Station",
+      "url": "https://www.mta.info/press-release/mta-announces-completion-of-escalator-replacement-project-subway-systems-tallest"
     },
     {
       "discussionUrl": null,
@@ -323,8 +832,40 @@
       ],
       "publishedAt": "2026-11-19T17:00:00.000Z",
       "reason": "already-accessible",
+      "stationsFromArticle": false,
       "source": "MTA",
-      "stations": [],
+      "stations": [
+        {
+          "line": "Brighton Line",
+          "services": [
+            "B",
+            "Q"
+          ],
+          "slug": "atlantic-av-barclays-ctr-brighton-line-b-q",
+          "station": "Atlantic Av-Barclays Ctr"
+        },
+        {
+          "line": "Eastern Pkwy Line",
+          "services": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "slug": "atlantic-av-barclays-ctr-eastern-pkwy-line-2-3-4-5",
+          "station": "Atlantic Av-Barclays Ctr"
+        },
+        {
+          "line": "4 Av Line",
+          "services": [
+            "D",
+            "N",
+            "R"
+          ],
+          "slug": "atlantic-av-barclays-ctr-4-av-line-d-n-r",
+          "station": "Atlantic Av-Barclays Ctr"
+        }
+      ],
       "status": "already-accessible",
       "subject": true,
       "tier": "official",
@@ -343,6 +884,7 @@
       ],
       "publishedAt": "2026-11-18T20:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "MTA",
       "stations": [],
       "status": "news",
@@ -363,6 +905,7 @@
       ],
       "publishedAt": "2026-11-18T19:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "MTA",
       "stations": [],
       "status": "news",
@@ -370,6 +913,74 @@
       "tier": "official",
       "title": "MTA Board Approves Next ADA Package Bringing Accessibility Upgrades at Three Subway Stations in Manhattan and the Bronx",
       "url": "https://www.mta.info/press-release/mta-board-approves-next-ada-package-bringing-accessibility-upgrades-three-subway"
+    },
+    {
+      "discussionUrl": null,
+      "id": "add3aad28426",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNjMsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABCv5Hrh9eWQu8DcXLSttnPWhbXkJR6c1HWavRNjNmeKW3rmKm-zJ1sn7be2XVksSYtyOUzwZKiSPeZKdNzwPn5VoSymHizFUTSK_wrgv-A#section-3"
+      ],
+      "publishedAt": "2026-11-17T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Slam Dunk",
+      "stations": [
+        {
+          "line": "Culver Line",
+          "services": [
+            "F",
+            "G"
+          ],
+          "slug": "smith-9-sts-culver-line-f-g",
+          "station": "Smith - 9 Sts"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Smith-9 Sts escalator replacement",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNjMsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABCv5Hrh9eWQu8DcXLSttnPWhbXkJR6c1HWavRNjNmeKW3rmKm-zJ1sn7be2XVksSYtyOUzwZKiSPeZKdNzwPn5VoSymHizFUTSK_wrgv-A#section-3"
+    },
+    {
+      "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": true,
+          "code": "EL307",
+          "kind": "Elevator",
+          "notes": "mezzanine to B/Q platform for service in both directions"
+        }
+      ],
+      "id": "e53ede5e384b",
+      "kind": "equipment",
+      "opening": true,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#ATLANTICAV-BARCLAYSCTR-BWY-B%2FQ%3A2026-11-17%3AEL307"
+      ],
+      "publishedAt": "2026-11-17T12:00:00.000Z",
+      "reason": "already-accessible",
+      "source": "MTA elevator & escalator data",
+      "stations": [
+        {
+          "line": "Brighton Line",
+          "services": [
+            "B",
+            "Q"
+          ],
+          "slug": "atlantic-av-barclays-ctr-brighton-line-b-q",
+          "station": "Atlantic Av-Barclays Ctr"
+        }
+      ],
+      "status": "already-accessible",
+      "subject": true,
+      "tier": "official",
+      "title": "1 elevator entered service at Atlantic Av-Barclays Ctr (B/Q)",
+      "url": "https://www.mta.info/elevator-escalator-status#ATLANTICAV-BARCLAYSCTR-BWY-B%2FQ%3A2026-11-17%3AEL307"
     },
     {
       "discussionUrl": null,
@@ -383,6 +994,7 @@
       ],
       "publishedAt": "2026-11-17T08:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "Bushwick Daily",
       "stations": [],
       "status": "news",
@@ -390,6 +1002,174 @@
       "tier": "unverified",
       "title": "Myrtle Av Subway Bottleneck: MTA Funds Elevators, Not a Junction Fix",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQUpaZF81TlNlTldncWVJV1hfX19zbXFjQnM2RTNUUjJBSWp2QXc1OUptNENOY1M2NUpkc0E2UGFTQ01ocFhSOHpHTFFTT1hQN0htZlBmMjZCM0pZdFpzbmVIMDhCNS1INGhwUFhDUS1TVE1pUnhMQzZEVFVHUExvZEN1aWxmNHBJOWQwRlJNSlRKVHE1UVJVR1B6R25MbDdUcDI5QXJpN2NSWExmTVZCV29nbWlpLTBkTGF1SQ?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": false,
+          "code": "ES313",
+          "kind": "Escalator",
+          "notes": "intermediate mezzanine to 9th St & Smith St (NE corner)"
+        },
+        {
+          "ada": false,
+          "code": "ES314",
+          "kind": "Escalator",
+          "notes": "9th St & Smith St (NE corner) to intermediate mezzanine"
+        },
+        {
+          "ada": false,
+          "code": "ES315",
+          "kind": "Escalator",
+          "notes": "upper mezzanine to intermediate mezzanine"
+        },
+        {
+          "ada": false,
+          "code": "ES316",
+          "kind": "Escalator",
+          "notes": "intermediate mezzanine to upper mezzanine"
+        }
+      ],
+      "id": "72dc96eaaa99",
+      "kind": "equipment",
+      "opening": false,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#SMITH-9STS-6AV-F%2FG%3A2026-11-16%3AES313%2CES314%2CES315%2CES316"
+      ],
+      "publishedAt": "2026-11-16T12:00:00.000Z",
+      "reason": "already-accessible",
+      "source": "MTA elevator & escalator data",
+      "stations": [
+        {
+          "line": "Culver Line",
+          "services": [
+            "F",
+            "G"
+          ],
+          "slug": "smith-9-sts-culver-line-f-g",
+          "station": "Smith - 9 Sts"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "4 escalators entered service at Smith - 9 Sts (F/G)",
+      "url": "https://www.mta.info/elevator-escalator-status#SMITH-9STS-6AV-F%2FG%3A2026-11-16%3AES313%2CES314%2CES315%2CES316"
+    },
+    {
+      "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": true,
+          "code": "EL306",
+          "kind": "Elevator",
+          "notes": "Manhattan-bound 2/3 platform to mezzanine for access to rest of complex"
+        }
+      ],
+      "id": "3dd662f9b54f",
+      "kind": "equipment",
+      "opening": true,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#ATLANTICAV-BARCLAYSCTR-EPK-2%2F3%2F4%2F5%3A2026-11-14%3AEL306"
+      ],
+      "publishedAt": "2026-11-14T12:00:00.000Z",
+      "reason": "already-accessible",
+      "source": "MTA elevator & escalator data",
+      "stations": [
+        {
+          "line": "Eastern Pkwy Line",
+          "services": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "slug": "atlantic-av-barclays-ctr-eastern-pkwy-line-2-3-4-5",
+          "station": "Atlantic Av-Barclays Ctr"
+        }
+      ],
+      "status": "already-accessible",
+      "subject": true,
+      "tier": "official",
+      "title": "1 elevator entered service at Atlantic Av-Barclays Ctr (2/3/4/5)",
+      "url": "https://www.mta.info/elevator-escalator-status#ATLANTICAV-BARCLAYSCTR-EPK-2%2F3%2F4%2F5%3A2026-11-14%3AEL306"
+    },
+    {
+      "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": false,
+          "code": "ES408",
+          "kind": "Escalator",
+          "notes": "downtown platform to lower mezzanine for Lexington Ave & 63 St exit"
+        }
+      ],
+      "id": "3c77b81f396f",
+      "kind": "equipment",
+      "opening": false,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#LEXINGTONAV%2F63ST-63S-F%2FQ%3A2026-11-14%3AES408"
+      ],
+      "publishedAt": "2026-11-14T12:00:00.000Z",
+      "reason": "already-accessible",
+      "source": "MTA elevator & escalator data",
+      "stations": [
+        {
+          "line": "63rd St Line",
+          "services": [
+            "M",
+            "Q"
+          ],
+          "slug": "lexington-av-63-st-63rd-st-line-m-q",
+          "station": "Lexington Av-63 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "1 escalator entered service at Lexington Av-63 St (M/Q)",
+      "url": "https://www.mta.info/elevator-escalator-status#LEXINGTONAV%2F63ST-63S-F%2FQ%3A2026-11-14%3AES408"
+    },
+    {
+      "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": false,
+          "code": "ES406",
+          "kind": "Escalator",
+          "notes": "lower mezzanine to intermediate mezzanine for Lexington Ave & 63 St exit"
+        }
+      ],
+      "id": "04f288579aa3",
+      "kind": "equipment",
+      "opening": false,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#LEXINGTONAV%2F63ST-63S-F%2FQ%3A2026-11-11%3AES406"
+      ],
+      "publishedAt": "2026-11-11T12:00:00.000Z",
+      "reason": "already-accessible",
+      "source": "MTA elevator & escalator data",
+      "stations": [
+        {
+          "line": "63rd St Line",
+          "services": [
+            "M",
+            "Q"
+          ],
+          "slug": "lexington-av-63-st-63rd-st-line-m-q",
+          "station": "Lexington Av-63 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "1 escalator entered service at Lexington Av-63 St (M/Q)",
+      "url": "https://www.mta.info/elevator-escalator-status#LEXINGTONAV%2F63ST-63S-F%2FQ%3A2026-11-11%3AES406"
     },
     {
       "discussionUrl": null,
@@ -413,6 +1193,46 @@
     },
     {
       "discussionUrl": null,
+      "id": "3ede189e4f5f",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNTYsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABAqA0uRe78Fjap3QF5MMWezfMmG-8HtgPoXEYDKNoVbIVMXZajG7CAo9JQndPvm7baft6ANx6u09PNEiuMNZwDEy3fgjWJFRCFh1MjVFODT25w#section-4"
+      ],
+      "publishedAt": "2026-11-10T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Dig Deep",
+      "stations": [
+        {
+          "line": "Queens Blvd Line",
+          "services": [
+            "M",
+            "R"
+          ],
+          "slug": "steinway-st-queens-blvd-line-m-r",
+          "station": "Steinway St"
+        },
+        {
+          "line": "Astoria Line",
+          "services": [
+            "N",
+            "W"
+          ],
+          "slug": "astoria-ditmars-blvd-astoria-line-n-w",
+          "station": "Astoria-Ditmars Blvd"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Steinway St ADA",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNTYsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABAqA0uRe78Fjap3QF5MMWezfMmG-8HtgPoXEYDKNoVbIVMXZajG7CAo9JQndPvm7baft6ANx6u09PNEiuMNZwDEy3fgjWJFRCFh1MjVFODT25w#section-4"
+    },
+    {
+      "discussionUrl": null,
       "id": "b697e9119975",
       "kind": "news",
       "opening": false,
@@ -423,6 +1243,7 @@
       ],
       "publishedAt": "2026-11-05T08:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "Brooklyn News Service",
       "stations": [],
       "status": "news",
@@ -430,6 +1251,38 @@
       "tier": "unverified",
       "title": "New Elevators, Same Problems",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGN1FSSV81V2lpaDJKR3dHY1pId3ZtaVR1WS1YWlBOVURSWnNmRm9fdndtMTl0TmRYdGZDLVhfUnJERTduZmROaGZXOVFENUh0cXg5bkJ2R0UzZ0hIZ3dvekt5bHFtcGRrX3NkSWxBWDZ5VEZCTDBuaWRuRzcxQQ?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "id": "864109862f84",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNDksInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAAA-oji089jcbTkogYqtJLcanrea932tTFtDVaSs4hpAaKJCdtO-OkK6eByEaMTnLztbTTq_14sxhsMx2Ec_acktWsmj0gYC6bkAKjbBSrgfUIZw#section-3"
+      ],
+      "publishedAt": "2026-11-03T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Ready, Set, Bore",
+      "stations": [
+        {
+          "line": "Jamaica Line",
+          "services": [
+            "J",
+            "M",
+            "Z"
+          ],
+          "slug": "myrtle-av-jamaica-line-j-m-z",
+          "station": "Myrtle Av"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Myrtle Av ADA",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNDksInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAAA-oji089jcbTkogYqtJLcanrea932tTFtDVaSs4hpAaKJCdtO-OkK6eByEaMTnLztbTTq_14sxhsMx2Ec_acktWsmj0gYC6bkAKjbBSrgfUIZw#section-3"
     },
     {
       "discussionUrl": null,
@@ -443,8 +1296,21 @@
       ],
       "publishedAt": "2026-10-29T07:00:00.000Z",
       "reason": "already-accessible",
+      "stationsFromArticle": false,
       "source": "BKReader",
-      "stations": [],
+      "stations": [
+        {
+          "line": "Brighton Line, Culver Line, Sea Beach Line, West End Line",
+          "services": [
+            "D",
+            "F",
+            "N",
+            "Q"
+          ],
+          "slug": "coney-island-stillwell-av-brighton-line-culver-line-sea-beach-line-west-end-line-d-f-n-q",
+          "station": "Coney Island/Stillwell Av"
+        }
+      ],
       "status": "already-accessible",
       "subject": true,
       "tier": "news",
@@ -483,6 +1349,7 @@
       ],
       "publishedAt": "2026-10-27T17:30:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "MTA",
       "stations": [],
       "status": "news",
@@ -490,6 +1357,83 @@
       "tier": "official",
       "title": "PHOTOS: MTA Announces Modernized Elevator Opens at Coney Island-Stillwell Av Subway Station",
       "url": "https://www.mta.info/press-release/photos-mta-announces-modernized-elevator-opens-coney-island-stillwell-av-subway"
+    },
+    {
+      "discussionUrl": null,
+      "id": "a5e91de5ee7f",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNDIsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAAA8VKkksm9-VQ2rz5aWArtMhiO8o_sNc-3ezVjM7ATYLg05mQzuFtaZHkKPRO2DmB4lqNDLxCpeVoNPaifcY6U1kJAXpIDEhuevVowFo7#section-2"
+      ],
+      "publishedAt": "2026-10-27T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Older + Wiser",
+      "stations": [
+        {
+          "line": "8 Av Line",
+          "services": [
+            "A",
+            "C"
+          ],
+          "slug": "high-st-8-av-line-a-c",
+          "station": "High St"
+        },
+        {
+          "line": "Fulton St Line",
+          "services": [
+            "A"
+          ],
+          "slug": "ozone-park-lefferts-blvd-fulton-st-line-a",
+          "station": "Ozone Park-Lefferts Blvd"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Fulton-Liberty CBTC",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNDIsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAAA8VKkksm9-VQ2rz5aWArtMhiO8o_sNc-3ezVjM7ATYLg05mQzuFtaZHkKPRO2DmB4lqNDLxCpeVoNPaifcY6U1kJAXpIDEhuevVowFo7#section-2"
+    },
+    {
+      "discussionUrl": null,
+      "id": "ee5a526e4d8b",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNDIsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAAA8VKkksm9-VQ2rz5aWArtMhiO8o_sNc-3ezVjM7ATYLg05mQzuFtaZHkKPRO2DmB4lqNDLxCpeVoNPaifcY6U1kJAXpIDEhuevVowFo7#section-4"
+      ],
+      "publishedAt": "2026-10-27T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Older + Wiser",
+      "stations": [
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1"
+          ],
+          "slug": "116-st-columbia-university-broadway-7-av-line-1",
+          "station": "116 St-Columbia University"
+        },
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1"
+          ],
+          "slug": "137-st-city-college-broadway-7-av-line-1",
+          "station": "137 St-City College"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "125 St platform rehabilitation",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNDIsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAAA8VKkksm9-VQ2rz5aWArtMhiO8o_sNc-3ezVjM7ATYLg05mQzuFtaZHkKPRO2DmB4lqNDLxCpeVoNPaifcY6U1kJAXpIDEhuevVowFo7#section-4"
     },
     {
       "discussionUrl": null,
@@ -523,6 +1467,7 @@
       ],
       "publishedAt": "2026-10-26T07:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "New York Post",
       "stations": [],
       "status": "news",
@@ -530,6 +1475,45 @@
       "tier": "news",
       "title": "MTA spent $26.7M on Yankee Stadium elevators but riders still face unreliable service — with two lifts not even working",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTVdITDF2cDBrU1JiaXlScmE3cWZMcTFwVThEZDBIbmRHbkNIeXVERkNwN0VxNkNvem9SVWFMY2QtNkNSVm5DTm00aDVWTlhQZ09rSHl1ekQyZXJwQ0NCR0dOdi1kdkhiSi1zN0otVHJyczZmUnFtbUcwNDNWTE1JSTB0ei1KdzVfTFZna0hvRTlHTm1DeTZjcEVWRl9UVzQ5S3h6UlBhU2hxRkRGTjdCMw?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": true,
+          "code": "EL701",
+          "kind": "Elevator",
+          "notes": "N platform to overpass for access to D platform."
+        }
+      ],
+      "id": "8f212e87b3af",
+      "kind": "equipment",
+      "opening": true,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#CONEYISLAND-STILLWELLAV-SEA-D%2FF%2FN%2FQ%3A2026-10-24%3AEL701"
+      ],
+      "publishedAt": "2026-10-24T12:00:00.000Z",
+      "reason": "already-accessible",
+      "source": "MTA elevator & escalator data",
+      "stations": [
+        {
+          "line": "Brighton Line, Culver Line, Sea Beach Line, West End Line",
+          "services": [
+            "D",
+            "F",
+            "N",
+            "Q"
+          ],
+          "slug": "coney-island-stillwell-av-brighton-line-culver-line-sea-beach-line-west-end-line-d-f-n-q",
+          "station": "Coney Island/Stillwell Av"
+        }
+      ],
+      "status": "already-accessible",
+      "subject": true,
+      "tier": "official",
+      "title": "1 elevator entered service at Coney Island/Stillwell Av (D/F/N/Q)",
+      "url": "https://www.mta.info/elevator-escalator-status#CONEYISLAND-STILLWELLAV-SEA-D%2FF%2FN%2FQ%3A2026-10-24%3AEL701"
     },
     {
       "discussionUrl": null,
@@ -543,6 +1527,7 @@
       ],
       "publishedAt": "2026-10-23T07:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "The City Reporter",
       "stations": [],
       "status": "news",
@@ -573,6 +1558,186 @@
     },
     {
       "discussionUrl": null,
+      "id": "13ed6ec56f84",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUwMzUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAAA6LlX6eGloL4n9qy9N4bKQXdOJT3NOPhc5T8mxTU_1fGJT4ctMAau5qgvGkJMJekFRxE2B9WeRbPfDdwzrDJQG5neTiLC59kumfF_mnJPIJh#section-2"
+      ],
+      "publishedAt": "2026-10-20T15:00:00.000Z",
+      "reason": "already-accessible",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Show Your Work",
+      "stations": [
+        {
+          "line": "42nd St Line",
+          "services": [
+            "S"
+          ],
+          "slug": "grand-central-42-st-42nd-st-line-s",
+          "station": "Grand Central-42 St"
+        },
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "grand-central-42-st-flushing-line-7",
+          "station": "Grand Central-42 St"
+        },
+        {
+          "line": "Lexington Av Line",
+          "services": [
+            "4",
+            "5",
+            "6"
+          ],
+          "slug": "grand-central-42-st-lexington-av-line-4-5-6",
+          "station": "Grand Central-42 St"
+        },
+        {
+          "line": "42nd St Line",
+          "services": [
+            "S"
+          ],
+          "slug": "times-sq-42-st-42nd-st-line-s",
+          "station": "Times Sq-42 St"
+        },
+        {
+          "line": "Broadway Line",
+          "services": [
+            "N",
+            "Q",
+            "R",
+            "W"
+          ],
+          "slug": "times-sq-42-st-broadway-line-n-q-r-w",
+          "station": "Times Sq-42 St"
+        },
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1",
+            "2",
+            "3"
+          ],
+          "slug": "times-sq-42-st-broadway-7-av-line-1-2-3",
+          "station": "Times Sq-42 St"
+        },
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "times-sq-42-st-flushing-line-7",
+          "station": "Times Sq-42 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "42 St-Bryant Pk/5 Av ADA",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwMzUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAAA6LlX6eGloL4n9qy9N4bKQXdOJT3NOPhc5T8mxTU_1fGJT4ctMAau5qgvGkJMJekFRxE2B9WeRbPfDdwzrDJQG5neTiLC59kumfF_mnJPIJh#section-2"
+    },
+    {
+      "discussionUrl": null,
+      "id": "3d3e9c4ce700",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUwMzUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAAA6LlX6eGloL4n9qy9N4bKQXdOJT3NOPhc5T8mxTU_1fGJT4ctMAau5qgvGkJMJekFRxE2B9WeRbPfDdwzrDJQG5neTiLC59kumfF_mnJPIJh#section-4"
+      ],
+      "publishedAt": "2026-10-20T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Show Your Work",
+      "stations": [
+        {
+          "line": "Broadway Line",
+          "services": [
+            "R",
+            "W"
+          ],
+          "slug": "city-hall-broadway-line-r-w",
+          "station": "City Hall"
+        },
+        {
+          "line": "8 Av Line,Concourse Line",
+          "services": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "slug": "145-st-8-av-line-concourse-line-a-b-c-d",
+          "station": "145 St"
+        },
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1"
+          ],
+          "slug": "137-st-city-college-broadway-7-av-line-1",
+          "station": "137 St-City College"
+        },
+        {
+          "line": "Lenox Av Line",
+          "services": [
+            "3"
+          ],
+          "slug": "harlem-148-st-lenox-av-line-3",
+          "station": "Harlem-148 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "137 St-City College ADA",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwMzUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAAA6LlX6eGloL4n9qy9N4bKQXdOJT3NOPhc5T8mxTU_1fGJT4ctMAau5qgvGkJMJekFRxE2B9WeRbPfDdwzrDJQG5neTiLC59kumfF_mnJPIJh#section-4"
+    },
+    {
+      "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": false,
+          "code": "ES409",
+          "kind": "Escalator",
+          "notes": "lower mezzanine (Lexington Ave & 63 St) to uptown Q and Queens-bound M platform"
+        }
+      ],
+      "id": "244df41c388c",
+      "kind": "equipment",
+      "opening": false,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#LEXINGTONAV%2F63ST-63S-F%2FQ%3A2026-10-19%3AES409"
+      ],
+      "publishedAt": "2026-10-19T12:00:00.000Z",
+      "reason": "already-accessible",
+      "source": "MTA elevator & escalator data",
+      "stations": [
+        {
+          "line": "63rd St Line",
+          "services": [
+            "M",
+            "Q"
+          ],
+          "slug": "lexington-av-63-st-63rd-st-line-m-q",
+          "station": "Lexington Av-63 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "1 escalator entered service at Lexington Av-63 St (M/Q)",
+      "url": "https://www.mta.info/elevator-escalator-status#LEXINGTONAV%2F63ST-63S-F%2FQ%3A2026-10-19%3AES409"
+    },
+    {
+      "discussionUrl": null,
       "id": "a6f8cf448089",
       "kind": "news",
       "opening": false,
@@ -583,6 +1748,7 @@
       ],
       "publishedAt": "2026-10-16T07:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "Railway Track and Structures",
       "stations": [],
       "status": "news",
@@ -603,6 +1769,7 @@
       ],
       "publishedAt": "2026-10-15T19:45:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "MTA",
       "stations": [],
       "status": "news",
@@ -623,6 +1790,7 @@
       ],
       "publishedAt": "2026-10-15T07:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "6sqft",
       "stations": [],
       "status": "news",
@@ -643,6 +1811,7 @@
       ],
       "publishedAt": "2026-10-15T07:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "amNewYork",
       "stations": [],
       "status": "news",
@@ -683,6 +1852,7 @@
       ],
       "publishedAt": "2026-10-15T07:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "The City Reporter",
       "stations": [],
       "status": "news",
@@ -703,8 +1873,18 @@
       ],
       "publishedAt": "2026-10-14T20:15:00.000Z",
       "reason": "already-accessible",
+      "stationsFromArticle": false,
       "source": "MTA",
-      "stations": [],
+      "stations": [
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1"
+          ],
+          "slug": "137-st-city-college-broadway-7-av-line-1",
+          "station": "137 St-City College"
+        }
+      ],
       "status": "already-accessible",
       "subject": true,
       "tier": "official",
@@ -743,8 +1923,18 @@
       ],
       "publishedAt": "2026-10-14T07:00:00.000Z",
       "reason": "already-accessible",
+      "stationsFromArticle": false,
       "source": "amNewYork",
-      "stations": [],
+      "stations": [
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1"
+          ],
+          "slug": "137-st-city-college-broadway-7-av-line-1",
+          "station": "137 St-City College"
+        }
+      ],
       "status": "already-accessible",
       "subject": true,
       "tier": "news",
@@ -823,6 +2013,7 @@
       ],
       "publishedAt": "2026-10-14T07:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "EIN Presswire",
       "stations": [],
       "status": "news",
@@ -830,6 +2021,58 @@
       "tier": "unverified",
       "title": "IMPROVED ACCESSIBLE ENTRANCES OPEN AT 161ST STREET–YANKEE STADIUM SUBWAY STATION, EXPANDING ADA ACCESS IN THE BRONX",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQ0ZuRTYzWFZycjVwU2NkU3BuNU5QMjJhWnpTeFA3M3c4VDlfZzI3NU9OZ0xaWkw2UVVreGRSeFRyZkgtc2Nvb0x5UVU3cWppeWhOaGs2aFNqVHNDQ0wwNTd3UzNZMW04bUt6SGdVSEpjeTA4eThLaWVPdnh0RFNRN29uU29mX1ozSm42enNhT0d1WnExLWhTUHhZVlJrY3FBSVE5Unc4dHdYZmdhaEVVd3A1TDhQeEU4ZEt0dGhOQk5jWW8zR0RsY0tXbXJCYUVvM1BnYmVzaklGcE9sbDMtV1NuTF8zeDJlN1dnajgyRGJic0k?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "id": "0df4687d65de",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=IU6YXR55PCLU3MVOE4A6LEG42A.120049#section-2"
+      ],
+      "publishedAt": "2026-10-13T15:00:00.000Z",
+      "reason": "no-station",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Home Improvement",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Modern fare gates",
+      "url": "https://view.info.mta.org/?vawpToken=IU6YXR55PCLU3MVOE4A6LEG42A.120049#section-2"
+    },
+    {
+      "discussionUrl": null,
+      "id": "f8989329f9af",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=IU6YXR55PCLU3MVOE4A6LEG42A.120049#section-4"
+      ],
+      "publishedAt": "2026-10-13T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Home Improvement",
+      "stations": [
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "81-st-museum-of-natural-history-8-av-line-b-c",
+          "station": "81 St-Museum of Natural History"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "96 St ADA",
+      "url": "https://view.info.mta.org/?vawpToken=IU6YXR55PCLU3MVOE4A6LEG42A.120049#section-4"
     },
     {
       "discussionUrl": null,
@@ -843,6 +2086,7 @@
       ],
       "publishedAt": "2026-10-09T07:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "Patch",
       "stations": [],
       "status": "news",
@@ -873,6 +2117,8 @@
     },
     {
       "discussionUrl": null,
+      "glimpse": "unavailable",
+      "glimpsedAt": "2026-12-19T22:22:47.718Z",
       "id": "4f51353a0d30",
       "kind": "news",
       "opening": true,
@@ -883,6 +2129,7 @@
       ],
       "publishedAt": "2026-10-09T07:00:00.000Z",
       "reason": "ambiguous",
+      "stationsFromArticle": false,
       "source": "East Side Feed",
       "stations": [],
       "status": "needs-review",
@@ -890,6 +2137,142 @@
       "tier": "unverified",
       "title": "MTA Pushes Back Completion of 86th Street Station Elevators",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZTZlQjZTX3c4Z3JmM2dYZ1lZUFVEOVd4bU13bkpqQ3lsVmVlV00zRTMwX1lrM0x3SXJtdm5EVHZwOF9IQTQ5VkFmMlNkNGYzYlJERmRja3FLRm5wOXJiNldPSEQ0RmUzczlGUTNkbFVILVZwRENFSWM2Y29OemdfbkpGMERacUdWT19KLVJxVVh2b3NxVzJrMTdDVXNuc2ds?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": true,
+          "code": "EL520",
+          "kind": "Elevator",
+          "notes": "Street (SW corner of Broadway and W 137 St) to downtown 1 platform."
+        }
+      ],
+      "id": "fb6b4cf0418d",
+      "kind": "equipment",
+      "opening": true,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#137ST-CITYCOLLEGE-BWY7-1%3A2026-10-08%3AEL520"
+      ],
+      "publishedAt": "2026-10-08T12:00:00.000Z",
+      "reason": "already-accessible",
+      "source": "MTA elevator & escalator data",
+      "stations": [
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1"
+          ],
+          "slug": "137-st-city-college-broadway-7-av-line-1",
+          "station": "137 St-City College"
+        }
+      ],
+      "status": "already-accessible",
+      "subject": true,
+      "tier": "official",
+      "title": "1 elevator entered service at 137 St-City College (1)",
+      "url": "https://www.mta.info/elevator-escalator-status#137ST-CITYCOLLEGE-BWY7-1%3A2026-10-08%3AEL520"
+    },
+    {
+      "discussionUrl": null,
+      "id": "ad3437df7dcc",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=KGGCOYGZH62UJMPOA4GU2A57GU.120051#section-2"
+      ],
+      "publishedAt": "2026-10-06T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, State of the State-of-Good-Repair",
+      "stations": [
+        {
+          "line": "8 Av Line,Concourse Line",
+          "services": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "slug": "145-st-8-av-line-concourse-line-a-b-c-d",
+          "station": "145 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "145 St structural steel repairs",
+      "url": "https://view.info.mta.org/?vawpToken=KGGCOYGZH62UJMPOA4GU2A57GU.120051#section-2"
+    },
+    {
+      "discussionUrl": null,
+      "id": "88341e149fff",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=KGGCOYGZH62UJMPOA4GU2A57GU.120051#section-3"
+      ],
+      "publishedAt": "2026-10-06T15:00:00.000Z",
+      "reason": "ambiguous",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, State of the State-of-Good-Repair",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "7 Av station renewal",
+      "url": "https://view.info.mta.org/?vawpToken=KGGCOYGZH62UJMPOA4GU2A57GU.120051#section-3"
+    },
+    {
+      "discussionUrl": null,
+      "id": "a8df0120f9b2",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=KGGCOYGZH62UJMPOA4GU2A57GU.120051#section-4"
+      ],
+      "publishedAt": "2026-10-06T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, State of the State-of-Good-Repair",
+      "stations": [
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "52-st-flushing-line-7",
+          "station": "52 St"
+        },
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "69-st-flushing-line-7",
+          "station": "69 St"
+        },
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "flushing-main-st-flushing-line-7",
+          "station": "Flushing/Main St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "52 St & 69 St s tation renewals",
+      "url": "https://view.info.mta.org/?vawpToken=KGGCOYGZH62UJMPOA4GU2A57GU.120051#section-4"
     },
     {
       "discussionUrl": null,
@@ -903,6 +2286,7 @@
       ],
       "publishedAt": "2026-10-06T07:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "iLovetheUpperWestSide.com",
       "stations": [],
       "status": "news",
@@ -910,6 +2294,86 @@
       "tier": "unverified",
       "title": "Elevators Are Back in Service at One of the Upper West Side’s Busiest Subway Stations",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTXZ2WlJiRFQ2UWZSQnhYb1MwM1FhSUhtSDNRd0RRV2pVTlA4Q2lYZTViRWtJZHNEamdkb296MjNRejU1eEVKWG1WN2VRNFQ1ZWRoMEJWR1hxRzBSN3ZWTkQwbGZIRDBfeXEteUo0OWdGQ0Mxby1ZU2RQcFBDUjFEc0YxeGVYT2hzam1JTEswcnRadTk1ZVFmcEd3OEVEMnRzbDRfbkxSMkxXQmFyQTdsUUctdnBLWDU5X0hUVmRsQ0Q?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": true,
+          "code": "EL132",
+          "kind": "Elevator",
+          "notes": "B/D mezzanine to Woodlawn-bound 4 platform and mezzanine for Manhattan-bound 4 service"
+        },
+        {
+          "ada": true,
+          "code": "EL133",
+          "kind": "Elevator",
+          "notes": "mezzanine to Manhattan-bound 4 platform"
+        }
+      ],
+      "id": "3459c95ceda2",
+      "kind": "equipment",
+      "opening": true,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#161ST-YANKEESTADIUM-CON-B%2FD%3A2026-10-02%3AEL132%2CEL133"
+      ],
+      "publishedAt": "2026-10-02T12:00:00.000Z",
+      "reason": "already-accessible",
+      "source": "MTA elevator & escalator data",
+      "stations": [
+        {
+          "line": "Concourse Line",
+          "services": [
+            "B",
+            "D"
+          ],
+          "slug": "161-st-yankee-stadium-concourse-line-b-d",
+          "station": "161 St-Yankee Stadium"
+        }
+      ],
+      "status": "already-accessible",
+      "subject": true,
+      "tier": "official",
+      "title": "2 elevators entered service at 161 St-Yankee Stadium (B/D)",
+      "url": "https://www.mta.info/elevator-escalator-status#161ST-YANKEESTADIUM-CON-B%2FD%3A2026-10-02%3AEL132%2CEL133"
+    },
+    {
+      "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": false,
+          "code": "ES410",
+          "kind": "Escalator",
+          "notes": "Uptown Q/Queens-bound M platform to lower mezzanine for 63 St/Lexington Av exit."
+        }
+      ],
+      "id": "7915e4196686",
+      "kind": "equipment",
+      "opening": false,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#LEXINGTONAV%2F63ST-63S-F%2FQ%3A2026-10-02%3AES410"
+      ],
+      "publishedAt": "2026-10-02T12:00:00.000Z",
+      "reason": "already-accessible",
+      "source": "MTA elevator & escalator data",
+      "stations": [
+        {
+          "line": "63rd St Line",
+          "services": [
+            "M",
+            "Q"
+          ],
+          "slug": "lexington-av-63-st-63rd-st-line-m-q",
+          "station": "Lexington Av-63 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "1 escalator entered service at Lexington Av-63 St (M/Q)",
+      "url": "https://www.mta.info/elevator-escalator-status#LEXINGTONAV%2F63ST-63S-F%2FQ%3A2026-10-02%3AES410"
     },
     {
       "discussionUrl": null,
@@ -923,8 +2387,20 @@
       ],
       "publishedAt": "2026-10-01T17:00:00.000Z",
       "reason": "already-accessible",
+      "stationsFromArticle": false,
       "source": "MTA",
-      "stations": [],
+      "stations": [
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1",
+            "2",
+            "3"
+          ],
+          "slug": "72-st-broadway-7-av-line-1-2-3",
+          "station": "72 St"
+        }
+      ],
       "status": "already-accessible",
       "subject": true,
       "tier": "official",
@@ -933,6 +2409,101 @@
     },
     {
       "discussionUrl": null,
+      "id": "e994b1c76840",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=T8040721#Construction%3A2026-10-01%3A1"
+      ],
+      "publishedAt": "2026-10-01T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Lexington Av Line",
+          "services": [
+            "6"
+          ],
+          "slug": "51-st-lexington-av-line-6",
+          "station": "51 St"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "A",
+            "C"
+          ],
+          "slug": "high-st-8-av-line-a-c",
+          "station": "High St"
+        },
+        {
+          "line": "63rd St Line",
+          "services": [
+            "M",
+            "Q"
+          ],
+          "slug": "lexington-av-63-st-63rd-st-line-m-q",
+          "station": "Lexington Av-63 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "Replace 21 Escalators At 6 Stations",
+      "tier": "official",
+      "title": "Replace 21 Escalators At 6 Stations: Construction complete",
+      "url": "https://capitaldashboard.mta.info/?projectId=T8040721#Construction%3A2026-10-01%3A1"
+    },
+    {
+      "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": true,
+          "code": "EL239",
+          "kind": "Elevator",
+          "notes": "Broadway (between 72 St & 73 St) to uptown platform"
+        },
+        {
+          "ada": true,
+          "code": "EL240",
+          "kind": "Elevator",
+          "notes": "Broadway (between 72 St & 73 St) to downtown platform"
+        }
+      ],
+      "id": "4d2175e779b6",
+      "kind": "equipment",
+      "opening": true,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#72ST-BWY7-1%2F2%2F3%3A2026-09-29%3AEL239%2CEL240"
+      ],
+      "publishedAt": "2026-09-29T12:00:00.000Z",
+      "reason": "already-accessible",
+      "source": "MTA elevator & escalator data",
+      "stations": [
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1",
+            "2",
+            "3"
+          ],
+          "slug": "72-st-broadway-7-av-line-1-2-3",
+          "station": "72 St"
+        }
+      ],
+      "status": "already-accessible",
+      "subject": true,
+      "tier": "official",
+      "title": "2 elevators entered service at 72 St (1/2/3)",
+      "url": "https://www.mta.info/elevator-escalator-status#72ST-BWY7-1%2F2%2F3%3A2026-09-29%3AEL239%2CEL240"
+    },
+    {
+      "discussionUrl": null,
+      "glimpse": "unavailable",
+      "glimpsedAt": "2026-12-19T22:22:47.718Z",
       "id": "6b6d5a96e040",
       "kind": "news",
       "opening": true,
@@ -943,6 +2514,7 @@
       ],
       "publishedAt": "2026-09-23T07:00:00.000Z",
       "reason": "no-station",
+      "stationsFromArticle": false,
       "source": "Progressive Railroading",
       "stations": [],
       "status": "needs-review",
@@ -950,6 +2522,294 @@
       "tier": "news",
       "title": "Rail News - MTA completes elevator installations at historic subway station. For Railroad Career Professionals",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRUxXdXZuTjU1V2FOZS0wTmRHU1NhSzY1cjhGNWhOejdsU2VqUGF0Z3dGNHR5ajVlR0JtSkUxZXVwUzhVOU5lVG51UVh6R3NqdG4yYkM0Mk1hdnI2aklvOG1Tc21mUUtCdVFMV0V1ZzAyMC12dDJIbndnSi1ObkJWNWJIYmN4TTNJaGMxOElKd2IzV3JobWsybGZvMHFLejBpUkY2eUVsODh6VlBia2x4UnlyM2txdmlERVBpN29tM2RzbS0xWkluSA?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "id": "05240af14774",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=ID6YSOLK7CQUNP7L2QWWNQ4BIU.120048#section-2"
+      ],
+      "publishedAt": "2026-09-22T15:00:00.000Z",
+      "reason": "already-accessible",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Curveballs and Comebacks",
+      "stations": [
+        {
+          "line": "Jerome Av Line",
+          "services": [
+            "4"
+          ],
+          "slug": "149-st-hostos-jerome-av-line-4",
+          "station": "149 St-Hostos"
+        },
+        {
+          "line": "White Plains Rd Line",
+          "services": [
+            "2",
+            "5"
+          ],
+          "slug": "149-st-hostos-white-plains-rd-line-2-5",
+          "station": "149 St-Hostos"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "149 St-Hostos ADA",
+      "url": "https://view.info.mta.org/?vawpToken=ID6YSOLK7CQUNP7L2QWWNQ4BIU.120048#section-2"
+    },
+    {
+      "discussionUrl": null,
+      "id": "cb780ef05709",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=ID6YSOLK7CQUNP7L2QWWNQ4BIU.120048#section-3"
+      ],
+      "publishedAt": "2026-09-22T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Curveballs and Comebacks",
+      "stations": [
+        {
+          "line": "Astoria Line",
+          "services": [
+            "N",
+            "W"
+          ],
+          "slug": "broadway-astoria-line-n-w",
+          "station": "Broadway"
+        },
+        {
+          "line": "Astoria Line",
+          "services": [
+            "N",
+            "W"
+          ],
+          "slug": "astoria-ditmars-blvd-astoria-line-n-w",
+          "station": "Astoria-Ditmars Blvd"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Broadway ADA",
+      "url": "https://view.info.mta.org/?vawpToken=ID6YSOLK7CQUNP7L2QWWNQ4BIU.120048#section-3"
+    },
+    {
+      "discussionUrl": null,
+      "id": "27ee8106d2df",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=ID6YSOLK7CQUNP7L2QWWNQ4BIU.120048#section-4"
+      ],
+      "publishedAt": "2026-09-22T15:00:00.000Z",
+      "reason": "already-accessible",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Curveballs and Comebacks",
+      "stations": [
+        {
+          "line": "Brighton Line, Franklin Av Line",
+          "services": [
+            "B",
+            "Q",
+            "SF"
+          ],
+          "slug": "prospect-park-brighton-line-franklin-av-line-b-q-sf",
+          "station": "Prospect Park"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Prospect Park",
+      "url": "https://view.info.mta.org/?vawpToken=ID6YSOLK7CQUNP7L2QWWNQ4BIU.120048#section-4"
+    },
+    {
+      "discussionUrl": null,
+      "id": "e54c679efb11",
+      "kind": "capital",
+      "opening": true,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=8356#Construction%3A2026-09-22%3A8"
+      ],
+      "publishedAt": "2026-09-22T12:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Jerome Av Line",
+          "services": [
+            "4",
+            "5"
+          ],
+          "slug": "138-st-grand-concourse-jerome-av-line-4-5",
+          "station": "138 St-Grand Concourse"
+        },
+        {
+          "line": "Concourse Line",
+          "services": [
+            "B",
+            "D"
+          ],
+          "slug": "tremont-av-concourse-line-b-d",
+          "station": "Tremont Av"
+        },
+        {
+          "line": "Jerome Av Line",
+          "services": [
+            "4"
+          ],
+          "slug": "149-st-hostos-jerome-av-line-4",
+          "station": "149 St-Hostos"
+        },
+        {
+          "line": "White Plains Rd Line",
+          "services": [
+            "2",
+            "5"
+          ],
+          "slug": "149-st-hostos-white-plains-rd-line-2-5",
+          "station": "149 St-Hostos"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: 149 St Complex & Tremont Av",
+      "detail": "Opened the newly accessible 149 St–Grand Concourse station and renamed it for Hostos.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: 149 St Complex & Tremont Av: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=8356#Construction%3A2026-09-22%3A8"
+    },
+    {
+      "discussionUrl": null,
+      "id": "f88dcf4c77d6",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-09-22%3A25"
+      ],
+      "publishedAt": "2026-09-22T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "33-st-rawson-st-flushing-line-7",
+          "station": "33 St-Rawson St"
+        },
+        {
+          "line": "4 Av Line",
+          "services": [
+            "D",
+            "N",
+            "R"
+          ],
+          "slug": "36-st-4-av-line-d-n-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Queens Blvd Line",
+          "services": [
+            "M",
+            "R"
+          ],
+          "slug": "36-st-queens-blvd-line-m-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "46-st-bliss-st-flushing-line-7",
+          "station": "46 St-Bliss St"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "81-st-museum-of-natural-history-8-av-line-b-c",
+          "station": "81 St-Museum of Natural History"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "96-st-8-av-line-b-c",
+          "station": "96 St"
+        },
+        {
+          "line": "Astoria Line",
+          "services": [
+            "N",
+            "W"
+          ],
+          "slug": "broadway-astoria-line-n-w",
+          "station": "Broadway"
+        },
+        {
+          "line": "Crosstown Line",
+          "services": [
+            "G"
+          ],
+          "slug": "classon-av-crosstown-line-g",
+          "station": "Classon Av"
+        },
+        {
+          "line": "Staten Island Railway",
+          "services": [
+            "SIR"
+          ],
+          "slug": "huguenot-staten-island-railway-sir",
+          "station": "Huguenot"
+        },
+        {
+          "line": "New Lots Line",
+          "services": [
+            "3"
+          ],
+          "slug": "new-lots-av-new-lots-line-3",
+          "station": "New Lots Av"
+        },
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1"
+          ],
+          "slug": "van-cortlandt-park-242-st-broadway-7-av-line-1",
+          "station": "Van Cortlandt Park-242 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: Package 5",
+      "detail": "Advanced canopy construction at Broadway on the N and W lines.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: Package 5: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-09-22%3A25"
     },
     {
       "discussionUrl": null,
@@ -1023,8 +2883,27 @@
       ],
       "publishedAt": "2026-09-18T17:30:00.000Z",
       "reason": "already-accessible",
+      "stationsFromArticle": false,
       "source": "MTA",
-      "stations": [],
+      "stations": [
+        {
+          "line": "Jerome Av Line",
+          "services": [
+            "4"
+          ],
+          "slug": "149-st-hostos-jerome-av-line-4",
+          "station": "149 St-Hostos"
+        },
+        {
+          "line": "White Plains Rd Line",
+          "services": [
+            "2",
+            "5"
+          ],
+          "slug": "149-st-hostos-white-plains-rd-line-2-5",
+          "station": "149 St-Hostos"
+        }
+      ],
       "status": "already-accessible",
       "subject": true,
       "tier": "official",
@@ -1043,13 +2922,299 @@
       ],
       "publishedAt": "2026-09-16T19:15:00.000Z",
       "reason": "already-accessible",
+      "stationsFromArticle": false,
       "source": "MTA",
-      "stations": [],
+      "stations": [
+        {
+          "line": "Brighton Line, Franklin Av Line",
+          "services": [
+            "B",
+            "Q",
+            "SF"
+          ],
+          "slug": "prospect-park-brighton-line-franklin-av-line-b-q-sf",
+          "station": "Prospect Park"
+        }
+      ],
       "status": "already-accessible",
       "subject": true,
       "tier": "official",
       "title": "PHOTOS: MTA Announces Two Modernized Elevators Open at Prospect Park BQS Subway Station",
       "url": "https://www.mta.info/press-release/photos-mta-announces-two-modernized-elevators-open-prospect-park-bqs-subway-station"
+    },
+    {
+      "discussionUrl": null,
+      "id": "1f4e24887ef3",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=ZXQBTZVV5UPENOD2SBU27O3WE4.120048#section-2"
+      ],
+      "publishedAt": "2026-09-15T15:00:00.000Z",
+      "reason": "no-station",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Freshly Rendered",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Interborough Express",
+      "url": "https://view.info.mta.org/?vawpToken=ZXQBTZVV5UPENOD2SBU27O3WE4.120048#section-2"
+    },
+    {
+      "discussionUrl": null,
+      "id": "c0ac4851e385",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=ZXQBTZVV5UPENOD2SBU27O3WE4.120048#section-3"
+      ],
+      "publishedAt": "2026-09-15T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Freshly Rendered",
+      "stations": [
+        {
+          "line": "Canarsie Line",
+          "services": [
+            "L"
+          ],
+          "slug": "broadway-junction-canarsie-line-l",
+          "station": "Broadway Junction"
+        },
+        {
+          "line": "Fulton St Line",
+          "services": [
+            "A",
+            "C"
+          ],
+          "slug": "broadway-junction-fulton-st-line-a-c",
+          "station": "Broadway Junction"
+        },
+        {
+          "line": "Jamaica Line",
+          "services": [
+            "J"
+          ],
+          "slug": "broadway-junction-jamaica-line-j",
+          "station": "Broadway Junction"
+        },
+        {
+          "line": "Jamaica Line",
+          "services": [
+            "J",
+            "Z"
+          ],
+          "slug": "norwood-av-jamaica-line-j-z",
+          "station": "Norwood Av"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Norwood Av ADA",
+      "url": "https://view.info.mta.org/?vawpToken=ZXQBTZVV5UPENOD2SBU27O3WE4.120048#section-3"
+    },
+    {
+      "discussionUrl": null,
+      "id": "6d4120a4d7ff",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=ZXQBTZVV5UPENOD2SBU27O3WE4.120048#section-4"
+      ],
+      "publishedAt": "2026-09-15T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Freshly Rendered",
+      "stations": [
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "103-st-corona-plaza-flushing-line-7",
+          "station": "103 St-Corona Plaza"
+        },
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "flushing-main-st-flushing-line-7",
+          "station": "Flushing/Main St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "103 St-Corona Plaza",
+      "url": "https://view.info.mta.org/?vawpToken=ZXQBTZVV5UPENOD2SBU27O3WE4.120048#section-4"
+    },
+    {
+      "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": true,
+          "code": "EL382",
+          "kind": "Elevator",
+          "notes": "Lincoln Rd & Ocean Ave (NE corner) to platform for Manhattan-bound B/Q service and Franklin Shuttle"
+        },
+        {
+          "ada": true,
+          "code": "EL383",
+          "kind": "Elevator",
+          "notes": "Lincoln Rd & Ocean Ave (NE corner) to Brighton Beach and Coney Island-bound B/Q platform"
+        }
+      ],
+      "id": "e5261ee9d566",
+      "kind": "equipment",
+      "opening": true,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#PROSPECTPARK-BWY-B%2FQ%2FS%3A2026-09-15%3AEL382%2CEL383"
+      ],
+      "publishedAt": "2026-09-15T12:00:00.000Z",
+      "reason": "already-accessible",
+      "source": "MTA elevator & escalator data",
+      "stations": [
+        {
+          "line": "Brighton Line, Franklin Av Line",
+          "services": [
+            "B",
+            "Q",
+            "SF"
+          ],
+          "slug": "prospect-park-brighton-line-franklin-av-line-b-q-sf",
+          "station": "Prospect Park"
+        }
+      ],
+      "status": "already-accessible",
+      "subject": true,
+      "tier": "official",
+      "title": "2 elevators entered service at Prospect Park (B/Q/SF)",
+      "url": "https://www.mta.info/elevator-escalator-status#PROSPECTPARK-BWY-B%2FQ%2FS%3A2026-09-15%3AEL382%2CEL383"
+    },
+    {
+      "discussionUrl": null,
+      "id": "955c664d8b88",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=12750#Construction%3A2026-09-15%3A8"
+      ],
+      "publishedAt": "2026-09-15T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Culver Line",
+          "services": [
+            "F"
+          ],
+          "slug": "av-i-culver-line-f",
+          "station": "Av I"
+        },
+        {
+          "line": "Jerome Av Line",
+          "services": [
+            "4"
+          ],
+          "slug": "burnside-av-jerome-av-line-4",
+          "station": "Burnside Av"
+        },
+        {
+          "line": "Pelham Line",
+          "services": [
+            "6"
+          ],
+          "slug": "middletown-rd-pelham-line-6",
+          "station": "Middletown Rd"
+        },
+        {
+          "line": "Jamaica Line",
+          "services": [
+            "J",
+            "M",
+            "Z"
+          ],
+          "slug": "myrtle-av-jamaica-line-j-m-z",
+          "station": "Myrtle Av"
+        },
+        {
+          "line": "Jamaica Line",
+          "services": [
+            "J",
+            "Z"
+          ],
+          "slug": "norwood-av-jamaica-line-j-z",
+          "station": "Norwood Av"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: Package 6",
+      "detail": "Reported accessibility work at Norwood Av.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: Package 6: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=12750#Construction%3A2026-09-15%3A8"
+    },
+    {
+      "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": true,
+          "code": "EL100",
+          "kind": "Elevator",
+          "notes": "149 St & Grand Concourse (SW corner) to mezzanine for 2, 4, and 5 service in all directions."
+        },
+        {
+          "ada": true,
+          "code": "EL101",
+          "kind": "Elevator",
+          "notes": "Transfer mezzanine to Woodlawn-bound 4 platform and Bronx-bound 2/5 platform."
+        },
+        {
+          "ada": true,
+          "code": "EL102",
+          "kind": "Elevator",
+          "notes": "Transfer mezzanine to Manhattan-bound 4 platform and Manhattan-bound 2/5 platform."
+        }
+      ],
+      "id": "2b53333bf646",
+      "kind": "equipment",
+      "opening": true,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#149ST-HOSTOS-JER-4%3A2026-09-11%3AEL100%2CEL101%2CEL102"
+      ],
+      "publishedAt": "2026-09-11T12:00:00.000Z",
+      "reason": "already-accessible",
+      "source": "MTA elevator & escalator data",
+      "stations": [
+        {
+          "line": "Jerome Av Line",
+          "services": [
+            "4"
+          ],
+          "slug": "149-st-hostos-jerome-av-line-4",
+          "station": "149 St-Hostos"
+        }
+      ],
+      "status": "already-accessible",
+      "subject": true,
+      "tier": "official",
+      "title": "3 elevators entered service at 149 St-Hostos (4)",
+      "url": "https://www.mta.info/elevator-escalator-status#149ST-HOSTOS-JER-4%3A2026-09-11%3AEL100%2CEL101%2CEL102"
     },
     {
       "discussionUrl": null,
@@ -1083,6 +3248,7 @@
       ],
       "publishedAt": "2026-09-09T07:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "Brooklyn Eagle",
       "stations": [],
       "status": "news",
@@ -1113,6 +3279,187 @@
     },
     {
       "discussionUrl": null,
+      "id": "e5d2d23f829d",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=N4D76R27RWYUXHT5ZNTRR75DNU.120045#section-3"
+      ],
+      "publishedAt": "2026-09-08T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, And Just Like That",
+      "stations": [
+        {
+          "line": "Jerome Av Line",
+          "services": [
+            "4"
+          ],
+          "slug": "woodlawn-jerome-av-line-4",
+          "station": "Woodlawn"
+        },
+        {
+          "line": "Lenox Av Line",
+          "services": [
+            "3"
+          ],
+          "slug": "harlem-148-st-lenox-av-line-3",
+          "station": "Harlem-148 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Harlem Line ADA",
+      "url": "https://view.info.mta.org/?vawpToken=N4D76R27RWYUXHT5ZNTRR75DNU.120045#section-3"
+    },
+    {
+      "discussionUrl": null,
+      "id": "d64950fd5a72",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=12040#Construction%3A2026-09-08%3A5"
+      ],
+      "publishedAt": "2026-09-08T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "MNR ADA Station Improvements: Woodlawn, Botanic Garden, Williams Bridge",
+      "detail": "Advanced Harlem Line platforms and accessibility upgrades.",
+      "tier": "official",
+      "title": "MNR ADA Station Improvements: Woodlawn, Botanic Garden, Williams Bridge: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=12040#Construction%3A2026-09-08%3A5"
+    },
+    {
+      "discussionUrl": null,
+      "id": "96c33d393205",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-09-08%3A24"
+      ],
+      "publishedAt": "2026-09-08T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "33-st-rawson-st-flushing-line-7",
+          "station": "33 St-Rawson St"
+        },
+        {
+          "line": "4 Av Line",
+          "services": [
+            "D",
+            "N",
+            "R"
+          ],
+          "slug": "36-st-4-av-line-d-n-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Queens Blvd Line",
+          "services": [
+            "M",
+            "R"
+          ],
+          "slug": "36-st-queens-blvd-line-m-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "46-st-bliss-st-flushing-line-7",
+          "station": "46 St-Bliss St"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "81-st-museum-of-natural-history-8-av-line-b-c",
+          "station": "81 St-Museum of Natural History"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "96-st-8-av-line-b-c",
+          "station": "96 St"
+        },
+        {
+          "line": "Astoria Line",
+          "services": [
+            "N",
+            "W"
+          ],
+          "slug": "broadway-astoria-line-n-w",
+          "station": "Broadway"
+        },
+        {
+          "line": "Crosstown Line",
+          "services": [
+            "G"
+          ],
+          "slug": "classon-av-crosstown-line-g",
+          "station": "Classon Av"
+        },
+        {
+          "line": "Staten Island Railway",
+          "services": [
+            "SIR"
+          ],
+          "slug": "huguenot-staten-island-railway-sir",
+          "station": "Huguenot"
+        },
+        {
+          "line": "New Lots Line",
+          "services": [
+            "3"
+          ],
+          "slug": "new-lots-av-new-lots-line-3",
+          "station": "New Lots Av"
+        },
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1"
+          ],
+          "slug": "van-cortlandt-park-242-st-broadway-7-av-line-1",
+          "station": "Van Cortlandt Park-242 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: Package 5",
+      "detail": "Reported track and station work supporting the 81 St–Museum of Natural History accessibility project.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: Package 5: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-09-08%3A24"
+    },
+    {
+      "discussionUrl": null,
+      "glimpse": "unavailable",
+      "glimpsedAt": "2026-12-19T22:22:47.718Z",
       "id": "8600ed57f4ef",
       "kind": "news",
       "opening": true,
@@ -1123,6 +3470,7 @@
       ],
       "publishedAt": "2026-09-08T07:00:00.000Z",
       "reason": "no-station",
+      "stationsFromArticle": false,
       "source": "Newsday",
       "stations": [],
       "status": "needs-review",
@@ -1153,6 +3501,359 @@
     },
     {
       "discussionUrl": null,
+      "id": "c138a9a26946",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=YQKA2LKZ7VDEDE7NJLEB6U7TMU.120046#section-4"
+      ],
+      "publishedAt": "2026-09-01T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Never Boring",
+      "stations": [
+        {
+          "line": "Culver Line",
+          "services": [
+            "F"
+          ],
+          "slug": "av-i-culver-line-f",
+          "station": "Av I"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Avenue I ADA",
+      "url": "https://view.info.mta.org/?vawpToken=YQKA2LKZ7VDEDE7NJLEB6U7TMU.120046#section-4"
+    },
+    {
+      "discussionUrl": null,
+      "id": "8f0aa4ab94b5",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-09-01%3A23"
+      ],
+      "publishedAt": "2026-09-01T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "33-st-rawson-st-flushing-line-7",
+          "station": "33 St-Rawson St"
+        },
+        {
+          "line": "4 Av Line",
+          "services": [
+            "D",
+            "N",
+            "R"
+          ],
+          "slug": "36-st-4-av-line-d-n-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Queens Blvd Line",
+          "services": [
+            "M",
+            "R"
+          ],
+          "slug": "36-st-queens-blvd-line-m-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "46-st-bliss-st-flushing-line-7",
+          "station": "46 St-Bliss St"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "81-st-museum-of-natural-history-8-av-line-b-c",
+          "station": "81 St-Museum of Natural History"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "96-st-8-av-line-b-c",
+          "station": "96 St"
+        },
+        {
+          "line": "Astoria Line",
+          "services": [
+            "N",
+            "W"
+          ],
+          "slug": "broadway-astoria-line-n-w",
+          "station": "Broadway"
+        },
+        {
+          "line": "Crosstown Line",
+          "services": [
+            "G"
+          ],
+          "slug": "classon-av-crosstown-line-g",
+          "station": "Classon Av"
+        },
+        {
+          "line": "Staten Island Railway",
+          "services": [
+            "SIR"
+          ],
+          "slug": "huguenot-staten-island-railway-sir",
+          "station": "Huguenot"
+        },
+        {
+          "line": "New Lots Line",
+          "services": [
+            "3"
+          ],
+          "slug": "new-lots-av-new-lots-line-3",
+          "station": "New Lots Av"
+        },
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1"
+          ],
+          "slug": "van-cortlandt-park-242-st-broadway-7-av-line-1",
+          "station": "Van Cortlandt Park-242 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: Package 5",
+      "detail": "Reported track-bed repairs during accessibility construction at 81 St–Museum of Natural History.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: Package 5: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-09-01%3A23"
+    },
+    {
+      "discussionUrl": null,
+      "id": "a75983f68527",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=12750#Construction%3A2026-09-01%3A7"
+      ],
+      "publishedAt": "2026-09-01T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Culver Line",
+          "services": [
+            "F"
+          ],
+          "slug": "av-i-culver-line-f",
+          "station": "Av I"
+        },
+        {
+          "line": "Jerome Av Line",
+          "services": [
+            "4"
+          ],
+          "slug": "burnside-av-jerome-av-line-4",
+          "station": "Burnside Av"
+        },
+        {
+          "line": "Pelham Line",
+          "services": [
+            "6"
+          ],
+          "slug": "middletown-rd-pelham-line-6",
+          "station": "Middletown Rd"
+        },
+        {
+          "line": "Jamaica Line",
+          "services": [
+            "J",
+            "M",
+            "Z"
+          ],
+          "slug": "myrtle-av-jamaica-line-j-m-z",
+          "station": "Myrtle Av"
+        },
+        {
+          "line": "Jamaica Line",
+          "services": [
+            "J",
+            "Z"
+          ],
+          "slug": "norwood-av-jamaica-line-j-z",
+          "station": "Norwood Av"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: Package 6",
+      "detail": "Advanced accessibility work at Avenue I.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: Package 6: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=12750#Construction%3A2026-09-01%3A7"
+    },
+    {
+      "discussionUrl": null,
+      "id": "514c1e6b6087",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=T8040719#Construction%3A2026-09-01%3A1"
+      ],
+      "publishedAt": "2026-09-01T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Eastern Pkwy Line",
+          "services": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "slug": "atlantic-av-barclays-ctr-eastern-pkwy-line-2-3-4-5",
+          "station": "Atlantic Av-Barclays Ctr"
+        },
+        {
+          "line": "4 Av Line",
+          "services": [
+            "D",
+            "N",
+            "R"
+          ],
+          "slug": "atlantic-av-barclays-ctr-4-av-line-d-n-r",
+          "station": "Atlantic Av-Barclays Ctr"
+        },
+        {
+          "line": "Nostrand Av Line",
+          "services": [
+            "2",
+            "5"
+          ],
+          "slug": "church-av-nostrand-av-line-2-5",
+          "station": "Church Av"
+        },
+        {
+          "line": "4 Av Line, Brighton Line",
+          "services": [
+            "B",
+            "Q",
+            "R"
+          ],
+          "slug": "dekalb-av-4-av-line-brighton-line-b-q-r",
+          "station": "DeKalb Av"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "Replace 17 Elevators At 8 Stations",
+      "tier": "official",
+      "title": "Replace 17 Elevators At 8 Stations: Construction complete",
+      "url": "https://capitaldashboard.mta.info/?projectId=T8040719#Construction%3A2026-09-01%3A1"
+    },
+    {
+      "discussionUrl": null,
+      "id": "a535c4539a57",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=T8040720#Construction%3A2026-09-01%3A1"
+      ],
+      "publishedAt": "2026-09-01T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1"
+          ],
+          "slug": "66-st-lincoln-center-broadway-7-av-line-1",
+          "station": "66 St-Lincoln Center"
+        },
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1",
+            "2",
+            "3"
+          ],
+          "slug": "72-st-broadway-7-av-line-1-2-3",
+          "station": "72 St"
+        },
+        {
+          "line": "Lexington Av Line",
+          "services": [
+            "6"
+          ],
+          "slug": "canal-st-lexington-av-line-6",
+          "station": "Canal St"
+        },
+        {
+          "line": "Jerome Av Line",
+          "services": [
+            "4"
+          ],
+          "slug": "fordham-rd-jerome-av-line-4",
+          "station": "Fordham Rd"
+        },
+        {
+          "line": "Queens Blvd Line",
+          "services": [
+            "F"
+          ],
+          "slug": "jamaica-179-st-queens-blvd-line-f",
+          "station": "Jamaica-179 St"
+        },
+        {
+          "line": "Queens Blvd Line",
+          "services": [
+            "E",
+            "F",
+            "R"
+          ],
+          "slug": "queens-plaza-queens-blvd-line-e-f-r",
+          "station": "Queens Plaza"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "Replace 20 Elevators At 9 Stations",
+      "tier": "official",
+      "title": "Replace 20 Elevators At 9 Stations: Construction complete",
+      "url": "https://capitaldashboard.mta.info/?projectId=T8040720#Construction%3A2026-09-01%3A1"
+    },
+    {
+      "discussionUrl": null,
       "id": "78968585ad80",
       "kind": "mta",
       "opening": true,
@@ -1163,8 +3864,18 @@
       ],
       "publishedAt": "2026-08-28T16:00:00.000Z",
       "reason": "already-accessible",
+      "stationsFromArticle": false,
       "source": "MTA",
-      "stations": [],
+      "stations": [
+        {
+          "line": "Queens Blvd Line",
+          "services": [
+            "F"
+          ],
+          "slug": "jamaica-179-st-queens-blvd-line-f",
+          "station": "Jamaica-179 St"
+        }
+      ],
       "status": "already-accessible",
       "subject": true,
       "tier": "official",
@@ -1183,6 +3894,7 @@
       ],
       "publishedAt": "2026-08-28T07:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "Patch",
       "stations": [],
       "status": "news",
@@ -1190,6 +3902,127 @@
       "tier": "news",
       "title": "MTA Replaces 3 Elevators At This Queens Subway Station: See Where",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT1FwM2U0UnVpZFFzc2x0RzRUbDkzMzY2UVUwV1RwOGtmY2xxRG03dWxObnZUbDAxZ2htcGloaXZMc3Q2RFdiRXh4blFuWWFtdEN2ZTdnZ3o4WVVNYVpJb1RLdjlvdnAzSnd1MndvYl9mRWdJVXhLWU5hd1RIUTVzMXYzbnFwcHllNTNsQVdnRVRKUkFSWXc?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": true,
+          "code": "EL431",
+          "kind": "Elevator",
+          "notes": "179 Pl & Hillside Ave (SE corner) to mezzanine for Manhattan-bound service"
+        },
+        {
+          "ada": true,
+          "code": "EL432",
+          "kind": "Elevator",
+          "notes": "mezzanine to Manhattan-bound platform"
+        },
+        {
+          "ada": true,
+          "code": "EL433",
+          "kind": "Elevator",
+          "notes": "mezzanine to terminal platform"
+        }
+      ],
+      "id": "92da25d2cb30",
+      "kind": "equipment",
+      "opening": true,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#JAMAICA-179ST-QBL-F%3A2026-08-27%3AEL431%2CEL432%2CEL433"
+      ],
+      "publishedAt": "2026-08-27T12:00:00.000Z",
+      "reason": "already-accessible",
+      "source": "MTA elevator & escalator data",
+      "stations": [
+        {
+          "line": "Queens Blvd Line",
+          "services": [
+            "F"
+          ],
+          "slug": "jamaica-179-st-queens-blvd-line-f",
+          "station": "Jamaica-179 St"
+        }
+      ],
+      "status": "already-accessible",
+      "subject": true,
+      "tier": "official",
+      "title": "3 elevators entered service at Jamaica-179 St (F)",
+      "url": "https://www.mta.info/elevator-escalator-status#JAMAICA-179ST-QBL-F%3A2026-08-27%3AEL431%2CEL432%2CEL433"
+    },
+    {
+      "discussionUrl": null,
+      "id": "39a8bcccfb26",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=JGZI2BJVFMWEZCRXCIGRG7K6IA.120052#section-3"
+      ],
+      "publishedAt": "2026-08-25T15:00:00.000Z",
+      "reason": "already-accessible",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Dark, Damp, and Essential",
+      "stations": [
+        {
+          "line": "Brighton Line, Culver Line, Sea Beach Line, West End Line",
+          "services": [
+            "D",
+            "F",
+            "N",
+            "Q"
+          ],
+          "slug": "coney-island-stillwell-av-brighton-line-culver-line-sea-beach-line-west-end-line-d-f-n-q",
+          "station": "Coney Island/Stillwell Av"
+        },
+        {
+          "line": "Culver Line",
+          "services": [
+            "F"
+          ],
+          "slug": "kings-hwy-culver-line-f",
+          "station": "Kings Hwy"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Kings Hwy ADA",
+      "url": "https://view.info.mta.org/?vawpToken=JGZI2BJVFMWEZCRXCIGRG7K6IA.120052#section-3"
+    },
+    {
+      "discussionUrl": null,
+      "id": "c77d3b8883b3",
+      "kind": "capital",
+      "opening": true,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=12420#Construction%3A2026-08-25%3A19"
+      ],
+      "publishedAt": "2026-08-25T12:00:00.000Z",
+      "reason": "already-accessible",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Culver Line",
+          "services": [
+            "F"
+          ],
+          "slug": "kings-hwy-culver-line-f",
+          "station": "Kings Hwy"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: Package 3",
+      "detail": "Opened the newly accessible Kings Hwy station on the F line.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: Package 3: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=12420#Construction%3A2026-08-25%3A19"
     },
     {
       "discussionUrl": null,
@@ -1202,10 +4035,20 @@
         "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbmlYaVdmOTNQLXcxTzNlbEVMSVhuZlFJQ0w2bXo4N2ZyOWFMckhweXhkN1dDZU81eE91MkVNUjN4Qnd3MGJLVk9QUHVINnJpdThmcUhXT2F3OFFUcEZXdmRuMUxrTU5paXpwOHhuWF95dzUwbVU2ZUdHYzAySTlfNzU1REs0T1lOTVdDUkctelFYeVpLUnF0cnJaaGg0ZVlkVmFjMWZmOFVENENCcTBLYkV6MG0wcnBHTnA3XzJDSUthYnpsWEtYaTJ5S1dSZw?oc=5"
       ],
       "publishedAt": "2026-08-24T07:00:00.000Z",
-      "reason": "ambiguous",
+      "reason": "already-accessible",
+      "stationsFromArticle": false,
       "source": "Progressive Railroading",
-      "stations": [],
-      "status": "needs-review",
+      "stations": [
+        {
+          "line": "Culver Line",
+          "services": [
+            "F"
+          ],
+          "slug": "kings-hwy-culver-line-f",
+          "station": "Kings Hwy"
+        }
+      ],
+      "status": "already-accessible",
       "subject": true,
       "tier": "news",
       "title": "Rail News - New York MTA completes Kings Highway station accessibility upgrades. For Railroad Career Professionals",
@@ -1223,6 +4066,7 @@
       ],
       "publishedAt": "2026-08-21T07:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "Brooklyn Eagle",
       "stations": [],
       "status": "news",
@@ -1243,8 +4087,18 @@
       ],
       "publishedAt": "2026-08-19T18:30:00.000Z",
       "reason": "already-accessible",
+      "stationsFromArticle": false,
       "source": "MTA",
-      "stations": [],
+      "stations": [
+        {
+          "line": "Culver Line",
+          "services": [
+            "F"
+          ],
+          "slug": "kings-hwy-culver-line-f",
+          "station": "Kings Hwy"
+        }
+      ],
       "status": "already-accessible",
       "subject": true,
       "tier": "official",
@@ -1263,13 +4117,348 @@
       ],
       "publishedAt": "2026-08-19T07:00:00.000Z",
       "reason": "already-accessible",
+      "stationsFromArticle": false,
       "source": "amNewYork",
-      "stations": [],
+      "stations": [
+        {
+          "line": "Culver Line",
+          "services": [
+            "F"
+          ],
+          "slug": "kings-hwy-culver-line-f",
+          "station": "Kings Hwy"
+        }
+      ],
       "status": "already-accessible",
       "subject": true,
       "tier": "news",
       "title": "MTA unveils new elevators at now ADA accessible Kings Highway Brooklyn F train station",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ09fZF9ianFJNldYUTllazF2eVlobmxWS05UTVozU2lybzh1STlLRHVJaENNcjlzd1NWbWtWQnhDZTZwRGR2STNOQ0haLWt0aDBsLXo3bWQ2TXdZN3dzUjVIRElCNm5zNWk4cjh2WnlBY0tfVEVldjdFZ1dOb0JSTVhzZE53WktINDBoOTU4ZEU4MDE5OGlZNVRsT3VUbUpz?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "id": "77437d75bc75",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=XJV73W7TLOQE3AJFK22UBK7EGU.120050#section-2"
+      ],
+      "publishedAt": "2026-08-18T15:00:00.000Z",
+      "reason": "ambiguous",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Double the Fun",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "86 St ADA",
+      "url": "https://view.info.mta.org/?vawpToken=XJV73W7TLOQE3AJFK22UBK7EGU.120050#section-2"
+    },
+    {
+      "discussionUrl": null,
+      "id": "5bf5750b7244",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=XJV73W7TLOQE3AJFK22UBK7EGU.120050#section-3"
+      ],
+      "publishedAt": "2026-08-18T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Double the Fun",
+      "stations": [
+        {
+          "line": "Fulton St Line",
+          "services": [
+            "A",
+            "C"
+          ],
+          "slug": "broadway-junction-fulton-st-line-a-c",
+          "station": "Broadway Junction"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Broadway Junction ADA",
+      "url": "https://view.info.mta.org/?vawpToken=XJV73W7TLOQE3AJFK22UBK7EGU.120050#section-3"
+    },
+    {
+      "discussionUrl": null,
+      "id": "4bdaa9ca25fc",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=11134#Construction%3A2026-08-18%3A7"
+      ],
+      "publishedAt": "2026-08-18T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Canarsie Line",
+          "services": [
+            "L"
+          ],
+          "slug": "broadway-junction-canarsie-line-l",
+          "station": "Broadway Junction"
+        },
+        {
+          "line": "Fulton St Line",
+          "services": [
+            "A",
+            "C"
+          ],
+          "slug": "broadway-junction-fulton-st-line-a-c",
+          "station": "Broadway Junction"
+        },
+        {
+          "line": "Jamaica Line",
+          "services": [
+            "J"
+          ],
+          "slug": "broadway-junction-jamaica-line-j",
+          "station": "Broadway Junction"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: Broadway Junction",
+      "detail": "Reported accessibility construction at Broadway Junction.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: Broadway Junction: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=11134#Construction%3A2026-08-18%3A7"
+    },
+    {
+      "discussionUrl": null,
+      "id": "1ea16465fbef",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-08-18%3A22"
+      ],
+      "publishedAt": "2026-08-18T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "33-st-rawson-st-flushing-line-7",
+          "station": "33 St-Rawson St"
+        },
+        {
+          "line": "4 Av Line",
+          "services": [
+            "D",
+            "N",
+            "R"
+          ],
+          "slug": "36-st-4-av-line-d-n-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Queens Blvd Line",
+          "services": [
+            "M",
+            "R"
+          ],
+          "slug": "36-st-queens-blvd-line-m-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "46-st-bliss-st-flushing-line-7",
+          "station": "46 St-Bliss St"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "81-st-museum-of-natural-history-8-av-line-b-c",
+          "station": "81 St-Museum of Natural History"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "96-st-8-av-line-b-c",
+          "station": "96 St"
+        },
+        {
+          "line": "Astoria Line",
+          "services": [
+            "N",
+            "W"
+          ],
+          "slug": "broadway-astoria-line-n-w",
+          "station": "Broadway"
+        },
+        {
+          "line": "Crosstown Line",
+          "services": [
+            "G"
+          ],
+          "slug": "classon-av-crosstown-line-g",
+          "station": "Classon Av"
+        },
+        {
+          "line": "Staten Island Railway",
+          "services": [
+            "SIR"
+          ],
+          "slug": "huguenot-staten-island-railway-sir",
+          "station": "Huguenot"
+        },
+        {
+          "line": "New Lots Line",
+          "services": [
+            "3"
+          ],
+          "slug": "new-lots-av-new-lots-line-3",
+          "station": "New Lots Av"
+        },
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1"
+          ],
+          "slug": "van-cortlandt-park-242-st-broadway-7-av-line-1",
+          "station": "Van Cortlandt Park-242 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: Package 5",
+      "detail": "Advanced steel removal and elevator construction at 86 St on the Lexington Av Line.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: Package 5: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-08-18%3A22"
+    },
+    {
+      "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": true,
+          "code": "EL795",
+          "kind": "Elevator",
+          "notes": "Street (SE corner of Kings Highway and McDonald Av) to mezzanine."
+        },
+        {
+          "ada": true,
+          "code": "EL796",
+          "kind": "Elevator",
+          "notes": "Mezzanine to Manhattan-bound platform."
+        },
+        {
+          "ada": true,
+          "code": "EL797",
+          "kind": "Elevator",
+          "notes": "Mezzanine to Coney Island-bound platform."
+        }
+      ],
+      "id": "6d8abab91b6f",
+      "kind": "equipment",
+      "opening": true,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#KINGSHWY-6AV-F%3A2026-08-14%3AEL795%2CEL796%2CEL797"
+      ],
+      "publishedAt": "2026-08-14T12:00:00.000Z",
+      "reason": "already-accessible",
+      "source": "MTA elevator & escalator data",
+      "stations": [
+        {
+          "line": "Culver Line",
+          "services": [
+            "F"
+          ],
+          "slug": "kings-hwy-culver-line-f",
+          "station": "Kings Hwy"
+        }
+      ],
+      "status": "already-accessible",
+      "subject": true,
+      "tier": "official",
+      "title": "3 elevators entered service at Kings Hwy (F)",
+      "url": "https://www.mta.info/elevator-escalator-status#KINGSHWY-6AV-F%3A2026-08-14%3AEL795%2CEL796%2CEL797"
+    },
+    {
+      "discussionUrl": null,
+      "id": "c85b2b029588",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=GYJH6KS52WJEVITLNVTMJG5VBE.120045#section-3"
+      ],
+      "publishedAt": "2026-08-11T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Good Neighbors",
+      "stations": [
+        {
+          "line": "Dyre Av Line",
+          "services": [
+            "5"
+          ],
+          "slug": "morris-park-dyre-av-line-5",
+          "station": "Morris Park"
+        },
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1",
+            "2",
+            "3"
+          ],
+          "slug": "34-st-penn-station-broadway-7-av-line-1-2-3",
+          "station": "34 St-Penn Station"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "A",
+            "C",
+            "E"
+          ],
+          "slug": "34-st-penn-station-8-av-line-a-c-e",
+          "station": "34 St-Penn Station"
+        },
+        {
+          "line": "Pelham Line",
+          "services": [
+            "6"
+          ],
+          "slug": "parkchester-pelham-line-6",
+          "station": "Parkchester"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Penn Station Access",
+      "url": "https://view.info.mta.org/?vawpToken=GYJH6KS52WJEVITLNVTMJG5VBE.120045#section-3"
     },
     {
       "discussionUrl": null,
@@ -1283,6 +4472,7 @@
       ],
       "publishedAt": "2026-08-10T07:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "Mass Transit",
       "stations": [],
       "status": "news",
@@ -1313,6 +4503,185 @@
     },
     {
       "discussionUrl": null,
+      "id": "bec3ce60e13c",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=OF2LL4ZLZ33EHMXO6TCFWT4CPY.120045#section-3"
+      ],
+      "publishedAt": "2026-08-04T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Moving and Grooving",
+      "stations": [
+        {
+          "line": "Crosstown Line,Fulton St Line",
+          "services": [
+            "A",
+            "C",
+            "G"
+          ],
+          "slug": "hoyt-schermerhorn-sts-crosstown-line-fulton-st-line-a-c-g",
+          "station": "Hoyt-Schermerhorn Sts"
+        },
+        {
+          "line": "Crosstown Line",
+          "services": [
+            "G"
+          ],
+          "slug": "classon-av-crosstown-line-g",
+          "station": "Classon Av"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Classon Av ADA",
+      "url": "https://view.info.mta.org/?vawpToken=OF2LL4ZLZ33EHMXO6TCFWT4CPY.120045#section-3"
+    },
+    {
+      "discussionUrl": null,
+      "id": "423a6f057b4f",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=OF2LL4ZLZ33EHMXO6TCFWT4CPY.120045#section-4"
+      ],
+      "publishedAt": "2026-08-04T15:00:00.000Z",
+      "reason": "no-station",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Moving and Grooving",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "New accessibility projects",
+      "url": "https://view.info.mta.org/?vawpToken=OF2LL4ZLZ33EHMXO6TCFWT4CPY.120045#section-4"
+    },
+    {
+      "discussionUrl": null,
+      "id": "4697b320acdd",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-08-04%3A21"
+      ],
+      "publishedAt": "2026-08-04T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "33-st-rawson-st-flushing-line-7",
+          "station": "33 St-Rawson St"
+        },
+        {
+          "line": "4 Av Line",
+          "services": [
+            "D",
+            "N",
+            "R"
+          ],
+          "slug": "36-st-4-av-line-d-n-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Queens Blvd Line",
+          "services": [
+            "M",
+            "R"
+          ],
+          "slug": "36-st-queens-blvd-line-m-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "46-st-bliss-st-flushing-line-7",
+          "station": "46 St-Bliss St"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "81-st-museum-of-natural-history-8-av-line-b-c",
+          "station": "81 St-Museum of Natural History"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "96-st-8-av-line-b-c",
+          "station": "96 St"
+        },
+        {
+          "line": "Astoria Line",
+          "services": [
+            "N",
+            "W"
+          ],
+          "slug": "broadway-astoria-line-n-w",
+          "station": "Broadway"
+        },
+        {
+          "line": "Crosstown Line",
+          "services": [
+            "G"
+          ],
+          "slug": "classon-av-crosstown-line-g",
+          "station": "Classon Av"
+        },
+        {
+          "line": "Staten Island Railway",
+          "services": [
+            "SIR"
+          ],
+          "slug": "huguenot-staten-island-railway-sir",
+          "station": "Huguenot"
+        },
+        {
+          "line": "New Lots Line",
+          "services": [
+            "3"
+          ],
+          "slug": "new-lots-av-new-lots-line-3",
+          "station": "New Lots Av"
+        },
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1"
+          ],
+          "slug": "van-cortlandt-park-242-st-broadway-7-av-line-1",
+          "station": "Van Cortlandt Park-242 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: Package 5",
+      "detail": "Advanced accessibility work at Classon Av.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: Package 5: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-08-04%3A21"
+    },
+    {
+      "discussionUrl": null,
       "id": "235f9755ab32",
       "kind": "news",
       "opening": false,
@@ -1323,6 +4692,7 @@
       ],
       "publishedAt": "2026-08-03T07:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "New York Daily News",
       "stations": [],
       "status": "news",
@@ -1363,6 +4733,7 @@
       ],
       "publishedAt": "2026-07-30T07:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "New York Daily News",
       "stations": [],
       "status": "news",
@@ -1423,6 +4794,7 @@
       ],
       "publishedAt": "2026-07-29T07:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "The City Reporter",
       "stations": [],
       "status": "news",
@@ -1463,6 +4835,7 @@
       ],
       "publishedAt": "2026-07-29T07:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "Newsday",
       "stations": [],
       "status": "news",
@@ -1470,6 +4843,70 @@
       "tier": "unverified",
       "title": "Renovations planned to make 2 LIRR stations in Nassau fully accessible",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2VULWhkTHk0R2todVIybzFVQU1kcjhUMFc1NzdwMjYwZk1qYl81NzBVcEwtc1EybU5oeWZUQ2tzU0laV3BESU1TdDF2M3Y3blRKNldfZlhzU0tDajI1MmVVOXhacDY5U3dZRWpGOE5pelJaMmhpZldudkJXeG9HRWkxaEg4OWJvNDI4MVUtWEhZUQ?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "id": "bfda40cc60ed",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?vawpToken=TI5CJI3ZVF4EZEAHDD3SSHYVHM.120046#section-3"
+      ],
+      "publishedAt": "2026-07-28T15:00:00.000Z",
+      "reason": "already-accessible",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, Diamond Crossovers Are Forever",
+      "stations": [
+        {
+          "line": "Eastern Pkwy Line",
+          "services": [
+            "4",
+            "5"
+          ],
+          "slug": "borough-hall-court-st-eastern-pkwy-line-4-5",
+          "station": "Borough Hall/Court St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "Borough Hall ADA",
+      "url": "https://view.info.mta.org/?vawpToken=TI5CJI3ZVF4EZEAHDD3SSHYVHM.120046#section-3"
+    },
+    {
+      "discussionUrl": null,
+      "id": "708115161115",
+      "kind": "capital",
+      "opening": true,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=11097#Construction%3A2026-07-28%3A6"
+      ],
+      "publishedAt": "2026-07-28T12:00:00.000Z",
+      "reason": "already-accessible",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Eastern Pkwy Line",
+          "services": [
+            "4",
+            "5"
+          ],
+          "slug": "borough-hall-court-st-eastern-pkwy-line-4-5",
+          "station": "Borough Hall/Court St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements and Renewal: Borough Hall",
+      "detail": "Celebrated completion of Borough Hall accessibility and station renewal.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements and Renewal: Borough Hall: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=11097#Construction%3A2026-07-28%3A6"
     },
     {
       "discussionUrl": null,
@@ -1503,6 +4940,7 @@
       ],
       "publishedAt": "2026-07-24T07:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "Railway Supply",
       "stations": [],
       "status": "news",
@@ -1513,26 +4951,93 @@
     },
     {
       "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": true,
+          "code": "EL322",
+          "kind": "Elevator",
+          "notes": "Utica Ave & Eastern Pkwy to mezzanine for service in both directions"
+        },
+        {
+          "ada": true,
+          "code": "EL323",
+          "kind": "Elevator",
+          "notes": "mezzanine (eastern entrance near Utica Ave) to platforms for service in both directions"
+        }
+      ],
+      "id": "1d24211be94d",
+      "kind": "equipment",
+      "opening": true,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#CROWNHTS-UTICAAV-EPK-3%2F4%3A2026-07-23%3AEL322%2CEL323"
+      ],
+      "publishedAt": "2026-07-23T12:00:00.000Z",
+      "reason": "already-accessible",
+      "source": "MTA elevator & escalator data",
+      "stations": [
+        {
+          "line": "Eastern Pkwy Line",
+          "services": [
+            "3",
+            "4"
+          ],
+          "slug": "crown-heights-utica-av-eastern-pkwy-line-3-4",
+          "station": "Crown Heights-Utica Av"
+        }
+      ],
+      "status": "already-accessible",
+      "subject": true,
+      "tier": "official",
+      "title": "2 elevators entered service at Crown Heights-Utica Av (3/4)",
+      "url": "https://www.mta.info/elevator-escalator-status#CROWNHTS-UTICAAV-EPK-3%2F4%3A2026-07-23%3AEL322%2CEL323"
+    },
+    {
+      "discussionUrl": null,
+      "glimpse": "found",
+      "glimpsedAt": "2026-12-19T22:22:47.718Z",
       "id": "ea3907da8d2b",
       "kind": "news",
       "opening": true,
       "tentative": false,
       "partial": false,
       "proofUrls": [
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMlU3eXpsRjBWdEgzUk55S2E0TWNPVlBEV0FIaTUxOUhscmR5TXRYbFpyMVB5Vks3WlVvY2RiS21aRDZmSXlFUm1lZUF0M1NKOFZ0WUJyVmRUNFcxUWR3NG9nZlNNTllVNjd2ZHh5ZVgxSVE3SEl6cDRMaEUwN1Zjc1czY0sybHJrVmxzZQ?oc=5"
+        "https://www.6sqft.com/brooklyns-oldest-underground-subway-station-is-now-accessible/"
       ],
       "publishedAt": "2026-07-23T07:00:00.000Z",
-      "reason": "no-station",
+      "reason": "already-accessible",
+      "stationsFromArticle": true,
       "source": "6sqft",
-      "stations": [],
-      "status": "needs-review",
+      "stations": [
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "2",
+            "3"
+          ],
+          "slug": "borough-hall-court-st-broadway-7-av-line-2-3",
+          "station": "Borough Hall/Court St"
+        },
+        {
+          "line": "Eastern Pkwy Line",
+          "services": [
+            "4",
+            "5"
+          ],
+          "slug": "borough-hall-court-st-eastern-pkwy-line-4-5",
+          "station": "Borough Hall/Court St"
+        }
+      ],
+      "status": "already-accessible",
       "subject": true,
       "tier": "news",
       "title": "Brooklyn’s oldest underground subway station is now accessible",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMlU3eXpsRjBWdEgzUk55S2E0TWNPVlBEV0FIaTUxOUhscmR5TXRYbFpyMVB5Vks3WlVvY2RiS21aRDZmSXlFUm1lZUF0M1NKOFZ0WUJyVmRUNFcxUWR3NG9nZlNNTllVNjd2ZHh5ZVgxSVE3SEl6cDRMaEUwN1Zjc1czY0sybHJrVmxzZQ?oc=5"
+      "url": "https://www.6sqft.com/brooklyns-oldest-underground-subway-station-is-now-accessible/"
     },
     {
       "discussionUrl": null,
+      "glimpse": "unavailable",
+      "glimpsedAt": "2026-12-19T22:22:47.718Z",
       "id": "469e772d5531",
       "kind": "news",
       "opening": true,
@@ -1543,6 +5048,7 @@
       ],
       "publishedAt": "2026-07-23T07:00:00.000Z",
       "reason": "no-station",
+      "stationsFromArticle": false,
       "source": "BKReader",
       "stations": [],
       "status": "needs-review",
@@ -1563,6 +5069,7 @@
       ],
       "publishedAt": "2026-07-23T07:00:00.000Z",
       "reason": "not-opening",
+      "stationsFromArticle": false,
       "source": "amNewYork",
       "stations": [],
       "status": "news",
@@ -1610,6 +5117,73 @@
       "tier": "news",
       "title": "Exclusive: Brooklyn’s Borough Hall subway station is now fully ADA accessible",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORU41MU1KdC1OQ2lzMnEwdG1adG1IcWlVbEQ5em1VdG16RmN3UzV4QkkzenM5Wl9KUmRsVzFlVlBzX0RaeXNMN1VGWnk3VjE4MENfamZFSFZIRU0yNkg0ZXNaR1lIdktQeDlaQmVpUTdxOTlnaDNqYzZMM0RRZ3lISDVLdjh3ZUNKQ3lPN2dhOG16eWk3OXNnVFVVeTdweXJm?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "id": "8d5590054ca4",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=12750#Construction%3A2026-07-21%3A6"
+      ],
+      "publishedAt": "2026-07-21T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Culver Line",
+          "services": [
+            "F"
+          ],
+          "slug": "av-i-culver-line-f",
+          "station": "Av I"
+        },
+        {
+          "line": "Jerome Av Line",
+          "services": [
+            "4"
+          ],
+          "slug": "burnside-av-jerome-av-line-4",
+          "station": "Burnside Av"
+        },
+        {
+          "line": "Pelham Line",
+          "services": [
+            "6"
+          ],
+          "slug": "middletown-rd-pelham-line-6",
+          "station": "Middletown Rd"
+        },
+        {
+          "line": "Jamaica Line",
+          "services": [
+            "J",
+            "M",
+            "Z"
+          ],
+          "slug": "myrtle-av-jamaica-line-j-m-z",
+          "station": "Myrtle Av"
+        },
+        {
+          "line": "Jamaica Line",
+          "services": [
+            "J",
+            "Z"
+          ],
+          "slug": "norwood-av-jamaica-line-j-z",
+          "station": "Norwood Av"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: Package 6",
+      "detail": "Advanced accessibility construction at Myrtle Av.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: Package 6: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=12750#Construction%3A2026-07-21%3A6"
     },
     {
       "discussionUrl": null,
@@ -1750,6 +5324,1459 @@
       "tier": "news",
       "title": "NYC subway stations to get elevators and be ADA accessible",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWFIa05qOVd1ZVRMbGZINjJPYkZOMk8wNU9TZE42dExDV19jMFZMUlVIa3hOZnRJMzg1U3VWWWhKdEJJUl90U0dqQzJTdTl0emtHTHh2c2pYcF9mMjJWUndvZ3hOS2dXQkRtU3Q3R2VtRElNSDM0dUxpQVpjRV9sZ0RQcDVuMGY5My1ycmRoa0xBZlJK0gGaAUFVX3lxTE9PNG44bjZhU2E1RWRSTF9RczdseldOSTNSM0NYc05fTGZOWDhfRWxqcnl3UEs2T05ET3FlNEVYRkFIVFpGYW5GeWdBQ2M3aVlVSkppU0xyalVYVTVIRXJQZG5tZzJzMXcwdEw4WkJiX1pucF9sZFlyTXE4WjZNbUI4NXFhZ2RnTU9zSE1CVTlqUzBUVktBLTF5Unc?oc=5"
+    },
+    {
+      "discussionUrl": null,
+      "id": "ad81823a1ad6",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-06-30%3A20"
+      ],
+      "publishedAt": "2026-06-30T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "33-st-rawson-st-flushing-line-7",
+          "station": "33 St-Rawson St"
+        },
+        {
+          "line": "4 Av Line",
+          "services": [
+            "D",
+            "N",
+            "R"
+          ],
+          "slug": "36-st-4-av-line-d-n-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Queens Blvd Line",
+          "services": [
+            "M",
+            "R"
+          ],
+          "slug": "36-st-queens-blvd-line-m-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "46-st-bliss-st-flushing-line-7",
+          "station": "46 St-Bliss St"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "81-st-museum-of-natural-history-8-av-line-b-c",
+          "station": "81 St-Museum of Natural History"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "96-st-8-av-line-b-c",
+          "station": "96 St"
+        },
+        {
+          "line": "Astoria Line",
+          "services": [
+            "N",
+            "W"
+          ],
+          "slug": "broadway-astoria-line-n-w",
+          "station": "Broadway"
+        },
+        {
+          "line": "Crosstown Line",
+          "services": [
+            "G"
+          ],
+          "slug": "classon-av-crosstown-line-g",
+          "station": "Classon Av"
+        },
+        {
+          "line": "Staten Island Railway",
+          "services": [
+            "SIR"
+          ],
+          "slug": "huguenot-staten-island-railway-sir",
+          "station": "Huguenot"
+        },
+        {
+          "line": "New Lots Line",
+          "services": [
+            "3"
+          ],
+          "slug": "new-lots-av-new-lots-line-3",
+          "station": "New Lots Av"
+        },
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1"
+          ],
+          "slug": "van-cortlandt-park-242-st-broadway-7-av-line-1",
+          "station": "Van Cortlandt Park-242 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: Package 5",
+      "detail": "Reported accessibility construction at 86 St.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: Package 5: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-06-30%3A20"
+    },
+    {
+      "discussionUrl": null,
+      "id": "1eb2974e68c1",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=11134#Construction%3A2026-06-23%3A6"
+      ],
+      "publishedAt": "2026-06-23T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Canarsie Line",
+          "services": [
+            "L"
+          ],
+          "slug": "broadway-junction-canarsie-line-l",
+          "station": "Broadway Junction"
+        },
+        {
+          "line": "Fulton St Line",
+          "services": [
+            "A",
+            "C"
+          ],
+          "slug": "broadway-junction-fulton-st-line-a-c",
+          "station": "Broadway Junction"
+        },
+        {
+          "line": "Jamaica Line",
+          "services": [
+            "J"
+          ],
+          "slug": "broadway-junction-jamaica-line-j",
+          "station": "Broadway Junction"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: Broadway Junction",
+      "detail": "Reported progress on Broadway Junction accessibility.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: Broadway Junction: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=11134#Construction%3A2026-06-23%3A6"
+    },
+    {
+      "discussionUrl": null,
+      "id": "3053dab0d428",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=12750#Construction%3A2026-06-23%3A5"
+      ],
+      "publishedAt": "2026-06-23T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Culver Line",
+          "services": [
+            "F"
+          ],
+          "slug": "av-i-culver-line-f",
+          "station": "Av I"
+        },
+        {
+          "line": "Jerome Av Line",
+          "services": [
+            "4"
+          ],
+          "slug": "burnside-av-jerome-av-line-4",
+          "station": "Burnside Av"
+        },
+        {
+          "line": "Pelham Line",
+          "services": [
+            "6"
+          ],
+          "slug": "middletown-rd-pelham-line-6",
+          "station": "Middletown Rd"
+        },
+        {
+          "line": "Jamaica Line",
+          "services": [
+            "J",
+            "M",
+            "Z"
+          ],
+          "slug": "myrtle-av-jamaica-line-j-m-z",
+          "station": "Myrtle Av"
+        },
+        {
+          "line": "Jamaica Line",
+          "services": [
+            "J",
+            "Z"
+          ],
+          "slug": "norwood-av-jamaica-line-j-z",
+          "station": "Norwood Av"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: Package 6",
+      "detail": "Advanced accessibility construction at Middletown Rd.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: Package 6: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=12750#Construction%3A2026-06-23%3A5"
+    },
+    {
+      "discussionUrl": null,
+      "id": "a0d9a1fafda9",
+      "kind": "capital",
+      "opening": true,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=12420#Construction%3A2026-06-16%3A18"
+      ],
+      "publishedAt": "2026-06-16T12:00:00.000Z",
+      "reason": "already-accessible",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Fulton St Line",
+          "services": [
+            "A"
+          ],
+          "slug": "rockaway-blvd-fulton-st-line-a",
+          "station": "Rockaway Blvd"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: Package 3",
+      "detail": "Opened the newly accessible Rockaway Blvd station.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: Package 3: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=12420#Construction%3A2026-06-16%3A18"
+    },
+    {
+      "discussionUrl": null,
+      "id": "0f86f53777f7",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=12411#Construction%3A2026-06-01%3A9"
+      ],
+      "publishedAt": "2026-06-01T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "4 Av Line",
+          "services": [
+            "R"
+          ],
+          "slug": "bay-ridge-95-st-4-av-line-r",
+          "station": "Bay Ridge-95 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: Package 4",
+      "detail": "Schedule updated to reflect current workplan; change due to continued utility relocation coordination.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: Package 4: Schedule Adjustment",
+      "url": "https://capitaldashboard.mta.info/?projectId=12411#Construction%3A2026-06-01%3A9"
+    },
+    {
+      "discussionUrl": null,
+      "id": "f119872a6a08",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=T8040718#Construction%3A2026-06-01%3A1"
+      ],
+      "publishedAt": "2026-06-01T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Pelham Line",
+          "services": [
+            "6"
+          ],
+          "slug": "parkchester-pelham-line-6",
+          "station": "Parkchester"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "Replace 1 Escalator At Parkchester On The Pelham Line",
+      "tier": "official",
+      "title": "Replace 1 Escalator At Parkchester On The Pelham Line: Construction complete",
+      "url": "https://capitaldashboard.mta.info/?projectId=T8040718#Construction%3A2026-06-01%3A1"
+    },
+    {
+      "discussionUrl": null,
+      "id": "3cefe11a916c",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-05-26%3A19"
+      ],
+      "publishedAt": "2026-05-26T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "33-st-rawson-st-flushing-line-7",
+          "station": "33 St-Rawson St"
+        },
+        {
+          "line": "4 Av Line",
+          "services": [
+            "D",
+            "N",
+            "R"
+          ],
+          "slug": "36-st-4-av-line-d-n-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Queens Blvd Line",
+          "services": [
+            "M",
+            "R"
+          ],
+          "slug": "36-st-queens-blvd-line-m-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "46-st-bliss-st-flushing-line-7",
+          "station": "46 St-Bliss St"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "81-st-museum-of-natural-history-8-av-line-b-c",
+          "station": "81 St-Museum of Natural History"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "96-st-8-av-line-b-c",
+          "station": "96 St"
+        },
+        {
+          "line": "Astoria Line",
+          "services": [
+            "N",
+            "W"
+          ],
+          "slug": "broadway-astoria-line-n-w",
+          "station": "Broadway"
+        },
+        {
+          "line": "Crosstown Line",
+          "services": [
+            "G"
+          ],
+          "slug": "classon-av-crosstown-line-g",
+          "station": "Classon Av"
+        },
+        {
+          "line": "Staten Island Railway",
+          "services": [
+            "SIR"
+          ],
+          "slug": "huguenot-staten-island-railway-sir",
+          "station": "Huguenot"
+        },
+        {
+          "line": "New Lots Line",
+          "services": [
+            "3"
+          ],
+          "slug": "new-lots-av-new-lots-line-3",
+          "station": "New Lots Av"
+        },
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1"
+          ],
+          "slug": "van-cortlandt-park-242-st-broadway-7-av-line-1",
+          "station": "Van Cortlandt Park-242 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: Package 5",
+      "detail": "Shifted temporary platforms at 33 St–Rawson St and 46 St–Bliss St.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: Package 5: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-05-26%3A19"
+    },
+    {
+      "discussionUrl": null,
+      "id": "920b88aa29cd",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-05-19%3A18"
+      ],
+      "publishedAt": "2026-05-19T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "33-st-rawson-st-flushing-line-7",
+          "station": "33 St-Rawson St"
+        },
+        {
+          "line": "4 Av Line",
+          "services": [
+            "D",
+            "N",
+            "R"
+          ],
+          "slug": "36-st-4-av-line-d-n-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Queens Blvd Line",
+          "services": [
+            "M",
+            "R"
+          ],
+          "slug": "36-st-queens-blvd-line-m-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "46-st-bliss-st-flushing-line-7",
+          "station": "46 St-Bliss St"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "81-st-museum-of-natural-history-8-av-line-b-c",
+          "station": "81 St-Museum of Natural History"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "96-st-8-av-line-b-c",
+          "station": "96 St"
+        },
+        {
+          "line": "Astoria Line",
+          "services": [
+            "N",
+            "W"
+          ],
+          "slug": "broadway-astoria-line-n-w",
+          "station": "Broadway"
+        },
+        {
+          "line": "Crosstown Line",
+          "services": [
+            "G"
+          ],
+          "slug": "classon-av-crosstown-line-g",
+          "station": "Classon Av"
+        },
+        {
+          "line": "Staten Island Railway",
+          "services": [
+            "SIR"
+          ],
+          "slug": "huguenot-staten-island-railway-sir",
+          "station": "Huguenot"
+        },
+        {
+          "line": "New Lots Line",
+          "services": [
+            "3"
+          ],
+          "slug": "new-lots-av-new-lots-line-3",
+          "station": "New Lots Av"
+        },
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1"
+          ],
+          "slug": "van-cortlandt-park-242-st-broadway-7-av-line-1",
+          "station": "Van Cortlandt Park-242 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: Package 5",
+      "detail": "Advanced Manhattan-bound platforms at 33 St–Rawson St and 46 St–Bliss St. Advanced construction of an accessible path at Court Sq–23 St.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: Package 5: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-05-19%3A18"
+    },
+    {
+      "discussionUrl": null,
+      "id": "005219bfa794",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-05-12%3A17"
+      ],
+      "publishedAt": "2026-05-12T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "33-st-rawson-st-flushing-line-7",
+          "station": "33 St-Rawson St"
+        },
+        {
+          "line": "4 Av Line",
+          "services": [
+            "D",
+            "N",
+            "R"
+          ],
+          "slug": "36-st-4-av-line-d-n-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Queens Blvd Line",
+          "services": [
+            "M",
+            "R"
+          ],
+          "slug": "36-st-queens-blvd-line-m-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "46-st-bliss-st-flushing-line-7",
+          "station": "46 St-Bliss St"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "81-st-museum-of-natural-history-8-av-line-b-c",
+          "station": "81 St-Museum of Natural History"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "96-st-8-av-line-b-c",
+          "station": "96 St"
+        },
+        {
+          "line": "Astoria Line",
+          "services": [
+            "N",
+            "W"
+          ],
+          "slug": "broadway-astoria-line-n-w",
+          "station": "Broadway"
+        },
+        {
+          "line": "Crosstown Line",
+          "services": [
+            "G"
+          ],
+          "slug": "classon-av-crosstown-line-g",
+          "station": "Classon Av"
+        },
+        {
+          "line": "Staten Island Railway",
+          "services": [
+            "SIR"
+          ],
+          "slug": "huguenot-staten-island-railway-sir",
+          "station": "Huguenot"
+        },
+        {
+          "line": "New Lots Line",
+          "services": [
+            "3"
+          ],
+          "slug": "new-lots-av-new-lots-line-3",
+          "station": "New Lots Av"
+        },
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1"
+          ],
+          "slug": "van-cortlandt-park-242-st-broadway-7-av-line-1",
+          "station": "Van Cortlandt Park-242 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: Package 5",
+      "detail": "Removed temporary platforms and advanced accessibility at 33 St–Rawson St and 46 St–Bliss St.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: Package 5: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-05-12%3A17"
+    },
+    {
+      "discussionUrl": null,
+      "id": "cc5892e29200",
+      "kind": "capital",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-05-05%3A16"
+      ],
+      "publishedAt": "2026-05-05T12:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "MTA Capital Program Dashboard",
+      "stations": [
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "33-st-rawson-st-flushing-line-7",
+          "station": "33 St-Rawson St"
+        },
+        {
+          "line": "4 Av Line",
+          "services": [
+            "D",
+            "N",
+            "R"
+          ],
+          "slug": "36-st-4-av-line-d-n-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Queens Blvd Line",
+          "services": [
+            "M",
+            "R"
+          ],
+          "slug": "36-st-queens-blvd-line-m-r",
+          "station": "36 St"
+        },
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "46-st-bliss-st-flushing-line-7",
+          "station": "46 St-Bliss St"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "81-st-museum-of-natural-history-8-av-line-b-c",
+          "station": "81 St-Museum of Natural History"
+        },
+        {
+          "line": "8 Av Line",
+          "services": [
+            "B",
+            "C"
+          ],
+          "slug": "96-st-8-av-line-b-c",
+          "station": "96 St"
+        },
+        {
+          "line": "Astoria Line",
+          "services": [
+            "N",
+            "W"
+          ],
+          "slug": "broadway-astoria-line-n-w",
+          "station": "Broadway"
+        },
+        {
+          "line": "Crosstown Line",
+          "services": [
+            "G"
+          ],
+          "slug": "classon-av-crosstown-line-g",
+          "station": "Classon Av"
+        },
+        {
+          "line": "Staten Island Railway",
+          "services": [
+            "SIR"
+          ],
+          "slug": "huguenot-staten-island-railway-sir",
+          "station": "Huguenot"
+        },
+        {
+          "line": "New Lots Line",
+          "services": [
+            "3"
+          ],
+          "slug": "new-lots-av-new-lots-line-3",
+          "station": "New Lots Av"
+        },
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1"
+          ],
+          "slug": "van-cortlandt-park-242-st-broadway-7-av-line-1",
+          "station": "Van Cortlandt Park-242 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "projectTitle": "NYCT ADA Station Improvements: Package 5",
+      "detail": "Reported accessibility progress at Harlem–148 St.",
+      "tier": "official",
+      "title": "NYCT ADA Station Improvements: Package 5: Progress Update",
+      "url": "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-05-05%3A16"
+    }
+  ],
+  "capitalSnapshot": {
+    "modern:12648": {
+      "estimatedCompletionDate": "2025-12-31",
+      "phase": "Complete",
+      "title": "LIRR ADA Station Improvements: Package 1"
+    },
+    "modern:12040": {
+      "estimatedCompletionDate": "2027-05-23",
+      "phase": "Construction",
+      "title": "MNR ADA Station Improvements: Woodlawn, Botanic Garden, Williams Bridge"
+    },
+    "modern:11097": {
+      "estimatedCompletionDate": "2026-10-30",
+      "phase": "Construction",
+      "title": "NYCT ADA Station Improvements and Renewal: Borough Hall"
+    },
+    "modern:13479": {
+      "estimatedCompletionDate": "2028-11-30",
+      "phase": "Construction",
+      "title": "NYCT ADA Station Improvements: 42 St - Bryant Park Complex"
+    },
+    "modern:8356": {
+      "estimatedCompletionDate": "2026-11-30",
+      "phase": "Construction",
+      "title": "NYCT ADA Station Improvements: 149 St Complex & Tremont Av"
+    },
+    "modern:11134": {
+      "estimatedCompletionDate": "2027-09-07",
+      "phase": "Construction",
+      "title": "NYCT ADA Station Improvements: Broadway Junction"
+    },
+    "modern:12420": {
+      "estimatedCompletionDate": "2027-01-26",
+      "phase": "Construction",
+      "title": "NYCT ADA Station Improvements: Package 3"
+    },
+    "modern:12411": {
+      "estimatedCompletionDate": "2026-10-08",
+      "phase": "Construction",
+      "title": "NYCT ADA Station Improvements: Package 4"
+    },
+    "modern:12630": {
+      "estimatedCompletionDate": "2027-12-31",
+      "phase": "Construction",
+      "title": "NYCT ADA Station Improvements: Package 5"
+    },
+    "modern:12750": {
+      "estimatedCompletionDate": "2028-10-11",
+      "phase": "Construction",
+      "title": "NYCT ADA Station Improvements: Package 6"
+    },
+    "modern:12753": {
+      "estimatedCompletionDate": "2028-12-30",
+      "phase": "Construction",
+      "title": "NYCT ADA Station Improvements: Package 9"
+    },
+    "modern:12197": {
+      "estimatedCompletionDate": "2024-04-30",
+      "phase": "Complete",
+      "title": "NYCT ADA: Package 1"
+    },
+    "modern:12338": {
+      "estimatedCompletionDate": "2024-12-31",
+      "phase": "Complete",
+      "title": "NYCT ADA: Package 2"
+    },
+    "modern:12751": {
+      "estimatedCompletionDate": "2028-08-03",
+      "phase": "Construction",
+      "title": "NYCT ADA: Package 7"
+    },
+    "legacy:T6041318": {
+      "estimatedCompletionDate": "2019-11-01",
+      "phase": "Complete",
+      "title": "Ada Accessibility At 8th Avenue Station On The Sea Beach Line"
+    },
+    "legacy:T6041323": {
+      "estimatedCompletionDate": "2024-12-01",
+      "phase": "Complete",
+      "title": "Ada Accessibility At 8th Avenue Station On The Sea Beach Line (Southbound)"
+    },
+    "legacy:T8041370": {
+      "estimatedCompletionDate": "2022-05-01",
+      "phase": "Complete",
+      "title": "Ada Emergency Elevator Two-Way Communication System"
+    },
+    "legacy:T90413RR": {
+      "estimatedCompletionDate": null,
+      "phase": "Planning",
+      "title": "Ada Station Investments"
+    },
+    "legacy:T7041416": {
+      "estimatedCompletionDate": "2020-09-01",
+      "phase": "Complete",
+      "title": "Circulation Improvements At Union Square On The Canarsie Line"
+    },
+    "legacy:T9100403": {
+      "estimatedCompletionDate": null,
+      "phase": "Planning",
+      "title": "Department Of Subways Facility Elevators: Various Locations"
+    },
+    "legacy:T7120408": {
+      "estimatedCompletionDate": "2020-11-01",
+      "phase": "Complete",
+      "title": "Elevator Upgrade At 5 Depots"
+    },
+    "legacy:T8040706": {
+      "estimatedCompletionDate": null,
+      "phase": "Design",
+      "title": "Elevators Design"
+    },
+    "legacy:T9040738": {
+      "estimatedCompletionDate": null,
+      "phase": "Design",
+      "title": "Elevators Design"
+    },
+    "legacy:T8040705": {
+      "estimatedCompletionDate": null,
+      "phase": "Design",
+      "title": "Escalators Design"
+    },
+    "legacy:T9040737": {
+      "estimatedCompletionDate": null,
+      "phase": "Design",
+      "title": "Escalators Design"
+    },
+    "legacy:T7160730": {
+      "estimatedCompletionDate": "2020-04-01",
+      "phase": "Complete",
+      "title": "Expansion Of Elevator & Escalator Training Facility - Design Only"
+    },
+    "legacy:T8160702": {
+      "estimatedCompletionDate": null,
+      "phase": "Superseded",
+      "title": "Facility Elevator Replacement: Various Locations"
+    },
+    "legacy:T8160718": {
+      "estimatedCompletionDate": "2027-06-01",
+      "phase": "Construction",
+      "title": "Facility Elevators"
+    },
+    "legacy:T7040710": {
+      "estimatedCompletionDate": "2021-03-01",
+      "phase": "Complete",
+      "title": "Jay Street Escalator Realignment"
+    },
+    "legacy:T7080617": {
+      "estimatedCompletionDate": "2021-12-01",
+      "phase": "Complete",
+      "title": "Liftnet Transition To Ethernet"
+    },
+    "legacy:T6080654": {
+      "estimatedCompletionDate": null,
+      "phase": "Superseded",
+      "title": "Liftnet Transition To Ethernet - Design Only"
+    },
+    "legacy:T8080615": {
+      "estimatedCompletionDate": "2024-09-01",
+      "phase": "Complete",
+      "title": "Liftnet Transition To Ethernet, Phase 2 - Package 1"
+    },
+    "legacy:T8080616": {
+      "estimatedCompletionDate": "2025-08-01",
+      "phase": "Complete",
+      "title": "Liftnet Transition To Ethernet, Phase 2 - Package 2"
+    },
+    "legacy:T6160717": {
+      "estimatedCompletionDate": "2022-10-01",
+      "phase": "Complete",
+      "title": "Livingston Plaza Repairs"
+    },
+    "legacy:T8120402": {
+      "estimatedCompletionDate": null,
+      "phase": "Planning",
+      "title": "Miscellaneous Depot Investments"
+    },
+    "legacy:T6120307": {
+      "estimatedCompletionDate": "2014-11-01",
+      "phase": "Complete",
+      "title": "New Elevator At The Medical Assessment Center At Queens Village Bus Depot (Sbmp)"
+    },
+    "legacy:T7041350": {
+      "estimatedCompletionDate": "2023-03-01",
+      "phase": "Complete",
+      "title": "Penn Station Ny-33rd Corridor (Phase 2: Additional Elevator At 34 St On The Broadway-7 Av Line"
+    },
+    "legacy:T8040707": {
+      "estimatedCompletionDate": "2023-03-01",
+      "phase": "Complete",
+      "title": "Penn Station Ny-33rd Corridor (Phase 2: Replace 3 Hydraulic Elevators At 34 St On The Broadway-7 Avenue Line)"
+    },
+    "legacy:T8041292": {
+      "estimatedCompletionDate": "2024-12-01",
+      "phase": "Complete",
+      "title": "Platform Gap Retrofit At Spring Street On The 8 Avenue Line (Southbound)"
+    },
+    "legacy:T8040710": {
+      "estimatedCompletionDate": "2023-11-01",
+      "phase": "Complete",
+      "title": "Pslan At Various Elevator And Escalator Locations"
+    },
+    "legacy:T6041212": {
+      "estimatedCompletionDate": "2016-08-01",
+      "phase": "Complete",
+      "title": "Rehabilitation Of Smith-9th Station On The Culver Line"
+    },
+    "legacy:T7040716": {
+      "estimatedCompletionDate": "2022-08-01",
+      "phase": "Complete",
+      "title": "Replace 1 Elevator At Lexington Av-53 St Station On The Queens Boulevard Line - Design Only"
+    },
+    "legacy:T8040718": {
+      "estimatedCompletionDate": "2026-06-01",
+      "phase": "Construction",
+      "title": "Replace 1 Escalator At Parkchester On The Pelham Line"
+    },
+    "legacy:T6040712": {
+      "estimatedCompletionDate": "2020-09-01",
+      "phase": "Complete",
+      "title": "Replace 1 Hydraulic Elevator At Grand Central Terminal"
+    },
+    "legacy:T8040704": {
+      "estimatedCompletionDate": null,
+      "phase": "Planning",
+      "title": "Replace 2 Escalators"
+    },
+    "legacy:T7040706": {
+      "estimatedCompletionDate": "2020-09-01",
+      "phase": "Complete",
+      "title": "Replace 2 Escalators And 2 Stairs At Grand Central Station"
+    },
+    "legacy:T6040707": {
+      "estimatedCompletionDate": "2018-01-01",
+      "phase": "Complete",
+      "title": "Replace 2 Escalators And 2 Stairs At Grand Central Station - Design Only"
+    },
+    "legacy:T7040708": {
+      "estimatedCompletionDate": "2023-07-01",
+      "phase": "Complete",
+      "title": "Replace 2 Escalators At Pelham Parkway On The White Plains Road Line"
+    },
+    "legacy:T6040703": {
+      "estimatedCompletionDate": "2015-05-01",
+      "phase": "Complete",
+      "title": "Replace 2 Escalators At Roosevelt Av On The Queens Blvd Line"
+    },
+    "legacy:T7040705": {
+      "estimatedCompletionDate": "2021-06-01",
+      "phase": "Complete",
+      "title": "Replace 2 Hydraulic Elevators At Borough Hall On The Clark Street Line"
+    },
+    "legacy:T7040711": {
+      "estimatedCompletionDate": "2021-06-01",
+      "phase": "Complete",
+      "title": "Replace 2 Hydraulic Elevators At Franklin Avenue On The Franklin Avenue Shuttle"
+    },
+    "legacy:T6040706": {
+      "estimatedCompletionDate": "2022-09-01",
+      "phase": "Complete",
+      "title": "Replace 2 Hydraulic Elevators At Grand Central Terminal"
+    },
+    "legacy:T7040717": {
+      "estimatedCompletionDate": null,
+      "phase": "Complete",
+      "title": "Replace 3 Escalators At 2 Stations - Design Only"
+    },
+    "legacy:T8040714": {
+      "estimatedCompletionDate": "2027-09-01",
+      "phase": "Construction",
+      "title": "Replace 3 Escalators At Broadway Junction On The Fulton Line"
+    },
+    "legacy:T7040712": {
+      "estimatedCompletionDate": "2021-09-01",
+      "phase": "Complete",
+      "title": "Replace 3 Escalators At Main Street On The Flushing Line"
+    },
+    "legacy:T6040701": {
+      "estimatedCompletionDate": "2014-02-01",
+      "phase": "Complete",
+      "title": "Replace 3 Escalators In Southern Manhattan"
+    },
+    "legacy:T8040711": {
+      "estimatedCompletionDate": "2025-03-01",
+      "phase": "Complete",
+      "title": "Replace 4 Escalators At 2 Locations On 4 Ave And Concourse Lines"
+    },
+    "legacy:T8040709": {
+      "estimatedCompletionDate": "2027-05-01",
+      "phase": "Construction",
+      "title": "Replace 4 Escalators At 2 Locations On The Flushing Line"
+    },
+    "legacy:T7040718": {
+      "estimatedCompletionDate": null,
+      "phase": "Complete",
+      "title": "Replace 5 Escalators At 3 Stations - Design Only"
+    },
+    "legacy:T7040713": {
+      "estimatedCompletionDate": "2025-08-01",
+      "phase": "Complete",
+      "title": "Replace 5 Escalators At Various Locations In Brooklyn And Manhattan"
+    },
+    "legacy:T8040708": {
+      "estimatedCompletionDate": "2024-12-01",
+      "phase": "Complete",
+      "title": "Replace 5 Hydraulic Elevators At 2 Locations On The Jamaica Line"
+    },
+    "legacy:T8040716": {
+      "estimatedCompletionDate": "2025-07-01",
+      "phase": "Complete",
+      "title": "Replace 6 Escalators At 2 Locations"
+    },
+    "legacy:T7040709": {
+      "estimatedCompletionDate": "2023-07-01",
+      "phase": "Complete",
+      "title": "Replace 6 Escalators At Various Locations"
+    },
+    "legacy:T7040704": {
+      "estimatedCompletionDate": "2021-12-01",
+      "phase": "Complete",
+      "title": "Replace 6 Traction Elevators On The 8th Avenue Line"
+    },
+    "legacy:T6040711": {
+      "estimatedCompletionDate": null,
+      "phase": "Superseded",
+      "title": "Replace 6 Traction Elevators On The 8th Avenue Line - Design Only"
+    },
+    "legacy:T7040707": {
+      "estimatedCompletionDate": "2025-08-01",
+      "phase": "Complete",
+      "title": "Replace 7 Escalators At Various Locations In The Bronx And Manhattan"
+    },
+    "legacy:T6040705": {
+      "estimatedCompletionDate": "2017-11-01",
+      "phase": "Complete",
+      "title": "Replace 7 Hydraulic Elevators"
+    },
+    "legacy:T8040713": {
+      "estimatedCompletionDate": "2025-10-01",
+      "phase": "Complete",
+      "title": "Replace 8 Escalators At Grand Central On The Flushing Line"
+    },
+    "legacy:T7040703": {
+      "estimatedCompletionDate": "2023-12-01",
+      "phase": "Complete",
+      "title": "Replace 8 Traction Elevators At Various Locations"
+    },
+    "legacy:T6040710": {
+      "estimatedCompletionDate": null,
+      "phase": "Superseded",
+      "title": "Replace 8 Traction Elevators At Various Locations - Design Only"
+    },
+    "legacy:T7040715": {
+      "estimatedCompletionDate": null,
+      "phase": "Complete",
+      "title": "Replace 11 Elevators At 5 Stations - Design Only"
+    },
+    "legacy:T6040704": {
+      "estimatedCompletionDate": "2017-02-01",
+      "phase": "Complete",
+      "title": "Replace 11 Hydraulic Elevators"
+    },
+    "legacy:T7040721": {
+      "estimatedCompletionDate": null,
+      "phase": "Complete",
+      "title": "Replace 11 Hydraulic Elevators At 5 Stations Systemwide - Design Only"
+    },
+    "legacy:T7040701": {
+      "estimatedCompletionDate": "2022-06-01",
+      "phase": "Complete",
+      "title": "Replace 11 Hydraulic Elevators At Various Locations"
+    },
+    "legacy:T6040708": {
+      "estimatedCompletionDate": "2019-03-01",
+      "phase": "Complete",
+      "title": "Replace 11 Hydraulic Elevators At Various Locations - Design Only"
+    },
+    "legacy:T7040702": {
+      "estimatedCompletionDate": "2022-03-01",
+      "phase": "Complete",
+      "title": "Replace 12 Traction Elevators On The Broadway/7th Avenue Line"
+    },
+    "legacy:T6040709": {
+      "estimatedCompletionDate": "2017-10-01",
+      "phase": "Complete",
+      "title": "Replace 12 Traction Elevators On The Broadway/7th Avenue Line - Design Only"
+    },
+    "legacy:T8040715": {
+      "estimatedCompletionDate": "2026-12-01",
+      "phase": "Construction",
+      "title": "Replace 14 Elevators At 5 Locations"
+    },
+    "legacy:T8040719": {
+      "estimatedCompletionDate": "2026-09-01",
+      "phase": "Construction",
+      "title": "Replace 17 Elevators At 8 Stations"
+    },
+    "legacy:T8040712": {
+      "estimatedCompletionDate": "2027-02-01",
+      "phase": "Construction",
+      "title": "Replace 17 Escalators At 6 Locations On Various Lines"
+    },
+    "legacy:T8040701": {
+      "estimatedCompletionDate": null,
+      "phase": "Superseded",
+      "title": "Replace 17 Hydraulic Elevators"
+    },
+    "legacy:T8040717": {
+      "estimatedCompletionDate": "2026-05-01",
+      "phase": "Construction",
+      "title": "Replace 19 Elevators At Various Locations"
+    },
+    "legacy:T8040720": {
+      "estimatedCompletionDate": "2026-09-01",
+      "phase": "Construction",
+      "title": "Replace 20 Elevators At 9 Stations"
+    },
+    "legacy:T8040721": {
+      "estimatedCompletionDate": "2026-10-01",
+      "phase": "Construction",
+      "title": "Replace 21 Escalators At 6 Stations"
+    },
+    "legacy:T8040702": {
+      "estimatedCompletionDate": null,
+      "phase": "Superseded",
+      "title": "Replace 37 Hydraulic Elevators"
+    },
+    "legacy:T9040702": {
+      "estimatedCompletionDate": null,
+      "phase": "Planning",
+      "title": "Replace 43 Escalators"
+    },
+    "legacy:T9040701": {
+      "estimatedCompletionDate": null,
+      "phase": "Planning",
+      "title": "Replace 45 Elevators"
+    },
+    "legacy:T8040703": {
+      "estimatedCompletionDate": null,
+      "phase": "Superseded",
+      "title": "Replace Escalators At Various Locations"
+    },
+    "legacy:T7040714": {
+      "estimatedCompletionDate": "2022-09-01",
+      "phase": "Complete",
+      "title": "Replace Hydraulic Elevator At Grand Central On The Flushing Line"
+    },
+    "legacy:T8080608": {
+      "estimatedCompletionDate": null,
+      "phase": "Planning",
+      "title": "Station Information Systems: Various Locations"
+    },
+    "legacy:T6120439": {
+      "estimatedCompletionDate": "2017-05-01",
+      "phase": "Complete",
+      "title": "Upgrade 7 Elevators At 5 Bus Depots - Design Only"
+    },
+    "legacy:T5049908": {
+      "estimatedCompletionDate": "2012-07-01",
+      "phase": "Complete",
+      "title": "Station Accessibility (Ada) Bay Parkway Station - West End Line"
+    },
+    "legacy:T7041417": {
+      "estimatedCompletionDate": null,
+      "phase": "Planning",
+      "title": "Planning & Engineering Study At Sutphin Blvd-Archer Av"
+    },
+    "legacy:T7160706": {
+      "estimatedCompletionDate": null,
+      "phase": "Planning",
+      "title": "Employee Facility Repairs At East Broadway On The 6 Avenue Line - Design Only"
+    },
+    "modern:11308": {
+      "estimatedCompletionDate": null,
+      "phase": "Upcoming Procurement",
+      "title": "Elevator Replacement at the Kingsbridge and Michael J. Quill Bus Depots"
+    },
+    "modern:13597": {
+      "estimatedCompletionDate": null,
+      "phase": "Upcoming Procurement",
+      "title": "Escalator Replacements: Various Locations"
+    }
+  },
+  "newsletterIssues": [
+    {
+      "date": "2026-12-15",
+      "title": "This Week in MTA Construction: A Breath of Dry Air",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwOTEsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABMVMXL-Bo2BJy37C8nscpJY69gBF2xbXZRPoZKKzxkgGSe51_35aywTXhmIpSyRYPnOY_5JoMnepa2rhtMff7J94vbdYpR0-BwgqSwy4aA",
+      "accessibilitySections": 2,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-12-08",
+      "title": "This Week in MTA Construction: 100 Weeks, Wrapped",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwODQsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABJ8YY67vsrsfXGqG7krp0XrhozNhmu4jwsi3iuBZHy9mszPN8WH-8Nk12ok9BPqECC1ilt0Mgd7wEdlNJ6RKSNlDmXi-Yc1rvj1pgSa-InqX4g",
+      "accessibilitySections": 2,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-12-01",
+      "title": "This Week in MTA Construction: A Spectacular Platformance",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNzcsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABHxm6qpJUXDgm-Z0p4FGOo3kowws7ti9USb_K7PLcGxAUtC98r5wcoVdazwMmfar8xYkeNv0xSL44cKbiPLtcb3xHgKp4yD56uoGYiallnft9w",
+      "accessibilitySections": 3,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-11-24",
+      "title": "This Week in MTA Construction: Out With the Old",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNzAsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABE7d9VIC_eeSCn6JzBGlYbNo6hRqqEw5wlbtVt7XJcgss6UdJGaX_GUVf3RQ30eWoa2qxyGAYf4TebfX7q7NJJq2MZxO4UuiX0UXvBT-gg",
+      "accessibilitySections": 0,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-11-17",
+      "title": "This Week in MTA Construction: Slam Dunk",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNjMsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABCv5Hrh9eWQu8DcXLSttnPWhbXkJR6c1HWavRNjNmeKW3rmKm-zJ1sn7be2XVksSYtyOUzwZKiSPeZKdNzwPn5VoSymHizFUTSK_wrgv-A",
+      "accessibilitySections": 1,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-11-10",
+      "title": "This Week in MTA Construction: Dig Deep",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNTYsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABAqA0uRe78Fjap3QF5MMWezfMmG-8HtgPoXEYDKNoVbIVMXZajG7CAo9JQndPvm7baft6ANx6u09PNEiuMNZwDEy3fgjWJFRCFh1MjVFODT25w",
+      "accessibilitySections": 1,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-11-03",
+      "title": "This Week in MTA Construction: Ready, Set, Bore",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNDksInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAAA-oji089jcbTkogYqtJLcanrea932tTFtDVaSs4hpAaKJCdtO-OkK6eByEaMTnLztbTTq_14sxhsMx2Ec_acktWsmj0gYC6bkAKjbBSrgfUIZw",
+      "accessibilitySections": 1,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-10-27",
+      "title": "This Week in MTA Construction: Older + Wiser",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwNDIsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAAA8VKkksm9-VQ2rz5aWArtMhiO8o_sNc-3ezVjM7ATYLg05mQzuFtaZHkKPRO2DmB4lqNDLxCpeVoNPaifcY6U1kJAXpIDEhuevVowFo7",
+      "accessibilitySections": 2,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-10-20",
+      "title": "This Week in MTA Construction: Show Your Work",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUwMzUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAAA6LlX6eGloL4n9qy9N4bKQXdOJT3NOPhc5T8mxTU_1fGJT4ctMAau5qgvGkJMJekFRxE2B9WeRbPfDdwzrDJQG5neTiLC59kumfF_mnJPIJh",
+      "accessibilitySections": 2,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-10-13",
+      "title": "This Week in MTA Construction: Home Improvement",
+      "url": "https://view.info.mta.org/?vawpToken=IU6YXR55PCLU3MVOE4A6LEG42A.120049",
+      "accessibilitySections": 2,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-10-06",
+      "title": "This Week in MTA Construction: State of the State-of-Good-Repair",
+      "url": "https://view.info.mta.org/?vawpToken=KGGCOYGZH62UJMPOA4GU2A57GU.120051",
+      "accessibilitySections": 3,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-09-29",
+      "title": "This Week in MTA Construction: That’s Showbiz, Baby",
+      "url": "https://view.info.mta.org/?vawpToken=AHA6C7UHD7FEHEB4AWKMG5AU5Y.120047",
+      "accessibilitySections": 0,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-09-22",
+      "title": "This Week in MTA Construction: Curveballs and Comebacks",
+      "url": "https://view.info.mta.org/?vawpToken=ID6YSOLK7CQUNP7L2QWWNQ4BIU.120048",
+      "accessibilitySections": 3,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-09-15",
+      "title": "This Week in MTA Construction: Freshly Rendered",
+      "url": "https://view.info.mta.org/?vawpToken=ZXQBTZVV5UPENOD2SBU27O3WE4.120048",
+      "accessibilitySections": 3,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-09-08",
+      "title": "This Week in MTA Construction: And Just Like That",
+      "url": "https://view.info.mta.org/?vawpToken=N4D76R27RWYUXHT5ZNTRR75DNU.120045",
+      "accessibilitySections": 1,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-09-01",
+      "title": "This Week in MTA Construction: Never Boring",
+      "url": "https://view.info.mta.org/?vawpToken=YQKA2LKZ7VDEDE7NJLEB6U7TMU.120046",
+      "accessibilitySections": 1,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-08-25",
+      "title": "This Week in MTA Construction: Dark, Damp, and Essential",
+      "url": "https://view.info.mta.org/?vawpToken=JGZI2BJVFMWEZCRXCIGRG7K6IA.120052",
+      "accessibilitySections": 1,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-08-18",
+      "title": "This Week in MTA Construction: Double the Fun",
+      "url": "https://view.info.mta.org/?vawpToken=XJV73W7TLOQE3AJFK22UBK7EGU.120050",
+      "accessibilitySections": 2,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-08-11",
+      "title": "This Week in MTA Construction: Good Neighbors",
+      "url": "https://view.info.mta.org/?vawpToken=GYJH6KS52WJEVITLNVTMJG5VBE.120045",
+      "accessibilitySections": 1,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-08-04",
+      "title": "This Week in MTA Construction: Moving and Grooving",
+      "url": "https://view.info.mta.org/?vawpToken=OF2LL4ZLZ33EHMXO6TCFWT4CPY.120045",
+      "accessibilitySections": 2,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
+    },
+    {
+      "date": "2026-07-28",
+      "title": "This Week in MTA Construction: Diamond Crossovers Are Forever",
+      "url": "https://view.info.mta.org/?vawpToken=TI5CJI3ZVF4EZEAHDD3SSHYVHM.120046",
+      "accessibilitySections": 1,
+      "readAt": "2026-12-19T22:22:47.718Z",
+      "sections": 6
     }
   ]
 }
