@@ -1,24 +1,24 @@
 {
   "version": 2,
-  "checkedAt": "2026-12-18T15:36:01.720Z",
+  "checkedAt": "2026-12-19T19:09:03.614Z",
   "methodology": "Openings are applied automatically only when an MTA/NY State/NYC government page or a recognised NYC news outlet reports that a specific station is now accessible. Reddit posts count through the official or news links they cite; photo-only Reddit reports need two independent posts and are otherwise held for review. Ambiguous station names are never guessed.",
   "sources": [
     {
-      "checkedAt": "2026-12-18T15:36:06.527Z",
+      "checkedAt": "2026-12-19T19:09:09.336Z",
       "itemCount": 14,
       "kind": "mta",
       "name": "MTA press releases",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-18T15:36:08.855Z",
-      "itemCount": 85,
+      "checkedAt": "2026-12-19T19:09:10.383Z",
+      "itemCount": 82,
       "kind": "news",
       "name": "News outlets (Google News)",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-18T15:36:22.232Z",
+      "checkedAt": "2026-12-19T19:09:24.338Z",
       "error": "Every subreddit request failed.",
       "itemCount": 0,
       "kind": "reddit",
