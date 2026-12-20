@@ -1,24 +1,24 @@
 {
   "version": 2,
-  "checkedAt": "2026-12-20T05:14:29.057Z",
+  "checkedAt": "2026-12-20T12:32:01.632Z",
   "methodology": "Openings are applied automatically only when an MTA/NY State/NYC government page or a recognised NYC news outlet reports that a specific station is now accessible. Reddit posts count through the official or news links they cite; photo-only Reddit reports need two independent posts and are otherwise held for review. Ambiguous station names are never guessed.",
   "sources": [
     {
-      "checkedAt": "2026-12-20T05:14:33.891Z",
+      "checkedAt": "2026-12-20T12:32:06.112Z",
       "itemCount": 15,
       "kind": "mta",
       "name": "MTA press releases",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-20T05:14:35.032Z",
-      "itemCount": 95,
+      "checkedAt": "2026-12-20T12:32:07.097Z",
+      "itemCount": 76,
       "kind": "news",
       "name": "News outlets (Google News)",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-20T05:14:48.810Z",
+      "checkedAt": "2026-12-20T12:32:20.742Z",
       "error": "Every subreddit request failed.",
       "itemCount": 0,
       "kind": "reddit",
@@ -27,15 +27,15 @@
       "status": "failed"
     },
     {
-      "checkedAt": "2026-12-20T05:14:49.469Z",
-      "itemCount": 18,
+      "checkedAt": "2026-12-20T12:32:22.142Z",
+      "itemCount": 19,
       "kind": "equipment",
       "mode": "live",
       "name": "MTA elevator & escalator data",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-20T05:14:49.511Z",
+      "checkedAt": "2026-12-20T12:32:22.180Z",
       "itemCount": 55,
       "kind": "capital",
       "mode": "snapshot 2026-12-19",
@@ -43,7 +43,7 @@
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-20T05:14:49.858Z",
+      "checkedAt": "2026-12-20T12:32:22.499Z",
       "itemCount": 0,
       "kind": "newsletter",
       "mode": "0 new issue(s) of 47",
@@ -255,6 +255,42 @@
     }
   ],
   "feed": [
+    {
+      "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": true,
+          "code": "EL414",
+          "kind": "Elevator",
+          "notes": "East of Main St & Roosevelt Ave to Manhattan-bound platform."
+        }
+      ],
+      "id": "471f8ac6817a",
+      "kind": "equipment",
+      "opening": true,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#FLUSHING-MAINST-FLS-7%3A2026-12-19%3AEL414"
+      ],
+      "publishedAt": "2026-12-19T12:00:00.000Z",
+      "reason": "already-accessible",
+      "source": "MTA elevator & escalator data",
+      "stations": [
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "flushing-main-st-flushing-line-7",
+          "station": "Flushing/Main St"
+        }
+      ],
+      "status": "already-accessible",
+      "subject": true,
+      "tier": "official",
+      "title": "1 elevator entered service at Flushing/Main St (7)",
+      "url": "https://www.mta.info/elevator-escalator-status#FLUSHING-MAINST-FLS-7%3A2026-12-19%3AEL414"
+    },
     {
       "discussionUrl": null,
       "id": "79604f4c644f",
@@ -2359,15 +2395,15 @@
       "equipment": [
         {
           "ada": true,
-          "code": "EL132",
-          "kind": "Elevator",
-          "notes": "B/D mezzanine to Woodlawn-bound 4 platform and mezzanine for Manhattan-bound 4 service"
-        },
-        {
-          "ada": true,
           "code": "EL133",
           "kind": "Elevator",
           "notes": "mezzanine to Manhattan-bound 4 platform"
+        },
+        {
+          "ada": true,
+          "code": "EL132",
+          "kind": "Elevator",
+          "notes": "B/D mezzanine to Woodlawn-bound 4 platform and mezzanine for Manhattan-bound 4 service"
         }
       ],
       "id": "3459c95ceda2",
@@ -4419,15 +4455,15 @@
       "equipment": [
         {
           "ada": true,
-          "code": "EL796",
-          "kind": "Elevator",
-          "notes": "Mezzanine to Manhattan-bound platform."
-        },
-        {
-          "ada": true,
           "code": "EL795",
           "kind": "Elevator",
           "notes": "Street (SE corner of Kings Highway and McDonald Av) to mezzanine."
+        },
+        {
+          "ada": true,
+          "code": "EL796",
+          "kind": "Elevator",
+          "notes": "Mezzanine to Manhattan-bound platform."
         },
         {
           "ada": true,
@@ -5834,124 +5870,6 @@
       "tier": "official",
       "title": "NYCT ADA Station Improvements: Package 5: Progress Update",
       "url": "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-05-26%3A19"
-    },
-    {
-      "discussionUrl": null,
-      "id": "920b88aa29cd",
-      "kind": "capital",
-      "opening": false,
-      "tentative": false,
-      "partial": false,
-      "proofUrls": [
-        "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-05-19%3A18"
-      ],
-      "publishedAt": "2026-05-19T12:00:00.000Z",
-      "reason": "not-opening",
-      "stationsFromArticle": false,
-      "source": "MTA Capital Program Dashboard",
-      "stations": [
-        {
-          "line": "Flushing Line",
-          "services": [
-            "7"
-          ],
-          "slug": "33-st-rawson-st-flushing-line-7",
-          "station": "33 St-Rawson St"
-        },
-        {
-          "line": "4 Av Line",
-          "services": [
-            "D",
-            "N",
-            "R"
-          ],
-          "slug": "36-st-4-av-line-d-n-r",
-          "station": "36 St"
-        },
-        {
-          "line": "Queens Blvd Line",
-          "services": [
-            "M",
-            "R"
-          ],
-          "slug": "36-st-queens-blvd-line-m-r",
-          "station": "36 St"
-        },
-        {
-          "line": "Flushing Line",
-          "services": [
-            "7"
-          ],
-          "slug": "46-st-bliss-st-flushing-line-7",
-          "station": "46 St-Bliss St"
-        },
-        {
-          "line": "8 Av Line",
-          "services": [
-            "B",
-            "C"
-          ],
-          "slug": "81-st-museum-of-natural-history-8-av-line-b-c",
-          "station": "81 St-Museum of Natural History"
-        },
-        {
-          "line": "8 Av Line",
-          "services": [
-            "B",
-            "C"
-          ],
-          "slug": "96-st-8-av-line-b-c",
-          "station": "96 St"
-        },
-        {
-          "line": "Astoria Line",
-          "services": [
-            "N",
-            "W"
-          ],
-          "slug": "broadway-astoria-line-n-w",
-          "station": "Broadway"
-        },
-        {
-          "line": "Crosstown Line",
-          "services": [
-            "G"
-          ],
-          "slug": "classon-av-crosstown-line-g",
-          "station": "Classon Av"
-        },
-        {
-          "line": "Staten Island Railway",
-          "services": [
-            "SIR"
-          ],
-          "slug": "huguenot-staten-island-railway-sir",
-          "station": "Huguenot"
-        },
-        {
-          "line": "New Lots Line",
-          "services": [
-            "3"
-          ],
-          "slug": "new-lots-av-new-lots-line-3",
-          "station": "New Lots Av"
-        },
-        {
-          "line": "Broadway-7 Av Line",
-          "services": [
-            "1"
-          ],
-          "slug": "van-cortlandt-park-242-st-broadway-7-av-line-1",
-          "station": "Van Cortlandt Park-242 St"
-        }
-      ],
-      "status": "news",
-      "subject": true,
-      "projectTitle": "NYCT ADA Station Improvements: Package 5",
-      "detail": "Advanced Manhattan-bound platforms at 33 St–Rawson St and 46 St–Bliss St. Advanced construction of an accessible path at Court Sq–23 St.",
-      "tier": "official",
-      "title": "NYCT ADA Station Improvements: Package 5: Progress Update",
-      "url": "https://capitaldashboard.mta.info/?projectId=12630#Construction%3A2026-05-19%3A18"
     }
   ],
   "capitalSnapshot": {
