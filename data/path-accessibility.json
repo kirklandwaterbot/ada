@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-19T14:53:05.396Z",
+    "generatedAt": "2026-12-20T15:03:04.715Z",
     "source": "Port Authority PATH elevator/escalator status page configuration and live alerts",
     "configUrl": "https://www.panynj.gov/content/dam/path/trip-planner/trip-planner-config.json",
     "alertsUrl": "https://www.panynj.gov/bin/portauthority/alerts?agency=PATH",
@@ -10,7 +10,7 @@
     "gtfsUrl": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/14843/PATHGTFS.zip",
     "stationCount": 13,
     "accessibleStationCount": 9,
-    "activeVerticalTransitAlertCount": 0,
+    "activeVerticalTransitAlertCount": 2,
     "feedVersion": null,
     "validFrom": "20260720",
     "validTo": "20261114"
@@ -94,9 +94,9 @@
       "elevators": [
         {
           "unitId": "JSQ-elevator-service",
-          "location": "Station elevator service",
-          "status": "operational",
-          "lastUpdated": null
+          "location": "09:40 AM: PATH Journal Square elevator between mezzanine and tracks 3 and 4 (trains to Harrison and Newark) is temporarily out of service. We regret this inconvenience.",
+          "status": "outage",
+          "lastUpdated": "12/20/2026 14:40:32"
         }
       ],
       "escalators": [
@@ -107,7 +107,7 @@
           "lastUpdated": null
         }
       ],
-      "serviceAlert": ""
+      "serviceAlert": "09:40 AM: PATH Journal Square elevator between mezzanine and tracks 3 and 4 (trains to Harrison and Newark) is temporarily out of service. We regret this inconvenience."
     },
     {
       "agency": "PATH",
@@ -156,20 +156,20 @@
       "elevators": [
         {
           "unitId": "EXP-elevator-service",
-          "location": "Station elevator service",
-          "status": "operational",
-          "lastUpdated": null
+          "location": "05:01 AM: At Exchange Place, 1 of 2 elevators from street to mezzanine is temporarily out of service. Expect longer waits. Use escalators or stairs. We're sorry for the inconvenience.",
+          "status": "outage",
+          "lastUpdated": "12/20/2026 10:01:13"
         }
       ],
       "escalators": [
         {
           "unitId": "EXP-escalator-service",
-          "location": "Station escalator service",
-          "status": "operational",
-          "lastUpdated": null
+          "location": "05:01 AM: At Exchange Place, 1 of 2 elevators from street to mezzanine is temporarily out of service. Expect longer waits. Use escalators or stairs. We're sorry for the inconvenience.",
+          "status": "outage",
+          "lastUpdated": "12/20/2026 10:01:13"
         }
       ],
-      "serviceAlert": ""
+      "serviceAlert": "05:01 AM: At Exchange Place, 1 of 2 elevators from street to mezzanine is temporarily out of service. Expect longer waits. Use escalators or stairs. We're sorry for the inconvenience."
     },
     {
       "agency": "PATH",

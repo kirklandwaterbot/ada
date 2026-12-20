@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-19T14:53:16.663Z",
+    "generatedAt": "2026-12-20T15:03:14.609Z",
     "source": "NJ Transit rail GTFS, official accessibility guidance, and verified station rules",
     "gtfsUrl": "https://www.njtransit.com/rail_data.zip",
     "accessibilityApiUrl": "https://www.njtransit.com/api/graphql/graphql",
@@ -11,10 +11,10 @@
     "accessibleStationCount": 132,
     "elevatorCount": 105,
     "elevatorStationCount": 48,
-    "elevatorOutageCount": 9,
+    "elevatorOutageCount": 12,
     "lightRailElevatorCount": 23,
     "lightRailElevatorStationCount": 14,
-    "lightRailElevatorOutageCount": 4,
+    "lightRailElevatorOutageCount": 6,
     "feedVersion": null,
     "validFrom": null,
     "validTo": null
@@ -638,14 +638,14 @@
           "unitId": "NJT-LR-BERGENLINE-AVENUE-2",
           "system": "light_rail",
           "location": "Elevator No. 2",
-          "status": "operational",
+          "status": "outage",
           "lastUpdated": null
         },
         {
           "unitId": "NJT-LR-BERGENLINE-AVENUE-3",
           "system": "light_rail",
           "location": "Elevator No. 3",
-          "status": "operational",
+          "status": "outage",
           "lastUpdated": null
         }
       ],
@@ -1198,7 +1198,7 @@
           "unitId": "NJT-LR-DANFORTH-AVENUE-JERSEY-CITY-1",
           "system": "light_rail",
           "location": "Elevator",
-          "status": "outage",
+          "status": "operational",
           "lastUpdated": null
         }
       ],
@@ -3336,7 +3336,7 @@
           "unitId": "NJT-RAIL-NEWARK-PENN-5",
           "system": "rail",
           "location": "Tracks 3 & 4 Passenger Elevator No. 41",
-          "status": "operational",
+          "status": "outage",
           "lastUpdated": null
         },
         {
@@ -3350,7 +3350,7 @@
           "unitId": "NJT-LR-NEWARK-PENN-7",
           "system": "light_rail",
           "location": "Light Rail Track 4 Inbound Elevator No. 32",
-          "status": "operational",
+          "status": "outage",
           "lastUpdated": null
         }
       ],
