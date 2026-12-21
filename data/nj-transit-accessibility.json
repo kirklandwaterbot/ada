@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-20T15:03:14.609Z",
+    "generatedAt": "2026-12-21T18:37:46.215Z",
     "source": "NJ Transit rail GTFS, official accessibility guidance, and verified station rules",
     "gtfsUrl": "https://www.njtransit.com/rail_data.zip",
     "accessibilityApiUrl": "https://www.njtransit.com/api/graphql/graphql",
@@ -11,10 +11,10 @@
     "accessibleStationCount": 132,
     "elevatorCount": 105,
     "elevatorStationCount": 48,
-    "elevatorOutageCount": 12,
+    "elevatorOutageCount": 10,
     "lightRailElevatorCount": 23,
     "lightRailElevatorStationCount": 14,
-    "lightRailElevatorOutageCount": 6,
+    "lightRailElevatorOutageCount": 3,
     "feedVersion": null,
     "validFrom": null,
     "validTo": null
@@ -638,14 +638,14 @@
           "unitId": "NJT-LR-BERGENLINE-AVENUE-2",
           "system": "light_rail",
           "location": "Elevator No. 2",
-          "status": "outage",
+          "status": "operational",
           "lastUpdated": null
         },
         {
           "unitId": "NJT-LR-BERGENLINE-AVENUE-3",
           "system": "light_rail",
           "location": "Elevator No. 3",
-          "status": "outage",
+          "status": "operational",
           "lastUpdated": null
         }
       ],
@@ -3350,7 +3350,7 @@
           "unitId": "NJT-LR-NEWARK-PENN-7",
           "system": "light_rail",
           "location": "Light Rail Track 4 Inbound Elevator No. 32",
-          "status": "outage",
+          "status": "operational",
           "lastUpdated": null
         }
       ],
@@ -4444,7 +4444,7 @@
           "unitId": "NJT-RAIL-SOMERVILLE-1",
           "system": "rail",
           "location": "Eastbound Elevator",
-          "status": "operational",
+          "status": "outage",
           "lastUpdated": null
         },
         {
