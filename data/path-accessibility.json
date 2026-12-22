@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-21T18:37:36.536Z",
+    "generatedAt": "2026-12-22T16:29:57.284Z",
     "source": "Port Authority PATH elevator/escalator status page configuration and live alerts",
     "configUrl": "https://www.panynj.gov/content/dam/path/trip-planner/trip-planner-config.json",
     "alertsUrl": "https://www.panynj.gov/bin/portauthority/alerts?agency=PATH",

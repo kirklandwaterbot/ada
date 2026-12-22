@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-21T18:37:46.215Z",
+    "generatedAt": "2026-12-22T16:30:06.799Z",
     "source": "NJ Transit rail GTFS, official accessibility guidance, and verified station rules",
     "gtfsUrl": "https://www.njtransit.com/rail_data.zip",
     "accessibilityApiUrl": "https://www.njtransit.com/api/graphql/graphql",
@@ -14,7 +14,7 @@
     "elevatorOutageCount": 10,
     "lightRailElevatorCount": 23,
     "lightRailElevatorStationCount": 14,
-    "lightRailElevatorOutageCount": 3,
+    "lightRailElevatorOutageCount": 4,
     "feedVersion": null,
     "validFrom": null,
     "validTo": null
@@ -3112,7 +3112,7 @@
           "unitId": "NJT-RAIL-NEW-BRUNSWICK-2",
           "system": "rail",
           "location": "Westbound Elevator",
-          "status": "operational",
+          "status": "outage",
           "lastUpdated": null
         }
       ],
@@ -3315,7 +3315,7 @@
           "unitId": "NJT-RAIL-NEWARK-PENN-2",
           "system": "rail",
           "location": "Track 2-PATH Passenger Elevator 39 Track 2-PATH Passenger Elevator 39",
-          "status": "operational",
+          "status": "outage",
           "lastUpdated": null
         },
         {
@@ -3336,14 +3336,14 @@
           "unitId": "NJT-RAIL-NEWARK-PENN-5",
           "system": "rail",
           "location": "Tracks 3 & 4 Passenger Elevator No. 41",
-          "status": "outage",
+          "status": "operational",
           "lastUpdated": null
         },
         {
           "unitId": "NJT-LR-NEWARK-PENN-6",
           "system": "light_rail",
           "location": "Light Rail Track 2 Outbound Elevator No. 31",
-          "status": "operational",
+          "status": "outage",
           "lastUpdated": null
         },
         {
@@ -4444,7 +4444,7 @@
           "unitId": "NJT-RAIL-SOMERVILLE-1",
           "system": "rail",
           "location": "Eastbound Elevator",
-          "status": "outage",
+          "status": "operational",
           "lastUpdated": null
         },
         {
@@ -4757,7 +4757,7 @@
           "unitId": "NJT-RAIL-TRENTON-3",
           "system": "rail",
           "location": "Tracks 4-5 Elevator No. 2",
-          "status": "outage",
+          "status": "operational",
           "lastUpdated": null
         }
       ],
