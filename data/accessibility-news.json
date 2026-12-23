@@ -1,24 +1,24 @@
 {
   "version": 2,
-  "checkedAt": "2026-12-23T01:27:43.172Z",
+  "checkedAt": "2026-12-23T16:17:13.761Z",
   "methodology": "Openings are applied automatically only when an MTA/NY State/NYC government page or a recognised NYC news outlet reports that a specific station is now accessible. Reddit posts count through the official or news links they cite; photo-only Reddit reports need two independent posts and are otherwise held for review. Ambiguous station names are never guessed.",
   "sources": [
     {
-      "checkedAt": "2026-12-23T01:27:49.069Z",
+      "checkedAt": "2026-12-23T16:17:19.276Z",
       "itemCount": 15,
       "kind": "mta",
       "name": "MTA press releases",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-23T01:27:49.966Z",
-      "itemCount": 79,
+      "checkedAt": "2026-12-23T16:17:20.360Z",
+      "itemCount": 80,
       "kind": "news",
       "name": "News outlets (Google News)",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-23T01:28:03.899Z",
+      "checkedAt": "2026-12-23T16:17:34.230Z",
       "error": "Every subreddit request failed.",
       "itemCount": 0,
       "kind": "reddit",
@@ -27,7 +27,7 @@
       "status": "failed"
     },
     {
-      "checkedAt": "2026-12-23T01:28:05.123Z",
+      "checkedAt": "2026-12-23T16:17:36.333Z",
       "itemCount": 19,
       "kind": "equipment",
       "mode": "live",
@@ -35,18 +35,18 @@
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-23T01:28:05.156Z",
-      "itemCount": 55,
+      "checkedAt": "2026-12-23T16:17:36.361Z",
+      "itemCount": 51,
       "kind": "capital",
-      "mode": "snapshot 2026-12-22",
+      "mode": "snapshot 2026-12-23",
       "name": "MTA Capital Program Dashboard",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-23T01:28:06.252Z",
-      "itemCount": 2,
+      "checkedAt": "2026-12-23T16:17:36.691Z",
+      "itemCount": 0,
       "kind": "newsletter",
-      "mode": "1 new issue(s) of 48",
+      "mode": "0 new issue(s) of 48",
       "name": "This Week in MTA Construction",
       "status": "ok"
     }
@@ -257,6 +257,27 @@
   "feed": [
     {
       "discussionUrl": null,
+      "id": "b7c1ed2b1991",
+      "kind": "news",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQREhfRnZocVB0VW9MX0JOeXV6cXRaU2VFQlA3N3dsVFE0eURLTUEtMHNVMEtXaVp6WjhuV01lRlhpaEpncWtEX1d4M3lkdXh1SWV4a2NSQmRMZDhhSnhDeWw2MmwzQmppU1ZpNE1sQkd0TVM5SHBUMkstbHBVZEQ2bGloTWQ3ZDZWUDdhWTkzTmZNdWlYcWZJNXJ2ZXB6S0w5OFFrM2lKaC1rSTRsQ1hVc3pHNHdoZ0ZISzdkYg?oc=5"
+      ],
+      "publishedAt": "2026-12-23T07:33:28.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "Bushwick Daily",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "unverified",
+      "title": "MTA board approves new elevators at 145th Street, 110th Street and Wakefield-241st Street",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQREhfRnZocVB0VW9MX0JOeXV6cXRaU2VFQlA3N3dsVFE0eURLTUEtMHNVMEtXaVp6WjhuV01lRlhpaEpncWtEX1d4M3lkdXh1SWV4a2NSQmRMZDhhSnhDeWw2MmwzQmppU1ZpNE1sQkd0TVM5SHBUMkstbHBVZEQ2bGloTWQ3ZDZWUDdhWTkzTmZNdWlYcWZJNXJ2ZXB6S0w5OFFrM2lKaC1rSTRsQ1hVc3pHNHdoZ0ZISzdkYg?oc=5"
+    },
+    {
+      "discussionUrl": null,
       "id": "6eedbe750064",
       "kind": "newsletter",
       "opening": false,
@@ -342,6 +363,27 @@
       "tier": "official",
       "title": "1 elevator entered service at Flushing/Main St (7)",
       "url": "https://www.mta.info/elevator-escalator-status#FLUSHING-MAINST-FLS-7%3A2026-12-19%3AEL414"
+    },
+    {
+      "discussionUrl": null,
+      "id": "dea166554665",
+      "kind": "news",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWndTODJqdGdrbVY2bWhhY0ZZSkN2ckNZT3BHaEpoQlJ4bl9uT3BCSEtDNHExbjdmQlBXRnJoN3ZhYVlxQ3J4clZtWXMtOGh2MnpQVmpqQk44Mk9tNkVqQWV2dXZWV1JLb3U3SGQ3bjI1emthNHl1dG5RQ0F3ZE5veTl3bzgtT0dzdDJJN2NZQTlESGtLYWxWWXpidkV4R1FUdnc?oc=5"
+      ],
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "Buttondown",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "unverified",
+      "title": "New York Approves 17 New Subway Elevators at Eight Stations",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWndTODJqdGdrbVY2bWhhY0ZZSkN2ckNZT3BHaEpoQlJ4bl9uT3BCSEtDNHExbjdmQlBXRnJoN3ZhYVlxQ3J4clZtWXMtOGh2MnpQVmpqQk44Mk9tNkVqQWV2dXZWV1JLb3U3SGQ3bjI1emthNHl1dG5RQ0F3ZE5veTl3bzgtT0dzdDJJN2NZQTlESGtLYWxWWXpidkV4R1FUdnc?oc=5"
     },
     {
       "discussionUrl": null,
@@ -5665,105 +5707,6 @@
       "tier": "official",
       "title": "NYCT ADA Station Improvements: Broadway Junction: Progress Update",
       "url": "https://capitaldashboard.mta.info/?projectId=11134#Construction%3A2026-06-23%3A6"
-    },
-    {
-      "discussionUrl": null,
-      "id": "3053dab0d428",
-      "kind": "capital",
-      "opening": false,
-      "tentative": false,
-      "partial": false,
-      "proofUrls": [
-        "https://capitaldashboard.mta.info/?projectId=12750#Construction%3A2026-06-23%3A5"
-      ],
-      "publishedAt": "2026-06-23T12:00:00.000Z",
-      "reason": "not-opening",
-      "stationsFromArticle": false,
-      "source": "MTA Capital Program Dashboard",
-      "stations": [
-        {
-          "line": "Culver Line",
-          "services": [
-            "F"
-          ],
-          "slug": "av-i-culver-line-f",
-          "station": "Av I"
-        },
-        {
-          "line": "Jerome Av Line",
-          "services": [
-            "4"
-          ],
-          "slug": "burnside-av-jerome-av-line-4",
-          "station": "Burnside Av"
-        },
-        {
-          "line": "Pelham Line",
-          "services": [
-            "6"
-          ],
-          "slug": "middletown-rd-pelham-line-6",
-          "station": "Middletown Rd"
-        },
-        {
-          "line": "Jamaica Line",
-          "services": [
-            "J",
-            "M",
-            "Z"
-          ],
-          "slug": "myrtle-av-jamaica-line-j-m-z",
-          "station": "Myrtle Av"
-        },
-        {
-          "line": "Jamaica Line",
-          "services": [
-            "J",
-            "Z"
-          ],
-          "slug": "norwood-av-jamaica-line-j-z",
-          "station": "Norwood Av"
-        }
-      ],
-      "status": "news",
-      "subject": true,
-      "projectTitle": "NYCT ADA Station Improvements: Package 6",
-      "detail": "Advanced accessibility construction at Middletown Rd.",
-      "tier": "official",
-      "title": "NYCT ADA Station Improvements: Package 6: Progress Update",
-      "url": "https://capitaldashboard.mta.info/?projectId=12750#Construction%3A2026-06-23%3A5"
-    },
-    {
-      "discussionUrl": null,
-      "id": "a0d9a1fafda9",
-      "kind": "capital",
-      "opening": true,
-      "tentative": false,
-      "partial": false,
-      "proofUrls": [
-        "https://capitaldashboard.mta.info/?projectId=12420#Construction%3A2026-06-16%3A18"
-      ],
-      "publishedAt": "2026-06-16T12:00:00.000Z",
-      "reason": "already-accessible",
-      "stationsFromArticle": false,
-      "source": "MTA Capital Program Dashboard",
-      "stations": [
-        {
-          "line": "Fulton St Line",
-          "services": [
-            "A"
-          ],
-          "slug": "rockaway-blvd-fulton-st-line-a",
-          "station": "Rockaway Blvd"
-        }
-      ],
-      "status": "news",
-      "subject": true,
-      "projectTitle": "NYCT ADA Station Improvements: Package 3",
-      "detail": "Opened the newly accessible Rockaway Blvd station.",
-      "tier": "official",
-      "title": "NYCT ADA Station Improvements: Package 3: Progress Update",
-      "url": "https://capitaldashboard.mta.info/?projectId=12420#Construction%3A2026-06-16%3A18"
     }
   ],
   "capitalSnapshot": {
