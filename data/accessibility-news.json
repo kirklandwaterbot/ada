@@ -1,24 +1,24 @@
 {
   "version": 2,
-  "checkedAt": "2026-12-23T16:17:13.761Z",
+  "checkedAt": "2026-12-24T18:52:51.544Z",
   "methodology": "Openings are applied automatically only when an MTA/NY State/NYC government page or a recognised NYC news outlet reports that a specific station is now accessible. Reddit posts count through the official or news links they cite; photo-only Reddit reports need two independent posts and are otherwise held for review. Ambiguous station names are never guessed.",
   "sources": [
     {
-      "checkedAt": "2026-12-23T16:17:19.276Z",
+      "checkedAt": "2026-12-24T18:52:57.101Z",
       "itemCount": 15,
       "kind": "mta",
       "name": "MTA press releases",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-23T16:17:20.360Z",
-      "itemCount": 80,
+      "checkedAt": "2026-12-24T18:52:58.143Z",
+      "itemCount": 75,
       "kind": "news",
       "name": "News outlets (Google News)",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-23T16:17:34.230Z",
+      "checkedAt": "2026-12-24T18:53:11.321Z",
       "error": "Every subreddit request failed.",
       "itemCount": 0,
       "kind": "reddit",
@@ -27,7 +27,7 @@
       "status": "failed"
     },
     {
-      "checkedAt": "2026-12-23T16:17:36.333Z",
+      "checkedAt": "2026-12-24T18:53:12.860Z",
       "itemCount": 19,
       "kind": "equipment",
       "mode": "live",
@@ -35,15 +35,15 @@
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-23T16:17:36.361Z",
+      "checkedAt": "2026-12-24T18:53:12.910Z",
       "itemCount": 51,
       "kind": "capital",
-      "mode": "snapshot 2026-12-23",
+      "mode": "snapshot 2026-12-24",
       "name": "MTA Capital Program Dashboard",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-23T16:17:36.691Z",
+      "checkedAt": "2026-12-24T18:53:13.369Z",
       "itemCount": 0,
       "kind": "newsletter",
       "mode": "0 new issue(s) of 48",
