@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
+import { squareSegmentDistance } from "../../scripts/gtfs-utils.mjs";
 
 const accessibilityData = JSON.parse(
   readFileSync(
@@ -158,21 +159,24 @@ describe("NJ Transit accessibility snapshots", () => {
       const station = accessibilityData.stations.find(
         (item: { name: string }) => item.name === stationName,
       ) as { latitude: number; longitude: number };
-      const coordinates = featuresByRoute
-        .get(routeId)
-        ?.flatMap(
-          (feature: { geometry: { coordinates: [number, number][] } }) =>
-            feature.geometry.coordinates,
-        );
-      return Math.sqrt(
-        Math.min(
-          ...(coordinates || []).map(
-            ([longitude, latitude]: [number, number]) =>
-              (longitude - station.longitude) ** 2 +
-              (latitude - station.latitude) ** 2,
-          ),
-        ),
-      );
+      const point = [station.longitude, station.latitude];
+      let nearestSquared = Infinity;
+      // GTFS simplification can leave a stop between two distant vertices.
+      // Keep separate shapes apart so gaps never become phantom segments.
+      for (const { geometry } of featuresByRoute.get(routeId) ?? []) {
+        const lines = geometry.type === "MultiLineString"
+          ? geometry.coordinates
+          : [geometry.coordinates];
+        for (const line of lines) {
+          for (let i = 1; i < line.length; i++) {
+            nearestSquared = Math.min(
+              nearestSquared,
+              squareSegmentDistance(point, line[i - 1], line[i]),
+            );
+          }
+        }
+      }
+      return Math.sqrt(nearestSquared);
     };
 
     expect(minimumRouteDistance("5-main", "Paterson")).toBeLessThan(0.006);
