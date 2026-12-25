@@ -1,5 +1,7 @@
 "use client";
 
+import { useLiveAssets } from "@/hooks/use-equipment-status";
+
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Check, ChevronDown } from "lucide-react";
 import type { MtaAsset } from "@/lib/mta-assets";
@@ -90,7 +92,7 @@ export function AssetDataTable() {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(view));
   }, [view]);
 
-  const assets = data?.assets ?? EMPTY_ASSETS;
+  const assets = useLiveAssets(data?.assets ?? EMPTY_ASSETS);
   const columns = data?.columns ?? EMPTY_COLUMNS;
   const tableColumns = useMemo(() => columns.filter(isTableColumn), [columns]);
   const {

@@ -1190,21 +1190,7 @@ export function filterAssets(
   });
 }
 
-export function formatDatasetDate(value?: string) {
-  if (!value) return "-";
-
-  const date = new Date(value);
-
-  if (Number.isNaN(date.valueOf())) {
-    return value;
-  }
-
-  return new Intl.DateTimeFormat("en-US", {
-    month: "short",
-    day: "numeric",
-    year: "numeric",
-  }).format(date);
-}
+export { formatDatasetDate } from "@/lib/dataset-date";
 
 export function formatTimestamp(value: string | null) {
   if (!value) return "Unavailable";

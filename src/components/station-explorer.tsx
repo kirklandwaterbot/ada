@@ -1,5 +1,7 @@
 "use client";
 
+import { useLiveExplorer } from "@/hooks/use-equipment-status";
+
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import dynamic from "next/dynamic";
@@ -86,12 +88,13 @@ const WORKSPACE_VIEW_OPTIONS: Array<{
 ];
 
 export function StationExplorer({
-  mapAssets,
-  stationRecords,
+  mapAssets: markers,
+  stationRecords: records,
 }: {
   mapAssets: AssetMapMarker[];
   stationRecords: StationExplorerRecord[];
 }) {
+  const { mapAssets, stationRecords } = useLiveExplorer(markers, records);
   const [query, setQuery] = usePersistentState(
     STATION_EXPLORER_STORAGE_KEYS.query,
     "",
