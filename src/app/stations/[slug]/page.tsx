@@ -26,7 +26,7 @@ import {
   VERIFICATION_LABELS,
 } from "@/lib/accessibility-news";
 import { getRegionalStationServices } from "@/lib/regional-station-merge";
-import { getRegionalStationBySlug } from "@/lib/regional-transit-data";
+import { getRegionalStationBySlug, getRegionalStationSlug, regionalStations } from "@/lib/regional-transit-data";
 import {
   formatRidership,
   getEquipmentCounts,
@@ -34,12 +34,28 @@ import {
   getEquipmentState,
   getStationAssets,
   getStationBySlug,
+  getStationSlug,
+  stations,
   getStationCoordinate,
   type EquipmentState,
   type Station,
 } from "@/lib/stations";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
+
+export function generateStaticParams() {
+  if (process.env.ADA_EXPORT !== "1") return [];
+  const slugs = new Set([
+    ...stations.map(getStationSlug),
+    ...regionalStations.map(getRegionalStationSlug),
+  ]);
+  for (const slug of slugs) {
+    if (slug.startsWith("149-st-hostos-")) {
+      slugs.add(slug.replace("149-st-hostos-", "149-st-grand-concourse-"));
+    }
+  }
+  return [...slugs].map((slug) => ({ slug }));
+}
 
 type StationPageProps = {
   params: Promise<{ slug: string }>;

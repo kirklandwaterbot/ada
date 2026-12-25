@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:pages": "node scripts/build-pages.mjs",
     "test": "npm run test:unit && npm run test:retry && npm run test:scripts",
     "test:e2e": "playwright test",
     "test:retry": "node --test scripts/fetch-with-retry.test.mjs scripts/run-data-sync.test.mjs scripts/accessibility-news.test.mjs",

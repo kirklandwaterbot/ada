@@ -15,7 +15,7 @@ import {
   regionalEquipmentRecords,
 } from "@/lib/regional-transit-data";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 
 export const metadata: Metadata = {
   title: "Equipment inventory",

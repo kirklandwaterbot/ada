@@ -1,7 +1,11 @@
 import type { NextConfig } from "next";
 
+const exporting = process.env.ADA_EXPORT === "1";
+
 const nextConfig: NextConfig = {
+  ...(exporting ? { output: "export", experimental: { cpus: 2 } } : {}),
   images: {
+    unoptimized: exporting,
     remotePatterns: [
       {
         hostname: "files.mta.info",

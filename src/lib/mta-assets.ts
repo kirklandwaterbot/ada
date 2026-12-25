@@ -155,7 +155,15 @@ type AccessibleStation = (typeof accessibilityStations.stations)[number];
 
 let postgresClient: NeonQueryFunction<false, false> | null = null;
 
+// Reuse one inventory across the station pages rendered by each build worker.
+let buildInventory: Promise<MtaAssetDataset> | undefined;
+
 export async function getMtaAssetDataset(): Promise<MtaAssetDataset> {
+  if (process.env.ADA_EXPORT === "1") return (buildInventory ??= loadInventory());
+  return loadInventory();
+}
+
+async function loadInventory(): Promise<MtaAssetDataset> {
   const postgresDataset = await readPostgresDataset();
 
   if (postgresDataset) {

@@ -10,7 +10,7 @@ import {
 } from "@/lib/mta-capital-source.mjs";
 import { regionalSystemSummaries } from "@/lib/regional-transit-data";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 
 export const metadata: Metadata = {
   title: "Accessibility projects and coverage",

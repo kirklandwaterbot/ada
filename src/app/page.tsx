@@ -7,7 +7,7 @@ import {
 import { getMtaAssetDataset } from "@/lib/mta-assets";
 import { createStationExplorerData } from "@/lib/station-explorer-data";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 
 export default async function Home() {
   const dataset = await getMtaAssetDataset().catch(() => null);
