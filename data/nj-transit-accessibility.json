@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-24T16:09:45.004Z",
+    "generatedAt": "2026-12-25T16:14:34.460Z",
     "source": "NJ Transit rail GTFS, official accessibility guidance, and verified station rules",
     "gtfsUrl": "https://www.njtransit.com/rail_data.zip",
     "accessibilityApiUrl": "https://www.njtransit.com/api/graphql/graphql",
@@ -11,7 +11,7 @@
     "accessibleStationCount": 132,
     "elevatorCount": 105,
     "elevatorStationCount": 48,
-    "elevatorOutageCount": 6,
+    "elevatorOutageCount": 8,
     "lightRailElevatorCount": 23,
     "lightRailElevatorStationCount": 14,
     "lightRailElevatorOutageCount": 2,
@@ -582,7 +582,7 @@
           "unitId": "NJT-RAIL-BAY-STREET-2",
           "system": "rail",
           "location": "Westbound Elevator",
-          "status": "operational",
+          "status": "outage",
           "lastUpdated": null
         }
       ],
@@ -2824,7 +2824,7 @@
           "unitId": "NJT-RAIL-MORRISTOWN-2",
           "system": "rail",
           "location": "Westbound Elevator",
-          "status": "operational",
+          "status": "outage",
           "lastUpdated": null
         }
       ],
