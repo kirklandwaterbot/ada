@@ -6,14 +6,20 @@ import {
   formatCapitalDate,
   formatCapitalMoney,
 } from "@/lib/mta-capital-format";
-import { getMtaCapitalProjectBySlug } from "@/lib/mta-capital-projects";
+import { getMtaCapitalProjectBySlug, getMtaCapitalProjectDataset } from "@/lib/mta-capital-projects";
 import type {
   CapitalBudgetRevision,
   CapitalPhase,
   CapitalProject,
 } from "@/lib/mta-capital-types";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
+
+export async function generateStaticParams() {
+  if (process.env.ADA_EXPORT !== "1") return [];
+  const { projects } = await getMtaCapitalProjectDataset();
+  return projects.map(({ slug }) => ({ slug }));
+}
 
 type CapitalProjectPageProps = {
   params: Promise<{ slug: string }>;

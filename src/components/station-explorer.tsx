@@ -1,5 +1,8 @@
 "use client";
 
+import { useLiveExplorer } from "@/hooks/use-equipment-status";
+
+import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import dynamic from "next/dynamic";
 import { Moon, Sun } from "lucide-react";
@@ -85,14 +88,13 @@ const WORKSPACE_VIEW_OPTIONS: Array<{
 ];
 
 export function StationExplorer({
-  initialView,
-  mapAssets,
-  stationRecords,
+  mapAssets: markers,
+  stationRecords: records,
 }: {
-  initialView?: ExploreWorkspaceView;
   mapAssets: AssetMapMarker[];
   stationRecords: StationExplorerRecord[];
 }) {
+  const { mapAssets, stationRecords } = useLiveExplorer(markers, records);
   const [query, setQuery] = usePersistentState(
     STATION_EXPLORER_STORAGE_KEYS.query,
     "",
@@ -118,9 +120,9 @@ export function StationExplorer({
     "name",
     normalizeStoredSort,
   );
-  const [workspaceView, setWorkspaceView] = useState<ExploreWorkspaceView>(
-    initialView ?? "split",
-  );
+  const requested = useSearchParams().get("view");
+  const workspaceView: ExploreWorkspaceView =
+    requested === "map" || requested === "explorer" ? requested : "split";
   const mapTheme = useSyncExternalStore(
     subscribeToMapTheme,
     readStoredMapTheme,
@@ -217,8 +219,6 @@ export function StationExplorer({
   }
 
   function selectWorkspaceView(nextView: ExploreWorkspaceView) {
-    setWorkspaceView(nextView);
-
     const url = new URL(window.location.href);
 
     if (nextView === "split") {

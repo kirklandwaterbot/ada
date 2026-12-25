@@ -58,6 +58,7 @@ export function buildMtaEquipmentStatusSnapshot(
   );
 
   validateStatusSnapshot(equipment, normalizedCurrent, normalizedFuture);
+  const collator = new Intl.Collator("en-US", { numeric: true });
 
   return {
     metadata: {
@@ -72,7 +73,7 @@ export function buildMtaEquipmentStatusSnapshot(
     equipmentCodes: equipment
       .map((item) => String(item?.equipmentno || item?.equipment || "").trim().toUpperCase())
       .filter(Boolean)
-      .sort((left, right) => left.localeCompare(right, undefined, { numeric: true })),
+      .sort(collator.compare),
     currentOutages: normalizedCurrent,
     futureOutages: normalizedFuture,
   };

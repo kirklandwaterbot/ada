@@ -155,7 +155,15 @@ type AccessibleStation = (typeof accessibilityStations.stations)[number];
 
 let postgresClient: NeonQueryFunction<false, false> | null = null;
 
+// Reuse one inventory across the station pages rendered by each build worker.
+let buildInventory: Promise<MtaAssetDataset> | undefined;
+
 export async function getMtaAssetDataset(): Promise<MtaAssetDataset> {
+  if (process.env.ADA_EXPORT === "1") return (buildInventory ??= loadInventory());
+  return loadInventory();
+}
+
+async function loadInventory(): Promise<MtaAssetDataset> {
   const postgresDataset = await readPostgresDataset();
 
   if (postgresDataset) {
@@ -1182,21 +1190,7 @@ export function filterAssets(
   });
 }
 
-export function formatDatasetDate(value?: string) {
-  if (!value) return "-";
-
-  const date = new Date(value);
-
-  if (Number.isNaN(date.valueOf())) {
-    return value;
-  }
-
-  return new Intl.DateTimeFormat("en-US", {
-    month: "short",
-    day: "numeric",
-    year: "numeric",
-  }).format(date);
-}
+export { formatDatasetDate } from "@/lib/dataset-date";
 
 export function formatTimestamp(value: string | null) {
   if (!value) return "Unavailable";

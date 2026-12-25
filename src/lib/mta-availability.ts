@@ -47,6 +47,7 @@ export async function getAvailabilityHistory(
   try {
     const response = await fetch(AVAILABILITY_API_URL + "?" + params.toString(), {
       next: { revalidate: 86_400 },
+      signal: AbortSignal.timeout(8000),
     });
 
     if (!response.ok) {

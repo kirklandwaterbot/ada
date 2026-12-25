@@ -9,13 +9,15 @@ import {
   formatTimestamp,
   getMtaAssetDataset,
 } from "@/lib/mta-assets";
+import { EquipmentSummary } from "@/components/equipment-summary";
+import { equipmentStates } from "@/lib/station-explorer-data";
 import { getEquipmentCounts } from "@/lib/stations";
 import {
   getRegionalEquipmentCounts,
   regionalEquipmentRecords,
 } from "@/lib/regional-transit-data";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 
 export const metadata: Metadata = {
   title: "Equipment inventory",
@@ -27,16 +29,6 @@ export default async function EquipmentPage() {
   const dataset = await getMtaAssetDataset().catch(() => null);
   const nyctaCounts = getEquipmentCounts(dataset?.assets ?? []);
   const regionalCounts = getRegionalEquipmentCounts();
-  const counts = {
-    elevators: nyctaCounts.elevators + regionalCounts.elevators,
-    escalators: nyctaCounts.escalators + regionalCounts.escalators,
-    operational: nyctaCounts.operational + regionalCounts.operational,
-    outage:
-      nyctaCounts.outage +
-      regionalCounts.outage +
-      regionalCounts.long_term_outage,
-    total: nyctaCounts.total + regionalCounts.total,
-  };
 
   return (
     <div className="page-enter space-y-7">
@@ -66,29 +58,12 @@ export default async function EquipmentPage() {
         title="Elevators and escalators across every system"
       />
 
-      <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-6">
-        <EquipmentMetric icon="database" label="Assets" value={counts.total} />
-        <EquipmentMetric icon="elevator" label="Elevators" value={counts.elevators} />
-        <EquipmentMetric icon="escalator" label="Escalators" value={counts.escalators} />
-        <EquipmentMetric
-          icon="check_circle"
-          label="Currently in service"
-          tone="green"
-          value={counts.operational}
-        />
-        <EquipmentMetric
-          icon="warning"
-          label="Current outages"
-          tone={counts.outage > 0 ? "red" : "green"}
-          value={counts.outage}
-        />
-        <EquipmentMetric
-          icon="schedule"
-          label="MTA future outages"
-          tone="amber"
-          value={dataset?.metadata.futureOutageCount ?? 0}
-        />
-      </div>
+      <EquipmentSummary
+        inventory={nyctaCounts}
+        states={equipmentStates(dataset?.assets ?? [])}
+        regional={regionalCounts}
+        future={dataset?.metadata.futureOutageCount ?? 0}
+      />
 
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[var(--border)] bg-[var(--panel)] px-4 py-3 text-xs font-medium text-[var(--muted-strong)]">
         <span className="inline-flex items-center gap-2">
@@ -124,42 +99,6 @@ export default async function EquipmentPage() {
         </div>
       )}
       </section>
-    </div>
-  );
-}
-
-function EquipmentMetric({
-  icon,
-  label,
-  tone = "blue",
-  value,
-}: {
-  icon: string;
-  label: string;
-  tone?: "amber" | "blue" | "green" | "red";
-  value: number;
-}) {
-  const tones = {
-    amber: "bg-amber-50 text-amber-700 dark:bg-amber-500/10 dark:text-amber-300",
-    blue: "bg-blue-50 text-blue-600 dark:bg-blue-500/10 dark:text-blue-300",
-    green:
-      "bg-emerald-50 text-emerald-600 dark:bg-emerald-500/10 dark:text-emerald-300",
-    red: "bg-red-50 text-red-600 dark:bg-red-500/10 dark:text-red-300",
-  };
-
-  return (
-    <div className="surface-card flex items-center gap-3 p-4">
-      <span className={["grid h-10 w-10 place-items-center rounded-xl", tones[tone]].join(" ")}>
-        <SiteIcon className="text-[21px]" name={icon} />
-      </span>
-      <div>
-        <p className="text-[11px] font-extrabold tracking-normal text-[var(--muted)]">
-          {label}
-        </p>
-        <p className="mt-0.5 text-2xl font-bold tracking-[-0.02em] text-[var(--ink)]">
-          {value.toLocaleString()}
-        </p>
-      </div>
     </div>
   );
 }

@@ -27,6 +27,7 @@ import {
   formatRidership,
   getAccessibilityTone,
   getEquipmentCounts,
+  getEquipmentState,
   getStationAssets,
   getStationCoordinate,
   getStationSlug,
@@ -48,11 +49,13 @@ export type AssetMapMarker = {
   routes: string;
   station: string;
   status: AssetMapStatus;
+  baseStatus?: AssetMapStatus;
   type: string;
 };
 
 export type StationExplorerRecord = {
   equipment: ReturnType<typeof getEquipmentCounts>;
+  equipmentStates?: ReturnType<typeof equipmentStates>;
   focusDetail: MapFocusDetail | null;
   lineDisplay: string;
   locationLabel: string;
@@ -84,6 +87,10 @@ export type DirectoryStation = {
   stationKey: string;
 };
 
+export function equipmentStates(assets: MtaAsset[]) {
+  return assets.map((asset) => [asset.equipment_code, getEquipmentState(asset)] as const);
+}
+
 export function createStationExplorerData(assets: MtaAsset[]) {
   const subwayStationRecords = stations.map((station): StationExplorerRecord => {
     const stationAssets = getStationAssets(station, assets);
@@ -108,6 +115,7 @@ export function createStationExplorerData(assets: MtaAsset[]) {
 
     return {
       equipment: getEquipmentCounts(stationAssets),
+      equipmentStates: equipmentStates(stationAssets),
       focusDetail: focusAssetCode
         ? { code: focusAssetCode, kind: "asset" }
         : hasStationCoordinate
@@ -151,6 +159,9 @@ export function createStationExplorerData(assets: MtaAsset[]) {
           asset.station_name,
         ),
         status: getAssetMapStatus(asset),
+        baseStatus: getAssetMapStatus({
+          ...asset, current_outage: "NO", live_equipment_status: "operational",
+        }),
         type: asset.elevator_or_escalator || "-",
       },
     ];

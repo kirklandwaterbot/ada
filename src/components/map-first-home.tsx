@@ -1,5 +1,7 @@
 "use client";
 
+import { useLiveExplorer } from "@/hooks/use-equipment-status";
+
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import Link from "next/link";
@@ -184,9 +186,9 @@ const TOOL_CLASS =
 
 export function MapFirstHome({
   latestOpening,
-  mapAssets,
+  mapAssets: markers,
   recentOpeningCount = 0,
-  stationRecords,
+  stationRecords: records,
 }: {
   latestOpening: {
     formattedDate: string;
@@ -199,6 +201,7 @@ export function MapFirstHome({
   recentOpeningCount?: number;
   stationRecords: StationExplorerRecord[];
 }) {
+  const { mapAssets, stationRecords } = useLiveExplorer(markers, records);
   const [dismissedOpening, setDismissedOpening] = usePersistentState(
     "access-nyc-dismissed-opening",
     "",

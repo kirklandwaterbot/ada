@@ -21,8 +21,11 @@ const INSERT_BATCH_SIZE = 100;
 
 let postgresClient: NeonQueryFunction<false, false> | null = null;
 
+let buildProjects: Promise<CapitalProjectDataset> | undefined;
+
 export const getMtaCapitalProjectDataset = cache(
   async (): Promise<CapitalProjectDataset> => {
+    if (process.env.ADA_EXPORT === "1") return (buildProjects ??= readLocalSnapshot());
     const postgresDataset = await readPostgresDataset();
     if (postgresDataset) return postgresDataset;
 
