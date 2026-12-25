@@ -127,7 +127,7 @@ export function simplifyLine(points, tolerance) {
   return points.filter((_, index) => markers[index] === 1);
 }
 
-function squareSegmentDistance(point, start, end) {
+export function squareSegmentDistance(point, start, end) {
   let x = start[0];
   let y = start[1];
   let deltaX = end[0] - x;
