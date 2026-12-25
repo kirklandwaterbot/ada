@@ -5,7 +5,17 @@ stations, live elevator and escalator status, and ADA construction across the
 NYC subway, Staten Island Railway, PATH, both AirTrains, LIRR, Metro-North,
 NJ Transit, and CTrail.
 
-Live site: <https://nyc-ada.vercel.app>
+Live site: <https://nyc-ada.pages.dev>
+
+## Cloudflare Pages
+
+Cloudflare builds `master` with `npm run build:pages` on Node 22 and publishes
+`out`. Set `NEXT_PUBLIC_MAPBOX_TOKEN` to a public Mapbox token in Pages.
+GitHub Actions maintains the daily inventory and news snapshots. The
+`/api/assets` endpoint serves the inventory from the build. A Pages Function
+serves `/api/status` with a five-minute cache. Visible tabs refresh outage
+data every five minutes and keep the most recent snapshot if the feed fails.
+The Node-only Postgres cron route is excluded from this export.
 
 ## What's on the site
 
