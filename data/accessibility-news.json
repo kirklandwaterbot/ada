@@ -1,24 +1,24 @@
 {
   "version": 2,
-  "checkedAt": "2026-12-26T01:16:43.497Z",
+  "checkedAt": "2026-12-27T05:56:12.080Z",
   "methodology": "Openings are applied automatically only when an MTA/NY State/NYC government page or a recognised NYC news outlet reports that a specific station is now accessible. Reddit posts count through the official or news links they cite; photo-only Reddit reports need two independent posts and are otherwise held for review. Ambiguous station names are never guessed.",
   "sources": [
     {
-      "checkedAt": "2026-12-26T01:16:47.756Z",
+      "checkedAt": "2026-12-27T05:56:16.821Z",
       "itemCount": 15,
       "kind": "mta",
       "name": "MTA press releases",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-26T01:16:48.782Z",
-      "itemCount": 83,
+      "checkedAt": "2026-12-27T05:56:17.791Z",
+      "itemCount": 79,
       "kind": "news",
       "name": "News outlets (Google News)",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-26T01:17:01.285Z",
+      "checkedAt": "2026-12-27T05:56:31.517Z",
       "error": "Every subreddit request failed.",
       "itemCount": 0,
       "kind": "reddit",
@@ -27,7 +27,7 @@
       "status": "failed"
     },
     {
-      "checkedAt": "2026-12-26T01:17:02.588Z",
+      "checkedAt": "2026-12-27T05:56:33.357Z",
       "itemCount": 20,
       "kind": "equipment",
       "mode": "live",
@@ -35,15 +35,15 @@
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-26T01:17:02.631Z",
+      "checkedAt": "2026-12-27T05:56:33.384Z",
       "itemCount": 51,
       "kind": "capital",
-      "mode": "snapshot 2026-12-25",
+      "mode": "snapshot 2026-12-26",
       "name": "MTA Capital Program Dashboard",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-26T01:17:02.926Z",
+      "checkedAt": "2026-12-27T05:56:33.731Z",
       "itemCount": 0,
       "kind": "newsletter",
       "mode": "0 new issue(s) of 48",
@@ -2387,7 +2387,7 @@
     {
       "discussionUrl": null,
       "glimpse": "unavailable",
-      "glimpsedAt": "2026-12-19T22:22:47.718Z",
+      "glimpsedAt": "2026-12-27T05:56:12.080Z",
       "id": "4f51353a0d30",
       "kind": "news",
       "opening": true,
@@ -2772,7 +2772,7 @@
     {
       "discussionUrl": null,
       "glimpse": "unavailable",
-      "glimpsedAt": "2026-12-19T22:22:47.718Z",
+      "glimpsedAt": "2026-12-27T05:56:12.080Z",
       "id": "6b6d5a96e040",
       "kind": "news",
       "opening": true,
