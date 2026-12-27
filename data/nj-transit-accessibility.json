@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-26T15:31:49.841Z",
+    "generatedAt": "2026-12-27T15:52:25.637Z",
     "source": "NJ Transit rail GTFS, official accessibility guidance, and verified station rules",
     "gtfsUrl": "https://www.njtransit.com/rail_data.zip",
     "accessibilityApiUrl": "https://www.njtransit.com/api/graphql/graphql",
@@ -11,10 +11,10 @@
     "accessibleStationCount": 132,
     "elevatorCount": 105,
     "elevatorStationCount": 48,
-    "elevatorOutageCount": 9,
+    "elevatorOutageCount": 11,
     "lightRailElevatorCount": 23,
     "lightRailElevatorStationCount": 14,
-    "lightRailElevatorOutageCount": 2,
+    "lightRailElevatorOutageCount": 4,
     "feedVersion": null,
     "validFrom": null,
     "validTo": null
@@ -41,7 +41,7 @@
           "unitId": "NJT-LR-22-STREET-BAYONNE-1",
           "system": "light_rail",
           "location": "Elevator",
-          "status": "operational",
+          "status": "outage",
           "lastUpdated": null
         }
       ],
@@ -2824,7 +2824,7 @@
           "unitId": "NJT-RAIL-MORRISTOWN-2",
           "system": "rail",
           "location": "Westbound Elevator",
-          "status": "outage",
+          "status": "operational",
           "lastUpdated": null
         }
       ],
@@ -3315,7 +3315,7 @@
           "unitId": "NJT-RAIL-NEWARK-PENN-2",
           "system": "rail",
           "location": "Track 2-PATH Passenger Elevator 39 Track 2-PATH Passenger Elevator 39",
-          "status": "operational",
+          "status": "outage",
           "lastUpdated": null
         },
         {
@@ -3709,7 +3709,7 @@
           "unitId": "NJT-RAIL-PENNSAUKEN-2",
           "system": "rail",
           "location": "Track 2 (Northbound) Elevator 1",
-          "status": "operational",
+          "status": "outage",
           "lastUpdated": null
         }
       ],
@@ -3756,7 +3756,7 @@
           "unitId": "NJT-RAIL-PLAINFIELD-1",
           "system": "rail",
           "location": "Eastbound Elevator",
-          "status": "outage",
+          "status": "operational",
           "lastUpdated": null
         },
         {
@@ -4694,7 +4694,7 @@
           "unitId": "NJT-LR-TONNELLE-AVENUE-NORTH-BERGEN-2",
           "system": "light_rail",
           "location": "South Elevator",
-          "status": "operational",
+          "status": "outage",
           "lastUpdated": null
         }
       ],

@@ -1,24 +1,24 @@
 {
   "version": 2,
-  "checkedAt": "2026-12-27T05:56:12.080Z",
+  "checkedAt": "2026-12-27T15:51:52.646Z",
   "methodology": "Openings are applied automatically only when an MTA/NY State/NYC government page or a recognised NYC news outlet reports that a specific station is now accessible. Reddit posts count through the official or news links they cite; photo-only Reddit reports need two independent posts and are otherwise held for review. Ambiguous station names are never guessed.",
   "sources": [
     {
-      "checkedAt": "2026-12-27T05:56:16.821Z",
+      "checkedAt": "2026-12-27T15:51:57.351Z",
       "itemCount": 15,
       "kind": "mta",
       "name": "MTA press releases",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-27T05:56:17.791Z",
+      "checkedAt": "2026-12-27T15:51:58.295Z",
       "itemCount": 79,
       "kind": "news",
       "name": "News outlets (Google News)",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-27T05:56:31.517Z",
+      "checkedAt": "2026-12-27T15:52:11.235Z",
       "error": "Every subreddit request failed.",
       "itemCount": 0,
       "kind": "reddit",
@@ -27,7 +27,7 @@
       "status": "failed"
     },
     {
-      "checkedAt": "2026-12-27T05:56:33.357Z",
+      "checkedAt": "2026-12-27T15:52:12.078Z",
       "itemCount": 20,
       "kind": "equipment",
       "mode": "live",
@@ -35,15 +35,15 @@
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-27T05:56:33.384Z",
+      "checkedAt": "2026-12-27T15:52:12.130Z",
       "itemCount": 51,
       "kind": "capital",
-      "mode": "snapshot 2026-12-26",
+      "mode": "snapshot 2026-12-27",
       "name": "MTA Capital Program Dashboard",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-27T05:56:33.731Z",
+      "checkedAt": "2026-12-27T15:52:12.448Z",
       "itemCount": 0,
       "kind": "newsletter",
       "mode": "0 new issue(s) of 48",
@@ -502,27 +502,6 @@
     },
     {
       "discussionUrl": null,
-      "id": "34c8300a0289",
-      "kind": "news",
-      "opening": false,
-      "tentative": false,
-      "partial": false,
-      "proofUrls": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVXdvTWpFODAxNjRJaE1NRnNoazNvRE44bERJMkVyaXFscndsTDBleFk3a0JrTVhocWZuOXQzU2xBWmszcS00UXVtaU9CNFdQZi1PNUl2VXFZUWxOZy1ubWtlYXU2XzNMbVh6RVdldGdjZVI0dHVjMTdkNUpMa2pSMlJYZm1lNmV2RFNxWG9NQ1JwaXJPME5jdQ?oc=5"
-      ],
-      "publishedAt": "2026-12-17T01:56:00.000Z",
-      "reason": "not-opening",
-      "stationsFromArticle": false,
-      "source": "Yahoo",
-      "stations": [],
-      "status": "news",
-      "subject": true,
-      "tier": "unverified",
-      "title": "Congestion pricing brings new elevators to NYC subway stations: List",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVXdvTWpFODAxNjRJaE1NRnNoazNvRE44bERJMkVyaXFscndsTDBleFk3a0JrTVhocWZuOXQzU2xBWmszcS00UXVtaU9CNFdQZi1PNUl2VXFZUWxOZy1ubWtlYXU2XzNMbVh6RVdldGdjZVI0dHVjMTdkNUpMa2pSMlJYZm1lNmV2RFNxWG9NQ1JwaXJPME5jdQ?oc=5"
-    },
-    {
-      "discussionUrl": null,
       "id": "71390cc7fe19",
       "kind": "mta",
       "opening": false,
@@ -562,6 +541,27 @@
       "tier": "official",
       "title": "MTA Board Approves Agreement to Advance Accessibility at Delancey St-Essex St station as Part of Essex Crossing Housing Development",
       "url": "https://www.mta.info/press-release/mta-board-approves-agreement-advance-accessibility-delancey-st-essex-st-station-part"
+    },
+    {
+      "discussionUrl": null,
+      "id": "34c8300a0289",
+      "kind": "news",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVXdvTWpFODAxNjRJaE1NRnNoazNvRE44bERJMkVyaXFscndsTDBleFk3a0JrTVhocWZuOXQzU2xBWmszcS00UXVtaU9CNFdQZi1PNUl2VXFZUWxOZy1ubWtlYXU2XzNMbVh6RVdldGdjZVI0dHVjMTdkNUpMa2pSMlJYZm1lNmV2RFNxWG9NQ1JwaXJPME5jdQ?oc=5"
+      ],
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "Yahoo",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "unverified",
+      "title": "Congestion pricing brings new elevators to NYC subway stations: List",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVXdvTWpFODAxNjRJaE1NRnNoazNvRE44bERJMkVyaXFscndsTDBleFk3a0JrTVhocWZuOXQzU2xBWmszcS00UXVtaU9CNFdQZi1PNUl2VXFZUWxOZy1ubWtlYXU2XzNMbVh6RVdldGdjZVI0dHVjMTdkNUpMa2pSMlJYZm1lNmV2RFNxWG9NQ1JwaXJPME5jdQ?oc=5"
     },
     {
       "discussionUrl": null,

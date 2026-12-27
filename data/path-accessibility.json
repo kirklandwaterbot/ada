@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-26T15:31:39.834Z",
+    "generatedAt": "2026-12-27T15:52:14.410Z",
     "source": "Port Authority PATH elevator/escalator status page configuration and live alerts",
     "configUrl": "https://www.panynj.gov/content/dam/path/trip-planner/trip-planner-config.json",
     "alertsUrl": "https://www.panynj.gov/bin/portauthority/alerts?agency=PATH",
@@ -10,7 +10,7 @@
     "gtfsUrl": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/14843/PATHGTFS.zip",
     "stationCount": 13,
     "accessibleStationCount": 9,
-    "activeVerticalTransitAlertCount": 0,
+    "activeVerticalTransitAlertCount": 1,
     "feedVersion": null,
     "validFrom": "20260720",
     "validTo": "20261114"
@@ -63,9 +63,9 @@
       "elevators": [
         {
           "unitId": "HAR-elevator-service",
-          "location": "Station elevator service",
-          "status": "operational",
-          "lastUpdated": null
+          "location": "05:35 AM: PATH Harrison station elevator (trains to World Trade Center) is temporarily out of service. We regret this inconvenience.",
+          "status": "outage",
+          "lastUpdated": "12/27/2026 10:35:44"
         }
       ],
       "escalators": [
@@ -76,7 +76,7 @@
           "lastUpdated": null
         }
       ],
-      "serviceAlert": ""
+      "serviceAlert": "05:35 AM: PATH Harrison station elevator (trains to World Trade Center) is temporarily out of service. We regret this inconvenience."
     },
     {
       "agency": "PATH",
@@ -187,9 +187,9 @@
       "elevators": [
         {
           "unitId": "WTC-elevator-service",
-          "location": "Station elevator service",
-          "status": "operational",
-          "lastUpdated": null
+          "location": "05:35 AM: PATH Harrison station elevator (trains to World Trade Center) is temporarily out of service. We regret this inconvenience.",
+          "status": "outage",
+          "lastUpdated": "12/27/2026 10:35:44"
         }
       ],
       "escalators": [
@@ -200,7 +200,7 @@
           "lastUpdated": null
         }
       ],
-      "serviceAlert": ""
+      "serviceAlert": "05:35 AM: PATH Harrison station elevator (trains to World Trade Center) is temporarily out of service. We regret this inconvenience."
     },
     {
       "agency": "PATH",
