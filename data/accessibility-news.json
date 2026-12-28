@@ -1,24 +1,24 @@
 {
   "version": 2,
-  "checkedAt": "2026-12-27T15:51:52.646Z",
+  "checkedAt": "2026-12-28T19:44:37.996Z",
   "methodology": "Openings are applied automatically only when an MTA/NY State/NYC government page or a recognised NYC news outlet reports that a specific station is now accessible. Reddit posts count through the official or news links they cite; photo-only Reddit reports need two independent posts and are otherwise held for review. Ambiguous station names are never guessed.",
   "sources": [
     {
-      "checkedAt": "2026-12-27T15:51:57.351Z",
+      "checkedAt": "2026-12-28T19:44:46.733Z",
       "itemCount": 15,
       "kind": "mta",
       "name": "MTA press releases",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-27T15:51:58.295Z",
-      "itemCount": 79,
+      "checkedAt": "2026-12-28T19:44:47.665Z",
+      "itemCount": 81,
       "kind": "news",
       "name": "News outlets (Google News)",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-27T15:52:11.235Z",
+      "checkedAt": "2026-12-28T19:45:00.789Z",
       "error": "Every subreddit request failed.",
       "itemCount": 0,
       "kind": "reddit",
@@ -27,7 +27,7 @@
       "status": "failed"
     },
     {
-      "checkedAt": "2026-12-27T15:52:12.078Z",
+      "checkedAt": "2026-12-28T19:45:02.073Z",
       "itemCount": 20,
       "kind": "equipment",
       "mode": "live",
@@ -35,15 +35,15 @@
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-27T15:52:12.130Z",
+      "checkedAt": "2026-12-28T19:45:02.112Z",
       "itemCount": 51,
       "kind": "capital",
-      "mode": "snapshot 2026-12-27",
+      "mode": "snapshot 2026-12-28",
       "name": "MTA Capital Program Dashboard",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-27T15:52:12.448Z",
+      "checkedAt": "2026-12-28T19:45:02.550Z",
       "itemCount": 0,
       "kind": "newsletter",
       "mode": "0 new issue(s) of 48",
@@ -2341,6 +2341,27 @@
       "tier": "official",
       "title": "96 St ADA",
       "url": "https://view.info.mta.org/?vawpToken=IU6YXR55PCLU3MVOE4A6LEG42A.120049#section-4"
+    },
+    {
+      "discussionUrl": null,
+      "id": "d2a1db17402a",
+      "kind": "news",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVzhrRHNrckNLLWQwUk5pMjk4anhac1NzV0VjOF9ycmFSNzNXb3dfY3EzRVkwNHFid2x2WGFiMUV4Nnc0WmhiZUtfZkZ4QjRUOU9hcjBWU1JHS0xVOFV3dVFLdnZMTy1DZTZ6bVlhQ2ZJZGI5TFVCWU9qNGFGVGk5N1Y1ZldYRVJiem14MVdhSkpkbVpodkR0S1NMdEpqN25lalQ1SW1kTURjdjA2dUlCcVZucmhHNzBhRFloUW5VVUJ4cWhpcWoxNDQwNC1PcFNYZEpHZ0szZ0puMkZQNWJiSV94MENZam5BRHRjdjhwT2UxdnVBcFpObG9nbGVfcmpmbno3NXJTUVpBYjExQ3MzbQ?oc=5"
+      ],
+      "publishedAt": "2026-10-13T07:00:00.000Z",
+      "reason": "not-opening",
+      "stationsFromArticle": false,
+      "source": "Mass Transit",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "unverified",
+      "title": "Accessibility Can’t Pause During Construction: Maintaining Continuous Access Through Transit Station Rehabilitation",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVzhrRHNrckNLLWQwUk5pMjk4anhac1NzV0VjOF9ycmFSNzNXb3dfY3EzRVkwNHFid2x2WGFiMUV4Nnc0WmhiZUtfZkZ4QjRUOU9hcjBWU1JHS0xVOFV3dVFLdnZMTy1DZTZ6bVlhQ2ZJZGI5TFVCWU9qNGFGVGk5N1Y1ZldYRVJiem14MVdhSkpkbVpodkR0S1NMdEpqN25lalQ1SW1kTURjdjA2dUlCcVZucmhHNzBhRFloUW5VVUJ4cWhpcWoxNDQwNC1PcFNYZEpHZ0szZ0puMkZQNWJiSV94MENZam5BRHRjdjhwT2UxdnVBcFpObG9nbGVfcmpmbno3NXJTUVpBYjExQ3MzbQ?oc=5"
     },
     {
       "discussionUrl": null,
@@ -5578,26 +5599,6 @@
       "tier": "unverified",
       "title": "NYC subway accessibility upgrades cover five stations",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONTlFWUdvamFFbUk0R0dNUFZGakdJVXYzVm1RWE5IQ241Snh5bE5rTmZpYy0yZjV6ZXVJcEs3VWVfU1RIOUNzZWc0RVFIWDJrVXlEN3N2YUNWb1VoRXVWYXV4VzRNSE81cTNob3pmeElSbW0tbkdOMlFIb0NzYkFwLVd6VDRCb21I?oc=5"
-    },
-    {
-      "discussionUrl": null,
-      "id": "9a487be0bf9c",
-      "kind": "news",
-      "opening": false,
-      "tentative": false,
-      "partial": false,
-      "proofUrls": [
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWFIa05qOVd1ZVRMbGZINjJPYkZOMk8wNU9TZE42dExDV19jMFZMUlVIa3hOZnRJMzg1U3VWWWhKdEJJUl90U0dqQzJTdTl0emtHTHh2c2pYcF9mMjJWUndvZ3hOS2dXQkRtU3Q3R2VtRElNSDM0dUxpQVpjRV9sZ0RQcDVuMGY5My1ycmRoa0xBZlJK0gGaAUFVX3lxTE9PNG44bjZhU2E1RWRSTF9RczdseldOSTNSM0NYc05fTGZOWDhfRWxqcnl3UEs2T05ET3FlNEVYRkFIVFpGYW5GeWdBQ2M3aVlVSkppU0xyalVYVTVIRXJQZG5tZzJzMXcwdEw4WkJiX1pucF9sZFlyTXE4WjZNbUI4NXFhZ2RnTU9zSE1CVTlqUzBUVktBLTF5Unc?oc=5"
-      ],
-      "publishedAt": "2026-07-06T07:00:00.000Z",
-      "reason": "not-opening",
-      "source": "PIX11",
-      "stations": [],
-      "status": "news",
-      "subject": true,
-      "tier": "news",
-      "title": "NYC subway stations to get elevators and be ADA accessible",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWFIa05qOVd1ZVRMbGZINjJPYkZOMk8wNU9TZE42dExDV19jMFZMUlVIa3hOZnRJMzg1U3VWWWhKdEJJUl90U0dqQzJTdTl0emtHTHh2c2pYcF9mMjJWUndvZ3hOS2dXQkRtU3Q3R2VtRElNSDM0dUxpQVpjRV9sZ0RQcDVuMGY5My1ycmRoa0xBZlJK0gGaAUFVX3lxTE9PNG44bjZhU2E1RWRSTF9RczdseldOSTNSM0NYc05fTGZOWDhfRWxqcnl3UEs2T05ET3FlNEVYRkFIVFpGYW5GeWdBQ2M3aVlVSkppU0xyalVYVTVIRXJQZG5tZzJzMXcwdEw4WkJiX1pucF9sZFlyTXE4WjZNbUI4NXFhZ2RnTU9zSE1CVTlqUzBUVktBLTF5Unc?oc=5"
     }
   ],
   "capitalSnapshot": {

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-27T15:52:55.688Z",
+    "generatedAt": "2026-12-28T19:45:23.463Z",
     "source": "CTrail and Amtrak GTFS with CTrail elevator status",
     "ctrailUrl": "https://portal.ct.gov/CTrail",
     "hartfordGtfsUrl": "https://ctrides.com/hlgtfs.zip",
@@ -22,9 +22,9 @@
       },
       {
         "name": "Shore Line East",
-        "feedVersion": "20261226",
-        "validFrom": "20261227",
-        "validTo": "20271221"
+        "feedVersion": "20261228",
+        "validFrom": "20261229",
+        "validTo": "20271228"
       }
     ]
   },
