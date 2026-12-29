@@ -1,3 +1,4 @@
+import { TripPlanner } from "@/components/trip-planner";
 import { Suspense } from "react";
 import type { Metadata } from "next";
 import { PageHeader } from "@/components/page-header";
@@ -24,6 +25,11 @@ export default async function StationsPage() {
         eyebrow="System explorer"
         title="Explore stations and accessibility"
       />
+      <TripPlanner elevators={(dataset?.assets ?? []).flatMap(a =>
+        a.elevator_or_escalator === "Elevator" && a.station_complex_mrn
+          ? [{ code: a.equipment_code, complex: a.station_complex_mrn, down: a.current_outage === "YES" }]
+          : []
+      )} />
       <Suspense fallback={<p role="status">Loading stations…</p>}>
         <StationExplorer
           mapAssets={explorerData.mapAssets}
