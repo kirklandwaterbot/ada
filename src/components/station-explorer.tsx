@@ -5,7 +5,7 @@ import { useLiveExplorer } from "@/hooks/use-equipment-status";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import dynamic from "next/dynamic";
-import { Moon, Sun } from "lucide-react";
+import { Bookmark, Moon, Sun } from "lucide-react";
 import { useMemo, useRef, useState, useSyncExternalStore } from "react";
 import type { AssetMapFocusRequest, MapTheme } from "@/components/asset-map";
 import { SiteIcon } from "@/components/site-icon";
@@ -95,6 +95,23 @@ export function StationExplorer({
   stationRecords: StationExplorerRecord[];
 }) {
   const { mapAssets, stationRecords } = useLiveExplorer(markers, records);
+  const [saved, setSaved] = usePersistentState<string[]>(
+    "access-nyc:saved-stations:v1",
+    [],
+    (value) => Array.isArray(value) ? value.filter((id) => typeof id === "string") : [],
+  );
+  const savedIds = useMemo(() => new Set(saved), [saved]);
+  const [savedOnly, setSavedOnly] = useState(false);
+  const savedFilter = useRef<HTMLButtonElement>(null);
+  const savedCount = stationRecords.filter(({ slug }) => savedIds.has(slug)).length;
+
+  function toggleSaved(slug: string) {
+    if (savedOnly) savedFilter.current?.focus({ preventScroll: true });
+    setSaved((current) =>
+      current.includes(slug) ? current.filter((id) => id !== slug) : [...current, slug],
+    );
+  }
+
   const [query, setQuery] = usePersistentState(
     STATION_EXPLORER_STORAGE_KEYS.query,
     "",
@@ -175,7 +192,8 @@ export function StationExplorer({
 
   const filteredStations = useMemo(() => {
     const matches = stationRecords.filter(
-      ({ lineDisplay, locationLabel, station, tone }) => {
+      ({ lineDisplay, locationLabel, slug, station, tone }) => {
+      if (savedOnly && !savedIds.has(slug)) return false;
       const queryMatches = matchesNormalizedSearch(
         [
           station.station,
@@ -204,13 +222,14 @@ export function StationExplorer({
         ? left.station.station.localeCompare(right.station.station)
         : (right.station.ridership2024 ?? 0) - (left.station.ridership2024 ?? 0),
     );
-  }, [query, route, sort, stationRecords, status, system]);
+  }, [query, route, savedIds, savedOnly, sort, stationRecords, status, system]);
   const visibleStations = filteredStations.slice(0, visibleResultCount);
 
   const hasFilters =
-    query !== "" || system !== "All" || route !== "All" || status !== "all";
+    savedOnly || query !== "" || system !== "All" || route !== "All" || status !== "all";
 
   function clearFilters() {
+    setSavedOnly(false);
     setQuery("");
     setSystem("All");
     setRoute("All");
@@ -404,7 +423,17 @@ export function StationExplorer({
             </div>
           </fieldset>
 
-          <div className="mt-4 flex items-center justify-between gap-3">
+          <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1">
+            <button
+              ref={savedFilter}
+              aria-pressed={savedOnly}
+              className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-[var(--border)] px-3 text-xs font-bold aria-pressed:bg-[var(--nav-active)] aria-pressed:text-white"
+              onClick={() => setSavedOnly(!savedOnly)}
+              type="button"
+            >
+              <Bookmark aria-hidden="true" size={15} fill={savedOnly ? "currentColor" : "none"} />
+              Saved ({savedCount})
+            </button>
             <p
               aria-atomic="true"
               aria-live="polite"
@@ -413,7 +442,7 @@ export function StationExplorer({
               <span className="font-mono font-bold text-[var(--ink)]">
                 {filteredStations.length.toLocaleString()}
               </span>{" "}
-              stations found
+              {filteredStations.length === 1 ? "station" : "stations"} found
             </p>
             {hasFilters ? (
               <button
@@ -445,6 +474,8 @@ export function StationExplorer({
                    focusDetail={focusDetail}
                    key={slug}
                    locationLabel={locationLabel}
+                   saved={savedIds.has(slug)}
+                   onToggleSaved={toggleSaved}
                    onShowOnMap={showOnMap}
                    regionalBadges={regionalBadges}
                    ridershipLabel={ridershipLabel}
@@ -477,16 +508,20 @@ export function StationExplorer({
                 <span className="mx-auto grid h-12 w-12 place-items-center rounded-2xl bg-[var(--soft)] text-[var(--muted)]">
                   <SiteIcon className="text-[26px]" name="search_off" />
                 </span>
-                <h2 className="mt-4 font-extrabold text-[var(--ink)]">No matching stations</h2>
+                <h2 className="mt-4 font-extrabold text-[var(--ink)]">
+                  {savedOnly && !savedCount ? "No saved stations yet" : "No matching stations"}
+                </h2>
                 <p className="mt-2 text-sm leading-6 text-[var(--muted-strong)]">
-                  Try another station name, route, system, or accessibility status.
+                  {savedOnly && !savedCount
+                    ? "Choose Save on a station to keep it in this browser."
+                    : "Try another station name, route, system, or accessibility status."}
                 </p>
                 <button
                   className="mt-4 text-sm font-bold text-[var(--accent-600)] hover:underline"
                   onClick={clearFilters}
                   type="button"
                 >
-                  Reset search
+                  {savedOnly ? "Show all stations" : "Reset search"}
                 </button>
               </div>
             </div>
@@ -556,6 +591,8 @@ function StationResult({
   equipment,
   focusDetail,
   locationLabel,
+  saved,
+  onToggleSaved,
   onShowOnMap,
   regionalBadges,
   ridershipLabel,
@@ -565,6 +602,8 @@ function StationResult({
   equipment: StationExplorerRecord["equipment"];
   focusDetail: MapFocusDetail | null;
   locationLabel: string;
+  saved: boolean;
+  onToggleSaved: (slug: string) => void;
   onShowOnMap: (detail: MapFocusDetail) => void;
   regionalBadges: StationExplorerRecord["regionalBadges"];
   ridershipLabel: string;
@@ -614,7 +653,17 @@ function StationResult({
         </div>
       </div>
 
-      <div className="mt-4 flex items-center justify-between gap-3">
+      <div className="mt-3 flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
+        <button
+          aria-label={`Save ${station.station} · ${station.services.join(", ")} · ${locationLabel}`}
+          aria-pressed={saved}
+          className="inline-flex min-h-11 items-center gap-1.5 text-xs font-bold text-[var(--accent-600)] hover:underline"
+          onClick={() => onToggleSaved(slug)}
+          type="button"
+        >
+          <Bookmark aria-hidden="true" size={16} fill={saved ? "currentColor" : "none"} />
+          {saved ? "Saved" : "Save"}
+        </button>
         {focusDetail ? (
           <button
             className="inline-flex items-center gap-1.5 text-xs font-bold text-[var(--muted-strong)] hover:text-[var(--accent-700)]"
