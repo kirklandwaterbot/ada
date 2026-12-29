@@ -631,3 +631,27 @@ async function expectMapSurface(page: import("@playwright/test").Page) {
     ),
   ).toBeVisible();
 }
+
+test("keeps saved stations across reloads and filter resets", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/stations?view=explorer");
+  const rows = page.getByTestId("station-result");
+  const save = rows.nth(1).getByRole("button", { name: /^Save / });
+  const label = await save.getAttribute("aria-label");
+  await save.click();
+  const filter = page.getByRole("button", { name: /^Saved \(/ });
+  await expect(filter).toHaveText("Saved (1)");
+  await page.reload();
+  await expect(filter).toHaveText("Saved (1)");
+  await filter.click();
+  await expect(rows).toHaveCount(1);
+  const saved = rows.getByRole("button", { name: label!, exact: true });
+  await expect(saved).toHaveAttribute("aria-pressed", "true");
+  await page.getByRole("button", { name: "Clear filters" }).click();
+  await expect(rows).toHaveCount(30);
+  await filter.click();
+  await saved.click();
+  await expect(filter).toBeFocused();
+  await expect(page.getByText("No saved stations yet")).toBeVisible();
+  await expect(filter).toHaveText("Saved (0)");
+});
