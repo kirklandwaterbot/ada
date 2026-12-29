@@ -1,24 +1,24 @@
 {
   "version": 2,
-  "checkedAt": "2026-12-29T16:57:41.858Z",
+  "checkedAt": "2026-12-29T23:45:08.027Z",
   "methodology": "Openings are applied automatically only when an MTA/NY State/NYC government page or a recognised NYC news outlet reports that a specific station is now accessible. Reddit posts count through the official or news links they cite; photo-only Reddit reports need two independent posts and are otherwise held for review. Ambiguous station names are never guessed.",
   "sources": [
     {
-      "checkedAt": "2026-12-29T16:57:46.781Z",
-      "itemCount": 15,
+      "checkedAt": "2026-12-29T23:45:15.389Z",
+      "itemCount": 14,
       "kind": "mta",
       "name": "MTA press releases",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-29T16:57:47.716Z",
-      "itemCount": 78,
+      "checkedAt": "2026-12-29T23:45:16.292Z",
+      "itemCount": 81,
       "kind": "news",
       "name": "News outlets (Google News)",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-29T16:58:00.672Z",
+      "checkedAt": "2026-12-29T23:45:30.242Z",
       "error": "Every subreddit request failed.",
       "itemCount": 0,
       "kind": "reddit",
@@ -27,7 +27,7 @@
       "status": "failed"
     },
     {
-      "checkedAt": "2026-12-29T16:58:01.350Z",
+      "checkedAt": "2026-12-29T23:45:31.315Z",
       "itemCount": 20,
       "kind": "equipment",
       "mode": "live",
@@ -35,7 +35,7 @@
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-29T16:58:01.391Z",
+      "checkedAt": "2026-12-29T23:45:31.351Z",
       "itemCount": 51,
       "kind": "capital",
       "mode": "snapshot 2026-12-29",
@@ -43,10 +43,10 @@
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-29T16:58:01.855Z",
-      "itemCount": 0,
+      "checkedAt": "2026-12-29T23:45:32.434Z",
+      "itemCount": 7,
       "kind": "newsletter",
-      "mode": "0 new issue(s) of 48",
+      "mode": "1 new issue(s) of 49",
       "name": "This Week in MTA Construction",
       "status": "ok"
     }
@@ -255,6 +255,277 @@
     }
   ],
   "feed": [
+    {
+      "discussionUrl": null,
+      "id": "375dc7abd99a",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUxMDUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABQeTamc_FRdGlPBYVWZAhvJ8vIzY_xUQLWXi_WUbVdEbg3GWEUi6OYc98abV5qw_fjCpL5-aN6q5S8mYD_gVfiQVNO6S9yzRoeZ36ssitw#section-2"
+      ],
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "reason": "already-accessible",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, This Year in MTA Construction",
+      "stations": [
+        {
+          "line": "Pelham Line",
+          "services": [
+            "6"
+          ],
+          "slug": "parkchester-pelham-line-6",
+          "station": "Parkchester"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "January",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUxMDUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABQeTamc_FRdGlPBYVWZAhvJ8vIzY_xUQLWXi_WUbVdEbg3GWEUi6OYc98abV5qw_fjCpL5-aN6q5S8mYD_gVfiQVNO6S9yzRoeZ36ssitw#section-2"
+    },
+    {
+      "discussionUrl": null,
+      "id": "4ddecb9d5688",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUxMDUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABQeTamc_FRdGlPBYVWZAhvJ8vIzY_xUQLWXi_WUbVdEbg3GWEUi6OYc98abV5qw_fjCpL5-aN6q5S8mYD_gVfiQVNO6S9yzRoeZ36ssitw#section-3"
+      ],
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, This Year in MTA Construction",
+      "stations": [
+        {
+          "line": "Culver Line",
+          "services": [
+            "F",
+            "G"
+          ],
+          "slug": "smith-9-sts-culver-line-f-g",
+          "station": "Smith - 9 Sts"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "February",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUxMDUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABQeTamc_FRdGlPBYVWZAhvJ8vIzY_xUQLWXi_WUbVdEbg3GWEUi6OYc98abV5qw_fjCpL5-aN6q5S8mYD_gVfiQVNO6S9yzRoeZ36ssitw#section-3"
+    },
+    {
+      "discussionUrl": null,
+      "id": "4d91e439856b",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUxMDUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABQeTamc_FRdGlPBYVWZAhvJ8vIzY_xUQLWXi_WUbVdEbg3GWEUi6OYc98abV5qw_fjCpL5-aN6q5S8mYD_gVfiQVNO6S9yzRoeZ36ssitw#section-5"
+      ],
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, This Year in MTA Construction",
+      "stations": [
+        {
+          "line": "Broadway-7 Av Line",
+          "services": [
+            "1"
+          ],
+          "slug": "116-st-columbia-university-broadway-7-av-line-1",
+          "station": "116 St-Columbia University"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "April",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUxMDUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABQeTamc_FRdGlPBYVWZAhvJ8vIzY_xUQLWXi_WUbVdEbg3GWEUi6OYc98abV5qw_fjCpL5-aN6q5S8mYD_gVfiQVNO6S9yzRoeZ36ssitw#section-5"
+    },
+    {
+      "discussionUrl": null,
+      "id": "80c5b5f451db",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUxMDUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABQeTamc_FRdGlPBYVWZAhvJ8vIzY_xUQLWXi_WUbVdEbg3GWEUi6OYc98abV5qw_fjCpL5-aN6q5S8mYD_gVfiQVNO6S9yzRoeZ36ssitw#section-6"
+      ],
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, This Year in MTA Construction",
+      "stations": [
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "33-st-rawson-st-flushing-line-7",
+          "station": "33 St-Rawson St"
+        },
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "46-st-bliss-st-flushing-line-7",
+          "station": "46 St-Bliss St"
+        },
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "61-st-woodside-flushing-line-7",
+          "station": "61 St-Woodside"
+        },
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "flushing-main-st-flushing-line-7",
+          "station": "Flushing/Main St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "May",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUxMDUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABQeTamc_FRdGlPBYVWZAhvJ8vIzY_xUQLWXi_WUbVdEbg3GWEUi6OYc98abV5qw_fjCpL5-aN6q5S8mYD_gVfiQVNO6S9yzRoeZ36ssitw#section-6"
+    },
+    {
+      "discussionUrl": null,
+      "id": "e81fb5aba4e8",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUxMDUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABQeTamc_FRdGlPBYVWZAhvJ8vIzY_xUQLWXi_WUbVdEbg3GWEUi6OYc98abV5qw_fjCpL5-aN6q5S8mYD_gVfiQVNO6S9yzRoeZ36ssitw#section-7"
+      ],
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "reason": "matched",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, This Year in MTA Construction",
+      "stations": [
+        {
+          "line": "Eastern Pkwy Line",
+          "services": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "slug": "nevins-st-eastern-pkwy-line-2-3-4-5",
+          "station": "Nevins St"
+        },
+        {
+          "line": "6 Av Line",
+          "services": [
+            "F"
+          ],
+          "slug": "2-av-6-av-line-f",
+          "station": "2 Av"
+        },
+        {
+          "line": "Lenox Av Line",
+          "services": [
+            "3"
+          ],
+          "slug": "harlem-148-st-lenox-av-line-3",
+          "station": "Harlem-148 St"
+        },
+        {
+          "line": "6 Av Line",
+          "services": [
+            "M"
+          ],
+          "slug": "57-st-6-av-line-m",
+          "station": "57 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "June",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUxMDUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABQeTamc_FRdGlPBYVWZAhvJ8vIzY_xUQLWXi_WUbVdEbg3GWEUi6OYc98abV5qw_fjCpL5-aN6q5S8mYD_gVfiQVNO6S9yzRoeZ36ssitw#section-7"
+    },
+    {
+      "discussionUrl": null,
+      "id": "ae623c49c554",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUxMDUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABQeTamc_FRdGlPBYVWZAhvJ8vIzY_xUQLWXi_WUbVdEbg3GWEUi6OYc98abV5qw_fjCpL5-aN6q5S8mYD_gVfiQVNO6S9yzRoeZ36ssitw#section-8"
+      ],
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "reason": "already-accessible",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, This Year in MTA Construction",
+      "stations": [
+        {
+          "line": "42nd St Line",
+          "services": [
+            "S"
+          ],
+          "slug": "grand-central-42-st-42nd-st-line-s",
+          "station": "Grand Central-42 St"
+        },
+        {
+          "line": "Flushing Line",
+          "services": [
+            "7"
+          ],
+          "slug": "grand-central-42-st-flushing-line-7",
+          "station": "Grand Central-42 St"
+        },
+        {
+          "line": "Lexington Av Line",
+          "services": [
+            "4",
+            "5",
+            "6"
+          ],
+          "slug": "grand-central-42-st-lexington-av-line-4-5-6",
+          "station": "Grand Central-42 St"
+        }
+      ],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "July",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUxMDUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABQeTamc_FRdGlPBYVWZAhvJ8vIzY_xUQLWXi_WUbVdEbg3GWEUi6OYc98abV5qw_fjCpL5-aN6q5S8mYD_gVfiQVNO6S9yzRoeZ36ssitw#section-8"
+    },
+    {
+      "discussionUrl": null,
+      "id": "8a9e49a56211",
+      "kind": "newsletter",
+      "opening": false,
+      "tentative": false,
+      "partial": false,
+      "proofUrls": [
+        "https://view.info.mta.org/?qs=ACJ7ImQiOjUxMDUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABQeTamc_FRdGlPBYVWZAhvJ8vIzY_xUQLWXi_WUbVdEbg3GWEUi6OYc98abV5qw_fjCpL5-aN6q5S8mYD_gVfiQVNO6S9yzRoeZ36ssitw#section-13"
+      ],
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "reason": "no-station",
+      "stationsFromArticle": false,
+      "source": "This Week in MTA Construction, This Year in MTA Construction",
+      "stations": [],
+      "status": "news",
+      "subject": true,
+      "tier": "official",
+      "title": "December",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUxMDUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABQeTamc_FRdGlPBYVWZAhvJ8vIzY_xUQLWXi_WUbVdEbg3GWEUi6OYc98abV5qw_fjCpL5-aN6q5S8mYD_gVfiQVNO6S9yzRoeZ36ssitw#section-13"
+    },
     {
       "discussionUrl": null,
       "equipment": [
@@ -5412,193 +5683,6 @@
       "tier": "news",
       "title": "Exclusive: Brooklyn’s Borough Hall subway station is now fully ADA accessible",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORU41MU1KdC1OQ2lzMnEwdG1adG1IcWlVbEQ5em1VdG16RmN3UzV4QkkzenM5Wl9KUmRsVzFlVlBzX0RaeXNMN1VGWnk3VjE4MENfamZFSFZIRU0yNkg0ZXNaR1lIdktQeDlaQmVpUTdxOTlnaDNqYzZMM0RRZ3lISDVLdjh3ZUNKQ3lPN2dhOG16eWk3OXNnVFVVeTdweXJm?oc=5"
-    },
-    {
-      "discussionUrl": null,
-      "id": "8d5590054ca4",
-      "kind": "capital",
-      "opening": false,
-      "tentative": false,
-      "partial": false,
-      "proofUrls": [
-        "https://capitaldashboard.mta.info/?projectId=12750#Construction%3A2026-07-21%3A6"
-      ],
-      "publishedAt": "2026-07-21T12:00:00.000Z",
-      "reason": "not-opening",
-      "stationsFromArticle": false,
-      "source": "MTA Capital Program Dashboard",
-      "stations": [
-        {
-          "line": "Culver Line",
-          "services": [
-            "F"
-          ],
-          "slug": "av-i-culver-line-f",
-          "station": "Av I"
-        },
-        {
-          "line": "Jerome Av Line",
-          "services": [
-            "4"
-          ],
-          "slug": "burnside-av-jerome-av-line-4",
-          "station": "Burnside Av"
-        },
-        {
-          "line": "Pelham Line",
-          "services": [
-            "6"
-          ],
-          "slug": "middletown-rd-pelham-line-6",
-          "station": "Middletown Rd"
-        },
-        {
-          "line": "Jamaica Line",
-          "services": [
-            "J",
-            "M",
-            "Z"
-          ],
-          "slug": "myrtle-av-jamaica-line-j-m-z",
-          "station": "Myrtle Av"
-        },
-        {
-          "line": "Jamaica Line",
-          "services": [
-            "J",
-            "Z"
-          ],
-          "slug": "norwood-av-jamaica-line-j-z",
-          "station": "Norwood Av"
-        }
-      ],
-      "status": "news",
-      "subject": true,
-      "projectTitle": "NYCT ADA Station Improvements: Package 6",
-      "detail": "Advanced accessibility construction at Myrtle Av.",
-      "tier": "official",
-      "title": "NYCT ADA Station Improvements: Package 6: Progress Update",
-      "url": "https://capitaldashboard.mta.info/?projectId=12750#Construction%3A2026-07-21%3A6"
-    },
-    {
-      "discussionUrl": null,
-      "id": "e22a34605670",
-      "kind": "news",
-      "opening": false,
-      "tentative": false,
-      "partial": false,
-      "proofUrls": [
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxN0pKbzhYMFp4YlJqV01CVFdMM3FUMUYwUDdYMFZoTTczaExabi1vVXZwd0drR2N5U00zb2ttUVRrb0FTanJMUmEwejRuZmRybUlFeDVodlVNbTUzVEJuaDR1cTFOMzdPRXJtYzFIT1hwSXpj?oc=5"
-      ],
-      "publishedAt": "2026-07-13T07:00:00.000Z",
-      "reason": "not-opening",
-      "source": "Brooklyn Eagle",
-      "stations": [],
-      "status": "news",
-      "subject": true,
-      "tier": "news",
-      "title": "18th Avenue N and Fort Hamilton Parkway D stations to receive new elevators funded by congestion pricing",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxN0pKbzhYMFp4YlJqV01CVFdMM3FUMUYwUDdYMFZoTTczaExabi1vVXZwd0drR2N5U00zb2ttUVRrb0FTanJMUmEwejRuZmRybUlFeDVodlVNbTUzVEJuaDR1cTFOMzdPRXJtYzFIT1hwSXpj?oc=5"
-    },
-    {
-      "discussionUrl": null,
-      "id": "803aaa72bc6b",
-      "kind": "news",
-      "opening": false,
-      "tentative": false,
-      "partial": false,
-      "proofUrls": [
-        "https://news.google.com/rss/articles/CBMizwJBVV95cUxQZTFpN2I3Tkp1eGdXYjlHLVlMOGQ1RVcyVGJndGNoX3dja0hrQXhOcm5vMGpMOVZrN3VRS2NndWFHdTFKNmkyMWl1S0paSkFMc2xWcWV3VUk1Um1pdmlIZWtEU0xDdmlaR244UTJ6YjVrdkNXWUh2dk1OZlB5dGN4eG93ZTZRYS1fa2tXUjloY0hWYmVXbTFOMU5iQVpkOXJDZFRtYlVBcE5TcWxQeTNwRDRlWW51UWhhRFVBeWNocVphSThJamNSWVVPWGpWUHBCMXgtaW9IU1FIakhqcDBGTFZEVlRVTk1Gcngyd2lkVzZic1h6U3FoZ1F0TDVNbTlaMDdQWWZVSDVLUjBtUDJaZG04bVl0ME5telhOWkN6Q1Vhd2p3OXQyQWxNd2RhN2FJTDhPaG8yTW8ta2t5Y2ZobnVNYmNuc1g5UlpvTDI0RQ?oc=5"
-      ],
-      "publishedAt": "2026-07-10T07:00:00.000Z",
-      "reason": "not-opening",
-      "source": "Mass Transit",
-      "stations": [],
-      "status": "news",
-      "subject": true,
-      "tier": "news",
-      "title": "MTA issues RFP for accessibility upgrades at five Brooklyn subway stations",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQZTFpN2I3Tkp1eGdXYjlHLVlMOGQ1RVcyVGJndGNoX3dja0hrQXhOcm5vMGpMOVZrN3VRS2NndWFHdTFKNmkyMWl1S0paSkFMc2xWcWV3VUk1Um1pdmlIZWtEU0xDdmlaR244UTJ6YjVrdkNXWUh2dk1OZlB5dGN4eG93ZTZRYS1fa2tXUjloY0hWYmVXbTFOMU5iQVpkOXJDZFRtYlVBcE5TcWxQeTNwRDRlWW51UWhhRFVBeWNocVphSThJamNSWVVPWGpWUHBCMXgtaW9IU1FIakhqcDBGTFZEVlRVTk1Gcngyd2lkVzZic1h6U3FoZ1F0TDVNbTlaMDdQWWZVSDVLUjBtUDJaZG04bVl0ME5telhOWkN6Q1Vhd2p3OXQyQWxNd2RhN2FJTDhPaG8yTW8ta2t5Y2ZobnVNYmNuc1g5UlpvTDI0RQ?oc=5"
-    },
-    {
-      "discussionUrl": null,
-      "id": "a749c060e4e6",
-      "kind": "news",
-      "opening": false,
-      "tentative": false,
-      "partial": false,
-      "proofUrls": [
-        "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zeE53ZmxwMVpsbFhmbGxwb1Y0SWFteHZSTzRCM2tPMW9DSmMzeFh5c0V6Yk9tTWtEM0JDaWVZSF9lcGo3Si0xNy1Wb0pDMGFYSEpDTmN1d1NRSUZBbVBUeUNZQzhBbjI0NVdjNA?oc=5"
-      ],
-      "publishedAt": "2026-07-08T07:00:00.000Z",
-      "reason": "not-opening",
-      "source": "Secret NYC",
-      "stations": [],
-      "status": "news",
-      "subject": true,
-      "tier": "unverified",
-      "title": "The MTA is officially pouring new congestion pricing revenues into 5 Brooklyn transit hubs — bringing new elevators and full platform repairs",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zeE53ZmxwMVpsbFhmbGxwb1Y0SWFteHZSTzRCM2tPMW9DSmMzeFh5c0V6Yk9tTWtEM0JDaWVZSF9lcGo3Si0xNy1Wb0pDMGFYSEpDTmN1d1NRSUZBbVBUeUNZQzhBbjI0NVdjNA?oc=5"
-    },
-    {
-      "discussionUrl": null,
-      "id": "d5aa940ea3e5",
-      "kind": "news",
-      "opening": false,
-      "tentative": false,
-      "partial": false,
-      "proofUrls": [
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU3gtXzYxWG02M1ltTzFRUmRDOXRNTGlrQzhEcXFJaWFSek16dlFXcHNLTjVaRktseEExdzh0OVdJQ3lwZXBoZXMxRUJrOHdHUTVSTDdMTFU1TW02bWI4MkdybXRaZHNYZXlYT3ZzQjVlNmRsZm9acEo1Ykl1NjNCYkltNkQ2UGVHNlJDLQ?oc=5"
-      ],
-      "publishedAt": "2026-07-07T07:00:00.000Z",
-      "reason": "not-opening",
-      "source": "amNewYork",
-      "stations": [],
-      "status": "news",
-      "subject": true,
-      "tier": "news",
-      "title": "MTA to add elevators to five more Brooklyn subway stations with funding from congestion pricing | amNewYork",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU3gtXzYxWG02M1ltTzFRUmRDOXRNTGlrQzhEcXFJaWFSek16dlFXcHNLTjVaRktseEExdzh0OVdJQ3lwZXBoZXMxRUJrOHdHUTVSTDdMTFU1TW02bWI4MkdybXRaZHNYZXlYT3ZzQjVlNmRsZm9acEo1Ykl1NjNCYkltNkQ2UGVHNlJDLQ?oc=5"
-    },
-    {
-      "discussionUrl": null,
-      "id": "db8676bb2c66",
-      "kind": "news",
-      "opening": false,
-      "tentative": false,
-      "partial": false,
-      "proofUrls": [
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQlBOR2gxVGlYaHNudV9NRlhFRVB6MnZPZXNmYXBLU0VmZVl2WDRvNG9LbmNkYXhGaEJzVmlrbUxuZmkwNUF1LW82ek9TeF9BZVlfNEh5TDNYZ2lnV2M4Smk1UnBSajJqOHpYeWhua2JrVFlZZHM0dnhVQ0pkS1BwZzkxVUZ0ZG1yaC1qMnVzZE1RVXBFbGw5UzBCU2pfa2ZXZmpuVnhYWUxISG8?oc=5"
-      ],
-      "publishedAt": "2026-07-07T07:00:00.000Z",
-      "reason": "not-opening",
-      "source": "BKReader",
-      "stations": [],
-      "status": "news",
-      "subject": true,
-      "tier": "news",
-      "title": "5 Brooklyn Subway Stations Set For Accessibility Upgrades",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQlBOR2gxVGlYaHNudV9NRlhFRVB6MnZPZXNmYXBLU0VmZVl2WDRvNG9LbmNkYXhGaEJzVmlrbUxuZmkwNUF1LW82ek9TeF9BZVlfNEh5TDNYZ2lnV2M4Smk1UnBSajJqOHpYeWhua2JrVFlZZHM0dnhVQ0pkS1BwZzkxVUZ0ZG1yaC1qMnVzZE1RVXBFbGw5UzBCU2pfa2ZXZmpuVnhYWUxISG8?oc=5"
-    },
-    {
-      "discussionUrl": null,
-      "id": "f4dae7eaa38c",
-      "kind": "news",
-      "opening": false,
-      "tentative": false,
-      "partial": false,
-      "proofUrls": [
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONTlFWUdvamFFbUk0R0dNUFZGakdJVXYzVm1RWE5IQ241Snh5bE5rTmZpYy0yZjV6ZXVJcEs3VWVfU1RIOUNzZWc0RVFIWDJrVXlEN3N2YUNWb1VoRXVWYXV4VzRNSE81cTNob3pmeElSbW0tbkdOMlFIb0NzYkFwLVd6VDRCb21I?oc=5"
-      ],
-      "publishedAt": "2026-07-07T07:00:00.000Z",
-      "reason": "not-opening",
-      "source": "Railway Supply",
-      "stations": [],
-      "status": "news",
-      "subject": true,
-      "tier": "unverified",
-      "title": "NYC subway accessibility upgrades cover five stations",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONTlFWUdvamFFbUk0R0dNUFZGakdJVXYzVm1RWE5IQ241Snh5bE5rTmZpYy0yZjV6ZXVJcEs3VWVfU1RIOUNzZWc0RVFIWDJrVXlEN3N2YUNWb1VoRXVWYXV4VzRNSE81cTNob3pmeElSbW0tbkdOMlFIb0NzYkFwLVd6VDRCb21I?oc=5"
     }
   ],
   "capitalSnapshot": {
@@ -6084,6 +6168,14 @@
     }
   },
   "newsletterIssues": [
+    {
+      "date": "2026-12-29",
+      "title": "This Week in MTA Construction: This Year in MTA Construction",
+      "url": "https://view.info.mta.org/?qs=ACJ7ImQiOjUxMDUsInQiOjgyMCwicCI6IlZXIiwicyI6MTJ9AAwAAAAABQeTamc_FRdGlPBYVWZAhvJ8vIzY_xUQLWXi_WUbVdEbg3GWEUi6OYc98abV5qw_fjCpL5-aN6q5S8mYD_gVfiQVNO6S9yzRoeZ36ssitw",
+      "accessibilitySections": 7,
+      "readAt": "2026-12-29T23:45:08.027Z",
+      "sections": 15
+    },
     {
       "date": "2026-12-22",
       "title": "This Week in MTA Construction: Look Up",
