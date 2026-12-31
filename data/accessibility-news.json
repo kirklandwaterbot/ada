@@ -1,24 +1,24 @@
 {
   "version": 2,
-  "checkedAt": "2026-12-31T06:41:02.202Z",
+  "checkedAt": "2026-12-31T16:58:59.171Z",
   "methodology": "Openings are applied automatically only when an MTA/NY State/NYC government page or a recognised NYC news outlet reports that a specific station is now accessible. Reddit posts count through the official or news links they cite; photo-only Reddit reports need two independent posts and are otherwise held for review. Ambiguous station names are never guessed.",
   "sources": [
     {
-      "checkedAt": "2026-12-31T06:41:06.727Z",
+      "checkedAt": "2026-12-31T16:59:04.775Z",
       "itemCount": 14,
       "kind": "mta",
       "name": "MTA press releases",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-31T06:41:09.884Z",
-      "itemCount": 77,
+      "checkedAt": "2026-12-31T16:59:05.729Z",
+      "itemCount": 76,
       "kind": "news",
       "name": "News outlets (Google News)",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-31T06:41:23.265Z",
+      "checkedAt": "2026-12-31T16:59:19.596Z",
       "error": "Every subreddit request failed.",
       "itemCount": 0,
       "kind": "reddit",
@@ -27,7 +27,7 @@
       "status": "failed"
     },
     {
-      "checkedAt": "2026-12-31T06:41:23.935Z",
+      "checkedAt": "2026-12-31T16:59:20.480Z",
       "itemCount": 20,
       "kind": "equipment",
       "mode": "live",
@@ -35,15 +35,15 @@
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-31T06:41:23.971Z",
+      "checkedAt": "2026-12-31T16:59:20.518Z",
       "itemCount": 49,
       "kind": "capital",
-      "mode": "snapshot 2026-12-30",
+      "mode": "snapshot 2026-12-31",
       "name": "MTA Capital Program Dashboard",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-31T06:41:24.253Z",
+      "checkedAt": "2026-12-31T16:59:20.937Z",
       "itemCount": 0,
       "kind": "newsletter",
       "mode": "0 new issue(s) of 49",
@@ -1547,15 +1547,15 @@
       "equipment": [
         {
           "ada": false,
-          "code": "ES313",
-          "kind": "Escalator",
-          "notes": "intermediate mezzanine to 9th St & Smith St (NE corner)"
-        },
-        {
-          "ada": false,
           "code": "ES314",
           "kind": "Escalator",
           "notes": "9th St & Smith St (NE corner) to intermediate mezzanine"
+        },
+        {
+          "ada": false,
+          "code": "ES313",
+          "kind": "Escalator",
+          "notes": "intermediate mezzanine to 9th St & Smith St (NE corner)"
         },
         {
           "ada": false,
@@ -2861,15 +2861,15 @@
       "equipment": [
         {
           "ada": true,
-          "code": "EL132",
-          "kind": "Elevator",
-          "notes": "B/D mezzanine to Woodlawn-bound 4 platform and mezzanine for Manhattan-bound 4 service"
-        },
-        {
-          "ada": true,
           "code": "EL133",
           "kind": "Elevator",
           "notes": "mezzanine to Manhattan-bound 4 platform"
+        },
+        {
+          "ada": true,
+          "code": "EL132",
+          "kind": "Elevator",
+          "notes": "B/D mezzanine to Woodlawn-bound 4 platform and mezzanine for Manhattan-bound 4 service"
         }
       ],
       "id": "3459c95ceda2",
@@ -3022,15 +3022,15 @@
       "equipment": [
         {
           "ada": true,
-          "code": "EL240",
-          "kind": "Elevator",
-          "notes": "Broadway (between 72 St & 73 St) to downtown platform"
-        },
-        {
-          "ada": true,
           "code": "EL239",
           "kind": "Elevator",
           "notes": "Broadway (between 72 St & 73 St) to uptown platform"
+        },
+        {
+          "ada": true,
+          "code": "EL240",
+          "kind": "Elevator",
+          "notes": "Broadway (between 72 St & 73 St) to downtown platform"
         }
       ],
       "id": "4d2175e779b6",
@@ -3740,15 +3740,15 @@
         },
         {
           "ada": true,
-          "code": "EL102",
-          "kind": "Elevator",
-          "notes": "Transfer mezzanine to Manhattan-bound 4 platform and Manhattan-bound 2/5 platform."
-        },
-        {
-          "ada": true,
           "code": "EL100",
           "kind": "Elevator",
           "notes": "149 St & Grand Concourse (SW corner) to mezzanine for 2, 4, and 5 service in all directions."
+        },
+        {
+          "ada": true,
+          "code": "EL102",
+          "kind": "Elevator",
+          "notes": "Transfer mezzanine to Manhattan-bound 4 platform and Manhattan-bound 2/5 platform."
         }
       ],
       "id": "2b53333bf646",
@@ -4470,12 +4470,6 @@
       "equipment": [
         {
           "ada": true,
-          "code": "EL432",
-          "kind": "Elevator",
-          "notes": "mezzanine to Manhattan-bound platform"
-        },
-        {
-          "ada": true,
           "code": "EL431",
           "kind": "Elevator",
           "notes": "179 Pl & Hillside Ave (SE corner) to mezzanine for Manhattan-bound service"
@@ -4485,6 +4479,12 @@
           "code": "EL433",
           "kind": "Elevator",
           "notes": "mezzanine to terminal platform"
+        },
+        {
+          "ada": true,
+          "code": "EL432",
+          "kind": "Elevator",
+          "notes": "mezzanine to Manhattan-bound platform"
         }
       ],
       "id": "92da25d2cb30",
@@ -4921,6 +4921,12 @@
       "equipment": [
         {
           "ada": true,
+          "code": "EL797",
+          "kind": "Elevator",
+          "notes": "Mezzanine to Coney Island-bound platform."
+        },
+        {
+          "ada": true,
           "code": "EL796",
           "kind": "Elevator",
           "notes": "Mezzanine to Manhattan-bound platform."
@@ -4930,12 +4936,6 @@
           "code": "EL795",
           "kind": "Elevator",
           "notes": "Street (SE corner of Kings Highway and McDonald Av) to mezzanine."
-        },
-        {
-          "ada": true,
-          "code": "EL797",
-          "kind": "Elevator",
-          "notes": "Mezzanine to Coney Island-bound platform."
         }
       ],
       "id": "6d8abab91b6f",
