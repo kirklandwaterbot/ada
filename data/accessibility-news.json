@@ -1,24 +1,24 @@
 {
   "version": 2,
-  "checkedAt": "2027-01-01T17:05:31.615Z",
+  "checkedAt": "2027-01-01T17:33:10.038Z",
   "methodology": "Openings are applied automatically only when an MTA/NY State/NYC government page or a recognised NYC news outlet reports that a specific station is now accessible. Reddit posts count through the official or news links they cite; photo-only Reddit reports need two independent posts and are otherwise held for review. Ambiguous station names are never guessed.",
   "sources": [
     {
-      "checkedAt": "2027-01-01T17:05:37.651Z",
+      "checkedAt": "2027-01-01T17:33:15.070Z",
       "itemCount": 14,
       "kind": "mta",
       "name": "MTA press releases",
       "status": "ok"
     },
     {
-      "checkedAt": "2027-01-01T17:05:38.592Z",
-      "itemCount": 78,
+      "checkedAt": "2027-01-01T17:33:16.091Z",
+      "itemCount": 77,
       "kind": "news",
       "name": "News outlets (Google News)",
       "status": "ok"
     },
     {
-      "checkedAt": "2027-01-01T17:05:52.598Z",
+      "checkedAt": "2027-01-01T17:33:29.444Z",
       "error": "Every subreddit request failed.",
       "itemCount": 0,
       "kind": "reddit",
@@ -27,7 +27,7 @@
       "status": "failed"
     },
     {
-      "checkedAt": "2027-01-01T17:05:53.509Z",
+      "checkedAt": "2027-01-01T17:33:32.662Z",
       "itemCount": 21,
       "kind": "equipment",
       "mode": "live",
@@ -35,7 +35,7 @@
       "status": "ok"
     },
     {
-      "checkedAt": "2027-01-01T17:05:53.538Z",
+      "checkedAt": "2027-01-01T17:33:32.709Z",
       "itemCount": 49,
       "kind": "capital",
       "mode": "snapshot 2027-01-01",
@@ -43,7 +43,7 @@
       "status": "ok"
     },
     {
-      "checkedAt": "2027-01-01T17:05:53.937Z",
+      "checkedAt": "2027-01-01T17:33:32.928Z",
       "itemCount": 0,
       "kind": "newsletter",
       "mode": "0 new issue(s) of 49",
@@ -320,7 +320,7 @@
         "https://www.mta.info/elevator-escalator-status#WOODHAVENBLVD-QBL-M%2FR%3A2026-12-31%3AEL801%2CEL802%2CEL803"
       ],
       "publishedAt": "2026-12-31T12:00:00.000Z",
-      "reason": "matched",
+      "reason": "already-accessible",
       "source": "MTA elevator & escalator data",
       "stations": [
         {
@@ -333,7 +333,7 @@
           "station": "Woodhaven Blvd"
         }
       ],
-      "status": "verified",
+      "status": "already-accessible",
       "subject": true,
       "tier": "official",
       "title": "3 elevators entered service at Woodhaven Blvd (M/R)",
