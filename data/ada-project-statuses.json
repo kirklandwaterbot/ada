@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T16:58:57.846Z",
+  "checkedAt": "2027-01-01T17:05:30.425Z",
   "generatedFrom": [
     "data/planned-ada-station-coordinates.json",
     "data/accessibility-stations.json",
@@ -15,7 +15,7 @@
     "https://www.mta.info/document/186856"
   ],
   "statusCounts": {
-    "under_construction": 29,
+    "under_construction": 28,
     "funded_planned": 63,
     "design_study": 13,
     "planned_new_station": 3,
@@ -3326,32 +3326,6 @@
       "transitRouteKeys": [
         "NYCTA:2",
         "NYCTA:5"
-      ]
-    },
-    {
-      "id": "woodhaven blvd-M-R-Queens Blvd Line",
-      "station": "Woodhaven Blvd",
-      "line": "Queens Blvd Line",
-      "services": [
-        "M",
-        "R"
-      ],
-      "borough": "Queens",
-      "neighborhood": "Elmhurst",
-      "plannedAdaNote": "✅",
-      "latitude": 40.733106,
-      "longitude": -73.869229,
-      "coordinateSource": "metro-memory/public/city-data/nyc-rapid-transit.json",
-      "matchedStationName": "Woodhaven Blvd",
-      "agency": "NYCTA",
-      "note": "The MTA Capital Program Dashboard lists this accessibility project in construction.",
-      "projectPhase": "Construction",
-      "projectStatus": "under_construction",
-      "projectTitle": "NYCT ADA Station Improvements: Package 3",
-      "sourceUrl": "https://capitaldashboard.mta.info/?projectId=12420",
-      "transitRouteKeys": [
-        "NYCTA:M",
-        "NYCTA:R"
       ]
     },
     {

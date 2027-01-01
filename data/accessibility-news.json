@@ -1,24 +1,24 @@
 {
   "version": 2,
-  "checkedAt": "2026-12-31T16:58:59.171Z",
+  "checkedAt": "2027-01-01T17:05:31.615Z",
   "methodology": "Openings are applied automatically only when an MTA/NY State/NYC government page or a recognised NYC news outlet reports that a specific station is now accessible. Reddit posts count through the official or news links they cite; photo-only Reddit reports need two independent posts and are otherwise held for review. Ambiguous station names are never guessed.",
   "sources": [
     {
-      "checkedAt": "2026-12-31T16:59:04.775Z",
+      "checkedAt": "2027-01-01T17:05:37.651Z",
       "itemCount": 14,
       "kind": "mta",
       "name": "MTA press releases",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-31T16:59:05.729Z",
-      "itemCount": 76,
+      "checkedAt": "2027-01-01T17:05:38.592Z",
+      "itemCount": 78,
       "kind": "news",
       "name": "News outlets (Google News)",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-31T16:59:19.596Z",
+      "checkedAt": "2027-01-01T17:05:52.598Z",
       "error": "Every subreddit request failed.",
       "itemCount": 0,
       "kind": "reddit",
@@ -27,23 +27,23 @@
       "status": "failed"
     },
     {
-      "checkedAt": "2026-12-31T16:59:20.480Z",
-      "itemCount": 20,
+      "checkedAt": "2027-01-01T17:05:53.509Z",
+      "itemCount": 21,
       "kind": "equipment",
       "mode": "live",
       "name": "MTA elevator & escalator data",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-31T16:59:20.518Z",
+      "checkedAt": "2027-01-01T17:05:53.538Z",
       "itemCount": 49,
       "kind": "capital",
-      "mode": "snapshot 2026-12-31",
+      "mode": "snapshot 2027-01-01",
       "name": "MTA Capital Program Dashboard",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-31T16:59:20.937Z",
+      "checkedAt": "2027-01-01T17:05:53.937Z",
       "itemCount": 0,
       "kind": "newsletter",
       "mode": "0 new issue(s) of 49",
@@ -52,6 +52,41 @@
     }
   ],
   "openings": [
+    {
+      "line": "Queens Blvd Line",
+      "services": [
+        "M",
+        "R"
+      ],
+      "slug": "woodhaven-blvd-queens-blvd-line-m-r",
+      "station": "Woodhaven Blvd",
+      "applied": true,
+      "evidence": [
+        {
+          "discussionUrl": null,
+          "id": "e902919b877b",
+          "kind": "equipment",
+          "partial": false,
+          "publishedAt": "2026-12-31T12:00:00.000Z",
+          "source": "MTA elevator & escalator data",
+          "tier": "official",
+          "title": "3 elevators entered service at Woodhaven Blvd (M/R)",
+          "url": "https://www.mta.info/elevator-escalator-status#WOODHAVENBLVD-QBL-M%2FR%3A2026-12-31%3AEL801%2CEL802%2CEL803"
+        }
+      ],
+      "key": "Woodhaven Blvd|Queens Blvd Line|M/R",
+      "openedAt": "2026-12-31T12:00:00.000Z",
+      "primarySource": {
+        "kind": "equipment",
+        "source": "MTA elevator & escalator data",
+        "title": "3 elevators entered service at Woodhaven Blvd (M/R)",
+        "url": "https://www.mta.info/elevator-escalator-status#WOODHAVENBLVD-QBL-M%2FR%3A2026-12-31%3AEL801%2CEL802%2CEL803"
+      },
+      "readyToApply": true,
+      "resultingStatus": "Accessible",
+      "verification": "official",
+      "appliedAt": "2027-01-01T17:05:53.968Z"
+    },
     {
       "line": "Canarsie Line",
       "services": [
@@ -255,6 +290,55 @@
     }
   ],
   "feed": [
+    {
+      "discussionUrl": null,
+      "equipment": [
+        {
+          "ada": true,
+          "code": "EL803",
+          "kind": "Elevator",
+          "notes": "Mezzanine to Manhattan-bound platform"
+        },
+        {
+          "ada": true,
+          "code": "EL802",
+          "kind": "Elevator",
+          "notes": "Mezzanine to Forest Hills-bound platform"
+        },
+        {
+          "ada": true,
+          "code": "EL801",
+          "kind": "Elevator",
+          "notes": "Street (NW corner of eastbound Queens Blvd service road & Woodhaven Blvd) to mezzanine"
+        }
+      ],
+      "id": "e902919b877b",
+      "kind": "equipment",
+      "opening": true,
+      "partial": false,
+      "proofUrls": [
+        "https://www.mta.info/elevator-escalator-status#WOODHAVENBLVD-QBL-M%2FR%3A2026-12-31%3AEL801%2CEL802%2CEL803"
+      ],
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "reason": "matched",
+      "source": "MTA elevator & escalator data",
+      "stations": [
+        {
+          "line": "Queens Blvd Line",
+          "services": [
+            "M",
+            "R"
+          ],
+          "slug": "woodhaven-blvd-queens-blvd-line-m-r",
+          "station": "Woodhaven Blvd"
+        }
+      ],
+      "status": "verified",
+      "subject": true,
+      "tier": "official",
+      "title": "3 elevators entered service at Woodhaven Blvd (M/R)",
+      "url": "https://www.mta.info/elevator-escalator-status#WOODHAVENBLVD-QBL-M%2FR%3A2026-12-31%3AEL801%2CEL802%2CEL803"
+    },
     {
       "discussionUrl": null,
       "id": "375dc7abd99a",
@@ -573,7 +657,7 @@
       "proofUrls": [
         "https://news.google.com/rss/articles/CBMivAFBVV95cUxQREhfRnZocVB0VW9MX0JOeXV6cXRaU2VFQlA3N3dsVFE0eURLTUEtMHNVMEtXaVp6WjhuV01lRlhpaEpncWtEX1d4M3lkdXh1SWV4a2NSQmRMZDhhSnhDeWw2MmwzQmppU1ZpNE1sQkd0TVM5SHBUMkstbHBVZEQ2bGloTWQ3ZDZWUDdhWTkzTmZNdWlYcWZJNXJ2ZXB6S0w5OFFrM2lKaC1rSTRsQ1hVc3pHNHdoZ0ZISzdkYg?oc=5"
       ],
-      "publishedAt": "2026-12-23T07:33:28.000Z",
+      "publishedAt": "2026-12-23T08:00:00.000Z",
       "reason": "not-opening",
       "stationsFromArticle": false,
       "source": "Bushwick Daily",
@@ -1547,9 +1631,9 @@
       "equipment": [
         {
           "ada": false,
-          "code": "ES314",
+          "code": "ES315",
           "kind": "Escalator",
-          "notes": "9th St & Smith St (NE corner) to intermediate mezzanine"
+          "notes": "upper mezzanine to intermediate mezzanine"
         },
         {
           "ada": false,
@@ -1565,9 +1649,9 @@
         },
         {
           "ada": false,
-          "code": "ES315",
+          "code": "ES314",
           "kind": "Escalator",
-          "notes": "upper mezzanine to intermediate mezzanine"
+          "notes": "9th St & Smith St (NE corner) to intermediate mezzanine"
         }
       ],
       "id": "72dc96eaaa99",
@@ -3022,15 +3106,15 @@
       "equipment": [
         {
           "ada": true,
-          "code": "EL239",
-          "kind": "Elevator",
-          "notes": "Broadway (between 72 St & 73 St) to uptown platform"
-        },
-        {
-          "ada": true,
           "code": "EL240",
           "kind": "Elevator",
           "notes": "Broadway (between 72 St & 73 St) to downtown platform"
+        },
+        {
+          "ada": true,
+          "code": "EL239",
+          "kind": "Elevator",
+          "notes": "Broadway (between 72 St & 73 St) to uptown platform"
         }
       ],
       "id": "4d2175e779b6",
@@ -3623,15 +3707,15 @@
       "equipment": [
         {
           "ada": true,
-          "code": "EL382",
-          "kind": "Elevator",
-          "notes": "Lincoln Rd & Ocean Ave (NE corner) to platform for Manhattan-bound B/Q service and Franklin Shuttle"
-        },
-        {
-          "ada": true,
           "code": "EL383",
           "kind": "Elevator",
           "notes": "Lincoln Rd & Ocean Ave (NE corner) to Brighton Beach and Coney Island-bound B/Q platform"
+        },
+        {
+          "ada": true,
+          "code": "EL382",
+          "kind": "Elevator",
+          "notes": "Lincoln Rd & Ocean Ave (NE corner) to platform for Manhattan-bound B/Q service and Franklin Shuttle"
         }
       ],
       "id": "e5261ee9d566",
@@ -3734,6 +3818,12 @@
       "equipment": [
         {
           "ada": true,
+          "code": "EL102",
+          "kind": "Elevator",
+          "notes": "Transfer mezzanine to Manhattan-bound 4 platform and Manhattan-bound 2/5 platform."
+        },
+        {
+          "ada": true,
           "code": "EL101",
           "kind": "Elevator",
           "notes": "Transfer mezzanine to Woodlawn-bound 4 platform and Bronx-bound 2/5 platform."
@@ -3743,12 +3833,6 @@
           "code": "EL100",
           "kind": "Elevator",
           "notes": "149 St & Grand Concourse (SW corner) to mezzanine for 2, 4, and 5 service in all directions."
-        },
-        {
-          "ada": true,
-          "code": "EL102",
-          "kind": "Elevator",
-          "notes": "Transfer mezzanine to Manhattan-bound 4 platform and Manhattan-bound 2/5 platform."
         }
       ],
       "id": "2b53333bf646",
@@ -4470,6 +4554,12 @@
       "equipment": [
         {
           "ada": true,
+          "code": "EL432",
+          "kind": "Elevator",
+          "notes": "mezzanine to Manhattan-bound platform"
+        },
+        {
+          "ada": true,
           "code": "EL431",
           "kind": "Elevator",
           "notes": "179 Pl & Hillside Ave (SE corner) to mezzanine for Manhattan-bound service"
@@ -4479,12 +4569,6 @@
           "code": "EL433",
           "kind": "Elevator",
           "notes": "mezzanine to terminal platform"
-        },
-        {
-          "ada": true,
-          "code": "EL432",
-          "kind": "Elevator",
-          "notes": "mezzanine to Manhattan-bound platform"
         }
       ],
       "id": "92da25d2cb30",
@@ -4921,15 +5005,15 @@
       "equipment": [
         {
           "ada": true,
-          "code": "EL797",
-          "kind": "Elevator",
-          "notes": "Mezzanine to Coney Island-bound platform."
-        },
-        {
-          "ada": true,
           "code": "EL796",
           "kind": "Elevator",
           "notes": "Mezzanine to Manhattan-bound platform."
+        },
+        {
+          "ada": true,
+          "code": "EL797",
+          "kind": "Elevator",
+          "notes": "Mezzanine to Coney Island-bound platform."
         },
         {
           "ada": true,
@@ -5663,26 +5747,6 @@
       "tier": "official",
       "title": "ICYMI: During Disability Pride Month, Governor Hochul Announces Major Accessibility Improvements Now Complete at Borough Hall Subway Station",
       "url": "https://www.mta.info/press-release/icymi-during-disability-pride-month-governor-hochul-announces-major-accessibility"
-    },
-    {
-      "discussionUrl": null,
-      "id": "f63bd85b89cc",
-      "kind": "news",
-      "opening": true,
-      "tentative": false,
-      "partial": false,
-      "proofUrls": [
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxORU41MU1KdC1OQ2lzMnEwdG1adG1IcWlVbEQ5em1VdG16RmN3UzV4QkkzenM5Wl9KUmRsVzFlVlBzX0RaeXNMN1VGWnk3VjE4MENfamZFSFZIRU0yNkg0ZXNaR1lIdktQeDlaQmVpUTdxOTlnaDNqYzZMM0RRZ3lISDVLdjh3ZUNKQ3lPN2dhOG16eWk3OXNnVFVVeTdweXJm?oc=5"
-      ],
-      "publishedAt": "2026-07-22T07:00:00.000Z",
-      "reason": "ambiguous",
-      "source": "Brooklyn Eagle",
-      "stations": [],
-      "status": "needs-review",
-      "subject": true,
-      "tier": "news",
-      "title": "Exclusive: Brooklyn’s Borough Hall subway station is now fully ADA accessible",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORU41MU1KdC1OQ2lzMnEwdG1adG1IcWlVbEQ5em1VdG16RmN3UzV4QkkzenM5Wl9KUmRsVzFlVlBzX0RaeXNMN1VGWnk3VjE4MENfamZFSFZIRU0yNkg0ZXNaR1lIdktQeDlaQmVpUTdxOTlnaDNqYzZMM0RRZ3lISDVLdjh3ZUNKQ3lPN2dhOG16eWk3OXNnVFVVeTdweXJm?oc=5"
     }
   ],
   "capitalSnapshot": {

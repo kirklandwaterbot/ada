@@ -55,14 +55,27 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM0ZjbDVSbWtBOWl6bFpTRHNUaW1zRFBYb19vbnpIUjdNVlF1ZWppaUV4eGhPT1RaSGlBSjdzWHlNQWZqTnZrQVFLSEhYZ3lxc21DNWxwbFRSRU5SWk9qVnMxVXJRSmJ3MnNJdm9hX1dtdDJkaXhBRklERUMxbVpVenlISklvWjZVZGVoUklJZE02S2JLdGNiNnRESzRsLWVPQjgwQ09XMUxpMjNCNGdnbHQ5T0k?oc=5",
       "station": "Atlantic Av",
       "verifiedBy": "accessibility-news-sync"
+    },
+    {
+      "effectiveDate": "December 31, 2026",
+      "evidence": "1 source reports this station is now fully accessible: MTA elevator & escalator data — “3 elevators entered service at Woodhaven Blvd (M/R)”.",
+      "line": "Queens Blvd Line",
+      "services": [
+        "M",
+        "R"
+      ],
+      "source": "MTA elevator & escalator data",
+      "sourceUrl": "https://www.mta.info/elevator-escalator-status#WOODHAVENBLVD-QBL-M%2FR%3A2026-12-31%3AEL801%2CEL802%2CEL803",
+      "station": "Woodhaven Blvd",
+      "verifiedBy": "accessibility-news-sync"
     }
   ],
   "summary": {
     "totalStations": 493,
-    "accessible": 164,
+    "accessible": 165,
     "partiallyAccessible": 9,
-    "notAccessible": 320,
-    "plannedAda": 101,
+    "notAccessible": 319,
+    "plannedAda": 100,
     "statenIslandStations": 21,
     "sirAccessible": 6,
     "sirPlannedAda": 3,
@@ -9134,11 +9147,11 @@
       ],
       "division": "IND",
       "line": "Queens Blvd Line",
-      "accessibilityStatus": "Not accessible",
-      "accessibilityRaw": "❌",
-      "plannedAda": true,
-      "plannedAdaNote": "✅",
-      "dateMadeAccessible": "",
+      "accessibilityStatus": "Accessible",
+      "accessibilityRaw": "♿",
+      "plannedAda": false,
+      "plannedAdaNote": "",
+      "dateMadeAccessible": "December 31, 2026",
       "borough": "Queens",
       "neighborhood": "Elmhurst",
       "ridership2024": 4227526,

@@ -258,6 +258,22 @@
       "station": "Kings Hwy",
       "statusLabel": "Accessible station",
       "verifiedBy": "accessibility-news-sync"
+    },
+    {
+      "accessMethod": "elevator",
+      "coordinateSource": "metro-memory/public/city-data/nyc-rapid-transit.json",
+      "id": "woodhaven blvd-M-R-Queens Blvd Line",
+      "latitude": 40.733106,
+      "line": "Queens Blvd Line",
+      "longitude": -73.869229,
+      "services": [
+        "M",
+        "R"
+      ],
+      "sourceUrl": "https://www.mta.info/elevator-escalator-status#WOODHAVENBLVD-QBL-M%2FR%3A2026-12-31%3AEL801%2CEL802%2CEL803",
+      "station": "Woodhaven Blvd",
+      "statusLabel": "Accessible station",
+      "verifiedBy": "accessibility-news-sync"
     }
   ]
 }
