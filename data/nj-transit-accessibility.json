@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2027-01-01T17:06:07.723Z",
+    "generatedAt": "2027-01-02T15:59:31.893Z",
     "source": "NJ Transit rail GTFS, official accessibility guidance, and verified station rules",
     "gtfsUrl": "https://www.njtransit.com/rail_data.zip",
     "accessibilityApiUrl": "https://www.njtransit.com/api/graphql/graphql",
@@ -11,7 +11,7 @@
     "accessibleStationCount": 132,
     "elevatorCount": 105,
     "elevatorStationCount": 48,
-    "elevatorOutageCount": 6,
+    "elevatorOutageCount": 7,
     "lightRailElevatorCount": 23,
     "lightRailElevatorStationCount": 14,
     "lightRailElevatorOutageCount": 1,
@@ -3322,7 +3322,7 @@
           "unitId": "NJT-RAIL-NEWARK-PENN-3",
           "system": "rail",
           "location": "Track 5 Passenger Elevator 42",
-          "status": "operational",
+          "status": "outage",
           "lastUpdated": null
         },
         {
