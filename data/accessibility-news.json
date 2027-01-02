@@ -1,24 +1,24 @@
 {
   "version": 2,
-  "checkedAt": "2027-01-01T17:33:10.038Z",
+  "checkedAt": "2027-01-02T06:39:24.952Z",
   "methodology": "Openings are applied automatically only when an MTA/NY State/NYC government page or a recognised NYC news outlet reports that a specific station is now accessible. Reddit posts count through the official or news links they cite; photo-only Reddit reports need two independent posts and are otherwise held for review. Ambiguous station names are never guessed.",
   "sources": [
     {
-      "checkedAt": "2027-01-01T17:33:15.070Z",
+      "checkedAt": "2027-01-02T06:39:29.524Z",
       "itemCount": 14,
       "kind": "mta",
       "name": "MTA press releases",
       "status": "ok"
     },
     {
-      "checkedAt": "2027-01-01T17:33:16.091Z",
+      "checkedAt": "2027-01-02T06:39:30.556Z",
       "itemCount": 77,
       "kind": "news",
       "name": "News outlets (Google News)",
       "status": "ok"
     },
     {
-      "checkedAt": "2027-01-01T17:33:29.444Z",
+      "checkedAt": "2027-01-02T06:39:43.749Z",
       "error": "Every subreddit request failed.",
       "itemCount": 0,
       "kind": "reddit",
@@ -27,7 +27,7 @@
       "status": "failed"
     },
     {
-      "checkedAt": "2027-01-01T17:33:32.662Z",
+      "checkedAt": "2027-01-02T06:39:45.207Z",
       "itemCount": 21,
       "kind": "equipment",
       "mode": "live",
@@ -35,7 +35,7 @@
       "status": "ok"
     },
     {
-      "checkedAt": "2027-01-01T17:33:32.709Z",
+      "checkedAt": "2027-01-02T06:39:45.257Z",
       "itemCount": 49,
       "kind": "capital",
       "mode": "snapshot 2027-01-01",
@@ -43,7 +43,7 @@
       "status": "ok"
     },
     {
-      "checkedAt": "2027-01-01T17:33:32.928Z",
+      "checkedAt": "2027-01-02T06:39:48.424Z",
       "itemCount": 0,
       "kind": "newsletter",
       "mode": "0 new issue(s) of 49",
@@ -6397,14 +6397,6 @@
       "title": "This Week in MTA Construction: Good Neighbors",
       "url": "https://view.info.mta.org/?vawpToken=GYJH6KS52WJEVITLNVTMJG5VBE.120045",
       "accessibilitySections": 1,
-      "readAt": "2026-12-19T22:22:47.718Z",
-      "sections": 6
-    },
-    {
-      "date": "2026-08-04",
-      "title": "This Week in MTA Construction: Moving and Grooving",
-      "url": "https://view.info.mta.org/?vawpToken=OF2LL4ZLZ33EHMXO6TCFWT4CPY.120045",
-      "accessibilitySections": 2,
       "readAt": "2026-12-19T22:22:47.718Z",
       "sections": 6
     }
